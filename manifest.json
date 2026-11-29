@@ -1,8 +1,8 @@
 {
   "id": "com.sadmanhadi.bdcatalogs",
-  "version": "1.0.0",
-  "name": "DhakaFlix & MovieLinkBD",
-  "description": "Home catalogs for DhakaFlix and MovieLinkBD movies and series.",
+  "version": "1.1.0",
+  "name": "DhakaFlix, MovieLinkBD & Anime",
+  "description": "Home catalogs for DhakaFlix, MovieLinkBD, and Anime (Kuroiru & AniList).",
   "resources": ["catalog"],
   "types": ["movie", "series"],
   "idPrefixes": ["tt"],
@@ -12,6 +12,10 @@
     { "type": "movie", "id": "dhakaflix-hindi-south", "name": "DhakaFlix Hindi & South" },
     { "type": "movie", "id": "movielinkbd-movies", "name": "MovieLinkBD Movies" },
     { "type": "series", "id": "movielinkbd-series", "name": "MovieLinkBD Series" },
-    { "type": "movie", "id": "movielinkbd-bangla-hindi", "name": "MovieLinkBD Bangla & Hindi" }
+    { "type": "movie", "id": "movielinkbd-bangla-hindi", "name": "MovieLinkBD Bangla & Hindi" },
+    { "type": "series", "id": "kuroiru-trending", "name": "Kuroiru Trending Anime" },
+    { "type": "series", "id": "anime-trending", "name": "Anime Trending Now" },
+    { "type": "series", "id": "anime-airing", "name": "Anime Airing Now" },
+    { "type": "movie", "id": "anime-movies", "name": "Anime Movies" }
   ]
 }

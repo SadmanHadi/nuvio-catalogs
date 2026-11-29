@@ -1,12 +1,16 @@
-# DhakaFlix & MovieLinkBD Home Catalogs for Nuvio
+# DhakaFlix, MovieLinkBD & Anime Home Catalogs for Nuvio
 
-Static Stremio catalog addon hosted on GitHub Pages. Adds 6 Home rows in Nuvio:
+Static Stremio catalog addon hosted on GitHub Pages. Adds 10 Home rows in Nuvio:
 - **DhakaFlix Movies**
 - **DhakaFlix Series**
 - **DhakaFlix Hindi & South**
 - **MovieLinkBD Movies**
 - **MovieLinkBD Series**
 - **MovieLinkBD Bangla & Hindi**
+- **Kuroiru Trending Anime**
+- **Anime Trending Now**
+- **Anime Airing Now**
+- **Anime Movies**
 
 ## GitHub Pages Setup
 
@@ -18,16 +22,17 @@ Static Stremio catalog addon hosted on GitHub Pages. Adds 6 Home rows in Nuvio:
 1. Open Nuvio -> **Settings -> Addons -> Add Addon**.
 2. Paste:
    `https://sadmanhadi.github.io/nuvio-catalogs/manifest.json`
-3. Your 6 rows appear on the Nuvio Home screen. Clicking any title resolves streams via your installed `DhakaFlix` and `MovieLinkBD` plugins.
+3. For streaming seasonal subbed/dubbed anime not on DhakaFlix or MovieLinkBD, also add community anime plugins under **Settings -> Plugins -> Add Repository**:
+   `https://raw.githubusercontent.com/tapframe/nuvio-providers/main/manifest.json`
 
 ## Syncing
 
-- **MovieLinkBD** auto-syncs every 6 hours via GitHub Actions.
+- **MovieLinkBD + Anime** auto-sync every 2 hours via GitHub Actions.
 - **DhakaFlix** (LAN-only, run on DhakaFlix ISP network):
   ```
   node scripts/sync-dhakaflix.js --push
   ```
-- Optional daily Windows Task Scheduler auto-sync (runs at 20:00 when PC is on):
+- Optional 2-hour Windows Task Scheduler auto-sync (runs when PC is on):
   ```
-  schtasks /Create /TN "SyncDhakaFlixCatalog" /TR "node C:\Users\Administrator\.gemini\antigravity\scratch\nuvio-bd-catalogs\scripts\sync-dhakaflix.js --push" /SC DAILY /ST 20:00 /F
+  schtasks /Create /TN "SyncDhakaFlixCatalog" /TR "node C:\Users\Administrator\.gemini\antigravity\scratch\nuvio-bd-catalogs\scripts\sync-dhakaflix.js --push" /SC HOURLY /MO 2 /F
   ```

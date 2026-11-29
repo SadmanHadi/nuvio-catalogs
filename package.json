@@ -1,11 +1,12 @@
 {
   "name": "nuvio-bd-catalogs",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
   "scripts": {
     "test": "node --test test/",
     "sync:mlbd": "node scripts/sync-movielinkbd.js",
+    "sync:anime": "node scripts/sync-anime.js",
     "sync:df": "node scripts/sync-dhakaflix.js",
-    "sync:all": "node scripts/sync-movielinkbd.js && node scripts/sync-dhakaflix.js"
+    "sync:all": "node scripts/sync-movielinkbd.js && node scripts/sync-anime.js && node scripts/sync-dhakaflix.js"
   }
 }

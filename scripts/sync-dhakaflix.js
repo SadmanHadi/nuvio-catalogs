@@ -133,6 +133,7 @@ function itemsToParsed(items) {
     if (status) {
       execSync('git add catalog data/tmdb-cache.json', { stdio: 'inherit' });
       execSync('git commit -m "chore: sync dhakaflix catalogs"', { stdio: 'inherit' });
+      execSync('git pull --rebase --autostash', { stdio: 'inherit' });
       execSync('git push', { stdio: 'inherit' });
     } else {
       console.log('No catalog changes to push.');
