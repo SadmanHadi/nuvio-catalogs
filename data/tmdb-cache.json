@@ -7398,5 +7398,115 @@
   "series|hololive alternative teaser pvs|2021": {
     "meta": null,
     "ts": 1795947738331
+  },
+  "series|shinguang dailiren iii part two|": {
+    "meta": null,
+    "ts": 1795982386535
+  },
+  "movie|puella magi madoka magica the movie rebellion|2013": {
+    "meta": {
+      "id": "tt2457282",
+      "type": "movie",
+      "name": "Puella Magi Madoka Magica the Movie -Rebellion-",
+      "poster": "https://image.tmdb.org/t/p/w500/68cts97TtCXcAlimoAHrHlQUNfn.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tjWDJoTul5wn6BpnMH4ZWVcFWfx.jpg",
+      "releaseInfo": "2013",
+      "imdbRating": "7.8",
+      "genres": [
+        "Mystery",
+        "Animation",
+        "Fantasy"
+      ],
+      "description": "Following Madoka's rewriting of the universe, sacrificing herself and her happy normal days to save all magical girls from the cruel fate that awaited them by wiping witches out of existence, the despair still manifest into creatures known as nightmares. Magical girl Homura Akemi continues to fight alone in the hope that she will be able to see Madoka smile again."
+    },
+    "ts": 1795982386616
+  },
+  "tmdb-detail|tv|57041": {
+    "detail": {
+      "name": "Gintama",
+      "poster_path": "/f7vK8pzZIqhyA8sYmBpWmp9Ae7.jpg",
+      "backdrop_path": "/3gVl0IvJMbhOnAvH9V0Q1Y1HnXE.jpg",
+      "releaseInfo": "2006",
+      "imdbRating": "8.1",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "In a world where aliens have invaded Edo Period Japan, skyscrapers, trains and motor bikes have replaced the simple life of Earth inhabitants. One man however, still carries the soul of a samurai, Gintoki Sakata, otherwise known as Yorozuya Gin-san. As reckless as he is, Gintoki carries his own resolve and is ready to take on any challenge with his fellow companions."
+    },
+    "ts": 1795982386629
+  },
+  "series|umayuru full gate|2026": {
+    "meta": null,
+    "ts": 1795982386685
+  },
+  "tmdb-detail|tv|114410": {
+    "detail": {
+      "name": "Chainsaw Man",
+      "poster_path": "/npdB6eFzizki0WaZ1OvKcJrWe97.jpg",
+      "backdrop_path": "/fOUKSCbZzaoQKsO39enivHnWDid.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "8.5",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Denji has a simple dream—to live a happy and peaceful life, spending time with a girl he likes. This is a far cry from reality, however, as Denji is forced by the yakuza into killing devils in order to pay off his crushing debts. Using his pet devil Pochita as a weapon, he is ready to do anything for a bit of cash."
+    },
+    "ts": 1795982386701
+  },
+  "tmdb-detail|tv|276288": {
+    "detail": {
+      "name": "Hotel Inhumans",
+      "poster_path": "/v5yGyhPWoOhFfm4jhQrh6u6kknc.jpg",
+      "backdrop_path": "/1Ik6i72QjVRNQ3N475uxiFxRrv9.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.2",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Action & Adventure"
+      ],
+      "description": "The best hotels must meet certain standards, including the finest cuisine, ways to relax, and entertainment. Of course, they also need the best selection of weapons, reliable ways to falsify one's identity, and ways to dispose of evidence. In this hotel at the border of death stand two concierges, Ikuro Hoshi and Sara Haizaki. What kinds of requests will the assassins have for them next?"
+    },
+    "ts": 1795982386767
+  },
+  "movie|the ribbon hero|2026": {
+    "meta": {
+      "id": "tt42186253",
+      "type": "movie",
+      "name": "THE RIBBON HERO",
+      "poster": "https://image.tmdb.org/t/p/w500/nUCkV0iODxbULZQ5vRN1sDjPrpk.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8SEb8rEZ9DYqBT7U3FI5nBOS1lV.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.4",
+      "genres": [
+        "Animation",
+        "Fantasy",
+        "Drama",
+        "Action"
+      ],
+      "description": "When the monstrous Nergal devastates her kingdom, Princess Sapphire reawakens as the Ribbon Hero and fights to save her new home from the same dark fate."
+    },
+    "ts": 1795982386770
+  },
+  "movie|ghost end of night|2027": {
+    "meta": {
+      "id": "tt37245656",
+      "type": "movie",
+      "name": "ghost - end of night",
+      "poster": "https://image.tmdb.org/t/p/w500/oKBUwuZiujlKeiEtwZ7GYZCOOxX.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5mBijAs1hu00x6UvrIlz5ePsnZW.jpg",
+      "releaseInfo": "2027",
+      "genres": [
+        "Animation",
+        "Science Fiction",
+        "Drama"
+      ],
+      "description": "I want to know what is ＜real＞. Set in the near future where labor is no longer necessary, this is the story of Neekei, a girl who continues seeking the “real” while resisting the order of a content society."
+    },
+    "ts": 1795982386947
   }
 }
