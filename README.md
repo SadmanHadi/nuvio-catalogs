@@ -17,7 +17,7 @@ Static Stremio catalog addon hosted on GitHub Pages. Adds 6 Home rows in Nuvio:
 
 1. Open Nuvio -> **Settings -> Addons -> Add Addon**.
 2. Paste:
-   `https://sadmanhadi.github.io/<repo-name>/manifest.json`
+   `https://sadmanhadi.github.io/nuvio-catalogs/manifest.json`
 3. Your 6 rows appear on the Nuvio Home screen. Clicking any title resolves streams via your installed `DhakaFlix` and `MovieLinkBD` plugins.
 
 ## Syncing
