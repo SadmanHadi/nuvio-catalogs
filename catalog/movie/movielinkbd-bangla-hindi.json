@@ -1,0 +1,430 @@
+{
+  "metas": [
+    {
+      "id": "tt13639204",
+      "type": "movie",
+      "name": "Employee of the Month",
+      "poster": "https://image.tmdb.org/t/p/w500/9JuykPCoy4JJsmoGac7CB19xWow.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/nKzUN8cUn0OQ8r9dIuMgyvGV6UY.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "6.0",
+      "genres": [
+        "Comedy"
+      ],
+      "description": "Vincent, a civil servant, has always enjoyed the benefits of his family's status. When the government votes on a massive savings plan, Vincent is pushed out. When he is transferred to the North Pole, he meets Eva and finds love. It's time for him to choose."
+    },
+    {
+      "id": "tt6251024",
+      "type": "movie",
+      "name": "Office Uprising",
+      "poster": "https://image.tmdb.org/t/p/w500/fcRAOCmDcFYivMNM5ink3OMMe0V.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/k98zx90KvkGmGxJ7inYYmvSHdkV.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "5.3",
+      "genres": [
+        "Comedy",
+        "Horror",
+        "Action"
+      ],
+      "description": "The compound of an arms manufacturer turns into a zombie nightmare when its workers are given the wrong formula."
+    },
+    {
+      "id": "tt21041972",
+      "type": "movie",
+      "name": "Dear Vikram",
+      "poster": "https://image.tmdb.org/t/p/w500/2AL01qmhWd47YZa2mzVxPMOlijE.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/e1B5BzGWnqWVUidpRjjypux88Rk.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "8.0",
+      "genres": [
+        "Action",
+        "Drama"
+      ],
+      "description": "When Nitya, an academically bright student meets Vikram, who has strong views on politics and idealism, it seems like a match made in heaven. With time they realise that their views are diametrically opposite and that they want different"
+    },
+    {
+      "id": "tt13609648",
+      "type": "movie",
+      "name": "Sense and Sensibility",
+      "poster": "https://image.tmdb.org/t/p/w500/czsyPHosFNbh4PPqXfqWu1aBXnA.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tIcONOFK9D3F89ETK8DBS1hIwVF.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.2",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "description": "A charming, witty, and deeply relatable story of love and sisterhood."
+    },
+    {
+      "id": "tt27124947",
+      "type": "movie",
+      "name": "Yeh Prem Mol Liya",
+      "poster": "https://image.tmdb.org/t/p/w500/f2XKJttm518cZMeUmOlC3cCZf0E.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kd4EaL8CuXNFDUcSVBEhWmOP6tr.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "1.0",
+      "genres": [
+        "Romance",
+        "Family",
+        "Drama"
+      ],
+      "description": "A heartfelt romantic family drama about two best friends whose close bond slowly turns into love. But one lie creates misunderstandings and conflicts, putting their relationship and family bonds to the test. The story explores love, sacrifice, understanding and the importance of family."
+    },
+    {
+      "id": "tt17278368",
+      "type": "movie",
+      "name": "Save The Mothers",
+      "poster": "https://image.tmdb.org/t/p/w500/1Knd3Wyu1funJvs8acvVEwZVvKa.jpg",
+      "releaseInfo": "2023",
+      "genres": [
+        "Drama"
+      ],
+      "description": "The movie tells the story of a single mother's struggle to raise her daughter."
+    },
+    {
+      "id": "tt9662750",
+      "type": "movie",
+      "name": "Shahenshah",
+      "poster": "https://image.tmdb.org/t/p/w500/kqC2prXSD0adwifbO4Z4QfcCxZh.jpg",
+      "releaseInfo": "2020",
+      "description": "It is the first solo Bangladeshi film starring Nusraat Faria, who had previously acted in many co-production films with India."
+    },
+    {
+      "id": "tt37539573",
+      "type": "movie",
+      "name": "Gunmaaster G9",
+      "poster": "https://image.tmdb.org/t/p/w500/pmJorxOA59nc6u5xiPhQm9QZOPs.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8flf9C0icBIopZw6Un5NxvWeBAn.jpg",
+      "releaseInfo": "2026",
+      "genres": [
+        "Action",
+        "Romance",
+        "Thriller"
+      ],
+      "description": "A man in love takes extreme measures to be with the woman he desires, facing off against a dangerous adversary."
+    },
+    {
+      "id": "tt0214698",
+      "type": "movie",
+      "name": "The Three Stooges",
+      "poster": "https://image.tmdb.org/t/p/w500/nGxXtFLJ4MptoEuAcJssTimJvAD.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ysbIygWrORwIKO7umXWTmqLKeUB.jpg",
+      "releaseInfo": "2000",
+      "imdbRating": "6.3",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "TV Movie"
+      ],
+      "description": "A biography of the Three Stooges, in which their careers and rise to fame is shown throughout the eyes of their leader, Moe."
+    },
+    {
+      "id": "tt40628210",
+      "type": "movie",
+      "name": "The Narmada Story",
+      "poster": "https://image.tmdb.org/t/p/w500/hxuDlxqCcyaB4Z3mk3TPQI1WWtm.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ocAIouOpe5CO4GxRAXEVIsf00dA.jpg",
+      "releaseInfo": "2026",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "description": "A mother from a tribal community in Madhya Pradesh stands defiant against powerful predators pursuing her daughter. With a brave sub-inspector by her side, she challenges a system built on corruption."
+    },
+    {
+      "id": "tt15000578",
+      "type": "movie",
+      "name": "X=Prem",
+      "poster": "https://image.tmdb.org/t/p/w500/2UNlcd8xItNW1RsbyXmo1L2QiTh.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fILynnYUr7nHyZz4kLJh1jUMrEc.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "7.0",
+      "genres": [
+        "Romance",
+        "Drama",
+        "Science Fiction"
+      ],
+      "description": "Khilat, a young software engineer, and Joyee are determined to face any and all problems that life throws at them. Will they ever get there happily ever after?"
+    },
+    {
+      "id": "tt52595852",
+      "type": "movie",
+      "name": "Ishaara - A Campus Beats Movie",
+      "poster": "https://image.tmdb.org/t/p/w500/oZa5fHJjFar1P4Va5oOLLUKYjEf.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kUs2kiWi38xkhvW6GEeIrIcDya.jpg",
+      "releaseInfo": "2026",
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "description": "A worried Ishaan reminisces on Neel's podcast about his love story with Netra, a Gen Z girl who found dance, friendship and love while chasing closure. Through rivalries, a World Dance Championship and a memory loss that nearly erased everything, their bond is tested again and again, and now that a new threat looms over their love story, Ishaan must decide how far he'll go to hold on to her."
+    },
+    {
+      "id": "tt21338696",
+      "type": "movie",
+      "name": "Vinaro Bhagyamu Vishnu Katha",
+      "poster": "https://image.tmdb.org/t/p/w500/8CvjaZ6I6tvQS90qQnb7Gp1x488.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/dGDgb3nmCxX0WXGDvgZTCAepeEZ.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "4.5",
+      "genres": [
+        "Comedy",
+        "Action",
+        "Romance"
+      ],
+      "description": "Vishnu, grows up under the care of his grandfather as a Good Samaritan in temple town Tirupati. Dharshana, a wannabe social media content creator, comes up with the idea of a phone number neighbour and gets in touch with Vishnu. Both trace the other phone number neighbour, Markandeya Sharma. Things take intriguing, mystery-filled turns when these three people become friends."
+    },
+    {
+      "id": "tt0084532",
+      "type": "movie",
+      "name": "Prem Rog",
+      "poster": "https://image.tmdb.org/t/p/w500/yseczqtwaxYNknHFNDyUzQ8awAh.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mjs5uEsujBVXu97I5eb5r6nLX0O.jpg",
+      "releaseInfo": "1982",
+      "imdbRating": "7.2",
+      "genres": [
+        "Drama",
+        "Music",
+        "Romance"
+      ],
+      "description": "Manorama, the daughter of a rich, orthodox family is married off, leaving her childhood friend Deodhar and his secret love for her, in despair. When tragedy befalls her, and traditions seem unfair, Deodhar must fight for what's right."
+    },
+    {
+      "id": "tt27050858",
+      "type": "movie",
+      "name": "Drishyam: The Conclusion",
+      "poster": "https://image.tmdb.org/t/p/w500/6IEboqn0dKnUbu1AlWPuXLzgEtu.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/slSC0xYHynkHAwIdLPqfW9Blcow.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.9",
+      "genres": [
+        "Thriller"
+      ],
+      "description": "Years after outsmarting the police, Vijay Salgaonkar's past resurfaces when a new evidence threatens to expose his secret. As the investigation reopens, he must outwit the system once again to save his family."
+    },
+    {
+      "id": "tt4384242",
+      "type": "movie",
+      "name": "Pataas",
+      "poster": "https://image.tmdb.org/t/p/w500/v1fWQMqV2dKSNwVpFys0YUpddp3.jpg",
+      "releaseInfo": "2015",
+      "imdbRating": "6.0",
+      "genres": [
+        "Action",
+        "Comedy"
+      ],
+      "description": "A corrupt cop gets himself transferred to Hyderabad where he has a change of heart while trying to teach his estranged but dutiful father a lesson."
+    },
+    {
+      "id": "tt0286593",
+      "type": "movie",
+      "name": "Diljale",
+      "poster": "https://image.tmdb.org/t/p/w500/1D5yt3beDErVMl6rqccg4qsJfOc.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/i7joxRuNdRE8adiwU23nxWj8FZ9.jpg",
+      "releaseInfo": "1996",
+      "imdbRating": "7.4",
+      "genres": [
+        "Action",
+        "Drama",
+        "Romance"
+      ],
+      "description": "Raja Saab, a politician, falsely accuses Shyam, a patriotic young man, of being a terrorist, prompting the latter to take an unlikely route to revenge."
+    },
+    {
+      "id": "tt15891690",
+      "type": "movie",
+      "name": "Raghu Dakat",
+      "poster": "https://image.tmdb.org/t/p/w500/mV3N83F2bTzbaOKF7HEHTeA6UcL.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/dYit0hQEfaXm7QNHZt6nVij2vpK.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "5.0",
+      "genres": [
+        "History",
+        "Drama",
+        "Crime",
+        "Action"
+      ],
+      "description": "A mystical tale of Bengal's defining era, where an unlikely hero transforms into a legendary figure through extraordinary deeds and becomes forever woven into the fabric of cultural memory."
+    },
+    {
+      "id": "tt1754920",
+      "type": "movie",
+      "name": "Yeh Saali Zindagi",
+      "poster": "https://image.tmdb.org/t/p/w500/bbJ8UP16wjesxRo4l0oksoMqDm8.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fr4PBVxyMRagpwS53lLtfl28tXG.jpg",
+      "releaseInfo": "2011",
+      "imdbRating": "5.9",
+      "genres": [
+        "Thriller"
+      ],
+      "description": "Arun who has seen his lover in other man's arms cant forget her beauty and is always distracted by it. And wants to help her in any sought of situation even save her love from kidnappers."
+    },
+    {
+      "id": "tt11226500",
+      "type": "movie",
+      "name": "Sinam",
+      "poster": "https://image.tmdb.org/t/p/w500/pjR1P0zuK5gd6qwSAn9JrOSt5xk.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rzRofRFpTUw87UKteT0J5ixqh9H.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "5.0",
+      "genres": [
+        "Action",
+        "Thriller",
+        "Crime"
+      ],
+      "description": "Sub-inspector Pari Venkat faces a huge tragedy putting him on an investigation to seek revenge."
+    },
+    {
+      "id": "tt39390582",
+      "type": "movie",
+      "name": "Hanuman Ansh",
+      "poster": "https://image.tmdb.org/t/p/w500/x82ZO5X7hpBCn8ePGGl1b3jKDQ1.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tKYOK8iMxkhJhug3LJ2yvC5QY8M.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.7",
+      "genres": [
+        "Family",
+        "Drama"
+      ],
+      "description": "A grieving boy seeks God to meet his departed mother, and in finding the divine, learns to serve humanity with miracles of love, food and silent blessings, becoming Hanuman Ansh, Neem Karoli Baba."
+    },
+    {
+      "id": "tt7782402",
+      "type": "movie",
+      "name": "The Storyteller",
+      "poster": "https://image.tmdb.org/t/p/w500/dvvcO7hm4kWGz5dnCXAwpVK8x95.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/eHaTjsMwqwsQCCFhXnCvBvkzrMs.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "7.1",
+      "genres": [
+        "Drama"
+      ],
+      "description": "After decades of working in the printing industry in Kolkata in eastern India, Tarini has reached retirement age. He spends his days at home, having declined his son’s invitation to come to the United States. Then a friend shows him a help-wanted ad. Although he has never published a book, Tarini used to tell made-up stories to his friends in his youth, and the ad for a storyteller in Ahmedabad in western India piques his interest."
+    },
+    {
+      "id": "tt18380542",
+      "type": "movie",
+      "name": "Zhong Kui Exorcism",
+      "poster": "https://image.tmdb.org/t/p/w500/lpGZUwFjutrUIlGVN8ucQDLEzuT.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/nk8Baxa0eiE3Dre9c06sDUIbXj3.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "4.5",
+      "genres": [
+        "Fantasy"
+      ],
+      "description": "Jong-gyu, an exorcist, faces off against the nine-tailed fox monsters that seduce people in a brothel and take their lives. Some of them escape and annihilate his wife and village. Enraged, Jong-gyu engages in a decisive battle, but is pushed back by the monsters, and a white hermit helps him. The sage hands Jong-gyu the sword of demon slayer and tells him to train so that the sword can show its true value and disappears. Jong-gyu, an exorcist who lost everything, searches for the king of monsters, fights a tough battle, and finally faces the final showdown with the great demon king of the underworld."
+    },
+    {
+      "id": "tt0461703",
+      "type": "movie",
+      "name": "Skinwalkers",
+      "poster": "https://image.tmdb.org/t/p/w500/88YhyDVF1XYn7e7cM01UDmaGvMV.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lQSDQZ7qL2Tiq5Guoovtv2uhjrW.jpg",
+      "releaseInfo": "2006",
+      "imdbRating": "5.1",
+      "genres": [
+        "Fantasy",
+        "Action",
+        "Horror"
+      ],
+      "description": "Creatures, bound by the blood of the wolf, that can kill with curses and move at lightening speed, watching the night sky for the rise of the blood-red crescent moon. They are SKINWALKERS. They feed on our flesh and thirst for the taste of human blood. The red moon signals each pack, divided by principles, hell bent to survive an ancient prophecy."
+    },
+    {
+      "id": "tt13534808",
+      "type": "movie",
+      "name": "Janhit Mein Jaari",
+      "poster": "https://image.tmdb.org/t/p/w500/A2bUJ6CBqimqcofBr4X0j0Ph89U.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/av4Ny4jfgTPrFoeylkAmLPsPvGt.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "6.1",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "description": "A small-town girl from MP, Manokamna, gets a decent-paying job. But the work requires her to sell condoms. Will she be able to voice her beliefs while balancing her responsibilities and society?"
+    },
+    {
+      "id": "tt14100830",
+      "type": "movie",
+      "name": "Death Hunt",
+      "poster": "https://image.tmdb.org/t/p/w500/4xjL2VsWKswGxHCan01BAOg1AWs.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/53a6KHBqunumM2yf2OeYFIkHkqx.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "3.4",
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "description": "Set in the late 1990s, once a year a group of men choose to hunt human targets on a remote island. A developer and his mistress retreat to a getaway cottage where they are taken hostage, brought to the island, and hunted for sport."
+    },
+    {
+      "id": "tt39973370",
+      "type": "movie",
+      "name": "Mrigaya 1.5: The Hunt Continues",
+      "poster": "https://image.tmdb.org/t/p/w500/xGATAJvy0pWeJ1Y05s92ljL8Q.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8wV3UziTmBLlimQEwvD6JSF4caA.jpg",
+      "releaseInfo": "2026",
+      "genres": [
+        "Action",
+        "Crime",
+        "Thriller"
+      ],
+      "description": "Officer-in-Charge Debanjan Dutta of the Kolkata Police and his team face mounting danger while investigating a gruesome crime that shakes their neighborhood. As twists derail the probe, a ruthless gang spreads chaos across the city. With tensions rising and violence erupting, the hunt intensifies."
+    },
+    {
+      "id": "tt0462329",
+      "type": "movie",
+      "name": "The Hard Corps",
+      "poster": "https://image.tmdb.org/t/p/w500/vKcfeeJ3ZWQDRtrSImFClogGCrA.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1q4EFc0LB7cI24qnZ8DcQ3bUwk0.jpg",
+      "releaseInfo": "2005",
+      "imdbRating": "6.1",
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "description": "An Army veteran assembles a team of bodyguards to protect a former boxer. Complications arise when the boxer suspects his sister may be romantically involved with the bodyguard."
+    },
+    {
+      "id": "tt0082163",
+      "type": "movie",
+      "name": "Nice Dreams",
+      "poster": "https://image.tmdb.org/t/p/w500/r9rsnbe3R9WtjzIhwajHVft9Fp3.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mtdd7jmJhutdsIyqVRSjsK1PetX.jpg",
+      "releaseInfo": "1981",
+      "imdbRating": "5.8",
+      "genres": [
+        "Comedy"
+      ],
+      "description": "Nice Dreams - it rhymes with ice creams. And that's what Cheech and Chong are selling in this thoroughly wacky comedy. The outrageous, permanently spaced-out duo sells enough of their \"specially mixed\" ice cream to take the cash and realize their fondest dreams: new guitars, islands in the sun and beautiful women. But, of course, not everything goes as planned. While celebrating their wealth in a new wave Chinese restaurant, Cheech meets his long-lost love Donna, and promptly escorts her to her posh penthouse. He soon learns, however, that Donna's boyfriend, an ex-con named Animal, is on his way to her boudoir. Meanwhile, Chong has unwittingly exchanged all their money for a worthless bank check - and the only way to get it back is to escape into a nearby insane asylum."
+    },
+    {
+      "id": "tt50307351",
+      "type": "movie",
+      "name": "Tyson Fury",
+      "poster": "https://image.tmdb.org/t/p/w500/wAffyCmjFZOI3uvmVvpg7Lz8Yn5.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/6bmg6cWBM6PzHM3ibeLDCNskABq.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.0",
+      "genres": [
+        "Documentary",
+        "Drama"
+      ],
+      "description": "Discover the man beneath the Fury in this feature length documentary from Lucy Wilcox. With exclusive access to Paris, Tyson and John Fury, this film charts the rise, fall and redemption of the one and only Gypsy King."
+    },
+    {
+      "id": "tt7571718",
+      "type": "movie",
+      "name": "Panchlait",
+      "poster": "https://image.tmdb.org/t/p/w500/axpMEEWLUl590lDntjLuh4hGhqt.jpg",
+      "releaseInfo": "2017",
+      "genres": [
+        "Drama"
+      ],
+      "description": "Set in either the 1950s or 1960s, Panchlait tells the story of a small village in North India that still has no electricity and its people live in darkness, engrossed in its own little sorrows and joys. Godhan, who belongs to the Mahato Tola of the village, is outcast from the village after he refuses to pay any part of his inheritance to the village and is falsely accused by Munri's mother for singing inappropriate Hindi songs for Munri. However, the day that the tola decides to celebrate by bringing in their own panchlight, the sarpanch realizes that no one from the tola apart from Godhan knows how to light the petromax. Keeping aside his ego, the Sarpanch annuls Gordhan's punishment and sends a word for him, who finally becomes a part of the tola and also helps the village in being lit up, becoming the hero in everyone's eyes."
+    }
+  ]
+}

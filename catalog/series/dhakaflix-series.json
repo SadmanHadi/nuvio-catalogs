@@ -1,0 +1,873 @@
+{
+  "metas": [
+    {
+      "id": "tt23148340",
+      "type": "series",
+      "name": "Crystal Lake",
+      "poster": "https://image.tmdb.org/t/p/w500/3ENhExiD2fcjk5FX0AcAXcvLu9N.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wxiBsKFEOOFK8eQStWOykNORlXY.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.5",
+      "genres": [
+        "Drama",
+        "Mystery"
+      ],
+      "description": "Single mother Pam Voorhees has been unable to shake her grief after her young, sickly son Jason tragically drowned in the town lake almost a year before. When two strangers arrive at Pam's door digging into her past, a disturbing chain of events is set into motion, leaving the townspeople of Crystal Lake wondering: just who is Pam Voorhees?"
+    },
+    {
+      "id": "tt6470478",
+      "type": "series",
+      "name": "The Good Doctor",
+      "poster": "https://image.tmdb.org/t/p/w500/luhKkdD80qe62fwop6sdrXK9jUT.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/f3cin9kOz4nOrlYEMxGFQhv4bdN.jpg",
+      "releaseInfo": "2017",
+      "imdbRating": "8.4",
+      "genres": [
+        "Drama"
+      ],
+      "description": "Shaun Murphy, a young surgeon with autism and savant syndrome, relocates from a quiet country life to join a prestigious hospital's surgical unit. Unable to personally connect with those around him, Shaun uses his extraordinary medical gifts to save lives and challenge the skepticism of his colleagues."
+    },
+    {
+      "id": "tt35051401",
+      "type": "series",
+      "name": "The East Palace",
+      "poster": "https://image.tmdb.org/t/p/w500/yfYohBszGqoAW8oM0qydOtJ4kPh.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8PHBAdPyfIwS5W6cfKLhItEb875.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.0",
+      "genres": [
+        "Mystery",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy",
+        "Drama"
+      ],
+      "description": "A man who walks the spirit world and a court lady who hears the dead enter the East Palace by the king's orders — can they unravel its dark secrets?"
+    },
+    {
+      "id": "tt35674465",
+      "type": "series",
+      "name": "Made in India: A Titan Story",
+      "poster": "https://image.tmdb.org/t/p/w500/zAWOvPc6gdA9WvssVrxaOkuSHOx.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/dWd1gNBNZG4VrXqev1krjqT40MD.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "9.3",
+      "genres": [
+        "Drama"
+      ],
+      "description": "In a market ruled by smuggling and foreign brands, a determined Indian man Xerxes Desai, with the help of his team, dares to build a world-class watch from scratch. Battling rejection, failure, and global humiliation, they transform Titan into a symbol of national pride and innovation."
+    },
+    {
+      "id": "tt36849871",
+      "type": "series",
+      "name": "Marshals",
+      "poster": "https://image.tmdb.org/t/p/w500/zV1MRb6eqx6Uj3NSXquZFfz75pa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yGJGwt7DdIWTUXuahLfhcH1gi7G.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.0",
+      "genres": [
+        "Drama",
+        "Crime",
+        "Action & Adventure"
+      ],
+      "description": "With the Yellowstone Ranch behind him, Kayce Dutton joins an elite unit of U.S. Marshals, combining his skills as a cowboy and Navy SEAL to bring range justice to Montana, where he and his teammates must balance family, duty and the high psychological cost that comes with serving as the last line of defense in the region's war on violence."
+    },
+    {
+      "id": "tt15295490",
+      "type": "series",
+      "name": "Campus Diaries",
+      "poster": "https://image.tmdb.org/t/p/w500/6qqSKYXHI8lwgIBztBCZqgvw5u6.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cD0p4eFGFAOgnLmaz0E4NR2np5G.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "6.4",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "description": "Campus Diaries is a coming-of-age drama of six students at Excel University. But this one is so-not-your-regular-college-drama because it goes beyond the routine frolic and friendship plots that quintessential youth dramas portray and tackles relevant yet lesser discussed issues like ragging, discrimination based on societal biases, one sided love stories, rampant drug abuse and toxic relationships that mould your personality and ready you to face the real world."
+    },
+    {
+      "id": "tt33265765",
+      "type": "series",
+      "name": "Legends",
+      "poster": "https://image.tmdb.org/t/p/w500/eYYTgBtsvvA3fC1feyvoqv0G9Gl.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4CtOMphAmfHJ6cztlAYjkdStkHP.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.6",
+      "genres": [
+        "Action & Adventure",
+        "Crime",
+        "Drama"
+      ],
+      "description": "As drugs flood the streets of '90s Britain, a team of civil servants is thrust undercover to topple the gangs behind it."
+    },
+    {
+      "id": "tt12197698",
+      "type": "series",
+      "name": "Leverage: Redemption",
+      "poster": "https://image.tmdb.org/t/p/w500/i3Evib4bHONndY7pZ9gbznYUcGj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/eW4hXSkTfPJImqWl1YyecbAM5d2.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "7.1",
+      "genres": [
+        "Action & Adventure",
+        "Comedy",
+        "Drama"
+      ],
+      "description": "The Hitter, the Hacker, the Grifter and the Thief are together again, this time with help from a new tech genius and corporate fixer, to take on a new kind of villain. From the man who created an opioid crisis from the comfort of his boardroom to the shadowy security firm that helps hide dangerous secrets for a price - when someone needs help, they provide... Leverage."
+    },
+    {
+      "id": "tt23112594",
+      "type": "series",
+      "name": "VisionQuest",
+      "poster": "https://image.tmdb.org/t/p/w500/WGyAyBPncfuu8MZhLY9RtfZPM0.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uoXXbN2PrOxH6UKyP7kYwmGpAAP.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.2",
+      "genres": [
+        "Sci-Fi & Fantasy",
+        "Drama"
+      ],
+      "description": "With a bounty on his head, Vision must confront his nature and resist Ultron's influence to survive."
+    },
+    {
+      "id": "tt4565380",
+      "type": "series",
+      "name": "Fauda",
+      "poster": "https://image.tmdb.org/t/p/w500/bc6XIKP1TrnugYMzIIUz9YCL8VM.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/l7BDJsD2zRYHvu3G7qV1v7q5hoF.jpg",
+      "releaseInfo": "2015",
+      "imdbRating": "7.4",
+      "genres": [
+        "Drama",
+        "Action & Adventure",
+        "War & Politics"
+      ],
+      "description": "A top Israeli agent comes out of retirement to hunt for a Palestinian militant he thought he'd killed, setting a chaotic chain of events into motion."
+    },
+    {
+      "id": "tt13016388",
+      "type": "series",
+      "name": "3 Body Problem",
+      "poster": "https://image.tmdb.org/t/p/w500/ykZ7hlShkdRQaL2aiieXdEMmrLb.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ciizJ9Okzt9tBBGK7Q3T14LFT2j.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.5",
+      "genres": [
+        "Sci-Fi & Fantasy",
+        "Mystery",
+        "Drama"
+      ],
+      "description": "Across continents and decades, five brilliant friends make earth-shattering discoveries as the laws of science unravel and an existential threat emerges."
+    },
+    {
+      "id": "tt14650074",
+      "type": "series",
+      "name": "Dhindora",
+      "poster": "https://image.tmdb.org/t/p/w500/cVaqEhiRPtnWzZVNZu9iaJHsoVE.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2QsmesFzm5WaP70pRmCbVBzvXDA.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "7.7",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "description": "The story revolves around Bhuvan and his family's everyday lives, when an unexpected purchase leads to a series of events and depicts every common man's larger than life dreams."
+    },
+    {
+      "id": "tt7631058",
+      "type": "series",
+      "name": "The Lord of the Rings: The Rings of Power",
+      "poster": "https://image.tmdb.org/t/p/w500/bMXWXKM9ydUmMTNvDnYo9QtCBRt.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uVOcz7JBOuZxsx9IYpx6Ah174LX.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "7.2",
+      "genres": [
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Beginning in a time of relative peace, we follow an ensemble cast of characters as they confront the re-emergence of evil to Middle-earth. From the darkest depths of the Misty Mountains, to the majestic forests of Lindon, to the breathtaking island kingdom of Númenor, to the furthest reaches of the map, these kingdoms and characters will carve out legacies that live on long after they are gone."
+    },
+    {
+      "id": "tt4384086",
+      "type": "series",
+      "name": "Life in Pieces",
+      "poster": "https://image.tmdb.org/t/p/w500/vac76nqALSJfy9AN0D9sSh1fQFE.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bk8s15CzE4KWrL67n7Iljvza0ny.jpg",
+      "releaseInfo": "2015",
+      "imdbRating": "7.2",
+      "genres": [
+        "Comedy"
+      ],
+      "description": "Comedy about one big happy family and their sometimes awkward, often hilarious and ultimately beautiful milestone moments as told by its various members.  Of the three siblings, middle child Matt may have just found his true love, his co-worker, Colleen; his coddled youngest brother, Greg, and his wife, Jen, are overwhelmed by the birth of their first child; and the eldest, Heather, and her husband, Tim, are dreading their impending empty nest so much, they're considering having another baby. Their parents are Joan the family's adoring matriarch who would do anything for her kids - as long as she agrees with it - and John, the gregarious patriarch who's searching for ways to soften the blow of turning 70. As the family's lives unfold in four short stories each week, they try to savor these little pieces of time that flash by but stay with you forever, because these moments add up to what life's all about."
+    },
+    {
+      "id": "tt33043892",
+      "type": "series",
+      "name": "Dexter: Resurrection",
+      "poster": "https://image.tmdb.org/t/p/w500/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "8.5",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "description": "Set 10 weeks after Dexter: New Blood, Dexter Morgan chases a missing Harrison to New York City, where Captain Angel Batista is hot on their trail from way down in Miami."
+    },
+    {
+      "id": "tt33539520",
+      "type": "series",
+      "name": "Neagley",
+      "poster": "https://image.tmdb.org/t/p/w500/lKOPmO0ah17ogQ9hWg7lSd40kIr.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uYOYLFQ4q7asuhdiKXCqGaeAQUH.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.9",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Crime"
+      ],
+      "description": "Frances Neagley is a private investigator in Chicago and former military colleague of Jack Reacher in the Army's 110th Special Investigations Unit. When she learns that a beloved friend from her past has been killed in a suspicious accident, she becomes hell-bent on justice."
+    },
+    {
+      "id": "tt35934755",
+      "type": "series",
+      "name": "Below",
+      "poster": "https://image.tmdb.org/t/p/w500/vgLqqhMUbljp585qPp1EFCyJtcz.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cn0feYcDvVzVjUDoXa1O8sRgzz.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.0",
+      "genres": [
+        "Drama",
+        "Mystery"
+      ],
+      "description": "When a mysterious sea creature terrorizes a small Newfoundland town, a hard-bitten fisherman and his family fight to protect their close-knit community."
+    },
+    {
+      "id": "tt14688458",
+      "type": "series",
+      "name": "Silo",
+      "poster": "https://image.tmdb.org/t/p/w500/r2QXomqKjkKHVtYGGtkf2l2Y7go.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lfxJ4XNXClsJTKhweJtV4644lya.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "8.2",
+      "genres": [
+        "Sci-Fi & Fantasy",
+        "Drama"
+      ],
+      "description": "In a ruined and toxic future, thousands live in a giant silo deep underground. After its sheriff breaks a cardinal rule and residents die mysteriously, engineer Juliette starts to uncover shocking secrets and the truth about the silo."
+    },
+    {
+      "id": "tt31974367",
+      "type": "series",
+      "name": "The Beast in Me",
+      "poster": "https://image.tmdb.org/t/p/w500/jxf7JCfIMvGONWTNUIJ068sFixK.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ylW0m5UztyyL4YFu8EC6usUHLF.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.1",
+      "genres": [
+        "Drama",
+        "Mystery"
+      ],
+      "description": "A famous author is pulled into a twisted mind game with her rich, powerful new neighbor — who might be a murderer."
+    },
+    {
+      "id": "tt14118188",
+      "type": "series",
+      "name": "Monster High",
+      "poster": "https://image.tmdb.org/t/p/w500/fuf98MRlB2Adc7eaacNcWusgDbU.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tC9StHZlOb5mbvoZr7HXB4Q8rQn.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "7.8",
+      "genres": [
+        "Animation",
+        "Family",
+        "Kids",
+        "Comedy"
+      ],
+      "description": "Based on the Monster High franchise, Clawdeen Wolf arrives at Monster High with a dark secret. With the help of her friends Draculaura and Frankie Stein, she is able to embrace her true monster heart and save the school from total destruction."
+    },
+    {
+      "id": "tt2531336",
+      "type": "series",
+      "name": "Lupin",
+      "poster": "https://image.tmdb.org/t/p/w500/h6Z2oogE4mJk2uffdtIlLhb0EHx.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jgAZYiuRV37pCxmhx8NTdhE36RL.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "7.7",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "description": "Inspired by the adventures of Arsène Lupin, gentleman thief Assane Diop sets out to avenge his father for an injustice inflicted by a wealthy family."
+    },
+    {
+      "id": "tt11743610",
+      "type": "series",
+      "name": "The Terminal List",
+      "poster": "https://image.tmdb.org/t/p/w500/xyFAzP7RKK8cARCSalIZ9A9T0jV.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2qS2LGqsAyT1NEDeIj24Hp2IR10.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "8.0",
+      "genres": [
+        "Action & Adventure",
+        "Drama"
+      ],
+      "description": "Navy SEAL Commander James Reece turns to vengeance as he investigates the mysterious forces behind the murder of his entire platoon. Free from the military's command structure, Reece applies the lessons he's learned from nearly two decades of warfare to hunt down the people responsible."
+    },
+    {
+      "id": "tt10888876",
+      "type": "series",
+      "name": "Love & Anarchy",
+      "poster": "https://image.tmdb.org/t/p/w500/c8iN8MnIP27AbUkEPtI4DeCNJv9.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/je9fPvvkmc2TVRXpW45BGgNLGFj.jpg",
+      "releaseInfo": "2020",
+      "imdbRating": "7.1",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "description": "A married consultant and a young IT tech kick off a flirty game that challenges societal norms — and leads them to re-evaluate their entire lives."
+    },
+    {
+      "id": "tt14923244",
+      "type": "series",
+      "name": "The Winchesters",
+      "poster": "https://image.tmdb.org/t/p/w500/oyleYabGfn6c50bIo4M3c7ogrfL.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kGXNlhU9YBfchZlr1Ju7RivzeGC.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "7.5",
+      "genres": [
+        "Action & Adventure",
+        "Sci-Fi & Fantasy",
+        "Drama"
+      ],
+      "description": "Before Sam and Dean, there was John and Mary. Told from the perspective of narrator Dean Winchester, this is the epic, untold love story of how John met Mary, and how they put it all on the line to not only save their love, but the entire world."
+    },
+    {
+      "id": "tt30003786",
+      "type": "series",
+      "name": "The Great Indian Kapil Show",
+      "poster": "https://image.tmdb.org/t/p/w500/3KMCmGDlYLlJ8zGOhCs6f3FZcnj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/w8L2oVjsSRZdZ1Wcszot9cKZMRO.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.2",
+      "genres": [
+        "Talk",
+        "Comedy"
+      ],
+      "description": "Comedian Kapil Sharma hosts this laugh-out-loud variety talk show with celebrity guests, hilarious antics and his signature supporting cast."
+    },
+    {
+      "id": "tt31510819",
+      "type": "series",
+      "name": "MobLand",
+      "poster": "https://image.tmdb.org/t/p/w500/5Xc7WpWsgflfgEMoBlf9TmWhfbH.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/h0OC7ouop8YLwbAVfS3UUE2Lw4T.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "8.7",
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "description": "Two mob families clash in a war that threatens to topple empires and lives."
+    },
+    {
+      "id": "tt13210838",
+      "type": "series",
+      "name": "The Gentlemen",
+      "poster": "https://image.tmdb.org/t/p/w500/tw3tzfXaSpmUZIB8ZNqNEGzMBCy.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yG1wltFmkX5c5ocACKfpX0tp3SY.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.9",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Crime"
+      ],
+      "description": "When aristocratic Eddie inherits the family estate, he discovers that it's home to an enormous weed empire — and its proprietors aren't going anywhere."
+    },
+    {
+      "id": "tt10293938",
+      "type": "series",
+      "name": "Outer Banks",
+      "poster": "https://image.tmdb.org/t/p/w500/ovDgO2LPfwdVRfvScAqo9aMiIW.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fGk5GVPP7qfEHr8b9pzS6AWsOmV.jpg",
+      "releaseInfo": "2020",
+      "imdbRating": "8.2",
+      "genres": [
+        "Action & Adventure",
+        "Mystery"
+      ],
+      "description": "On a North Carolina island of haves and have-nots, John B and his tight-knit crew of friends find mystery and adventure while hunting for lost treasure."
+    },
+    {
+      "id": "tt31491435",
+      "type": "series",
+      "name": "Tires",
+      "poster": "https://image.tmdb.org/t/p/w500/cNHTFUV39qyEsm7edSaJdSqJYtJ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xyS9R7Dno812rPLzpN4gJrDUUFd.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "6.9",
+      "genres": [
+        "Comedy"
+      ],
+      "description": "At his father's auto shop, a hapless manager strives to improve customer service and drive profits while keeping his troublemaking cousin in line."
+    },
+    {
+      "id": "tt26545992",
+      "type": "series",
+      "name": "Lanterns",
+      "poster": "https://image.tmdb.org/t/p/w500/rb94rKVIzLyfWufIN7WqLvadBDH.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wJjnJbVUwPz0GADAgpFt9nWtzUu.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.2",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Two intergalactic cops, new recruit John Stewart and Lantern legend Hal Jordan, are drawn into a dark, Earth-based mystery as they investigate a murder in the American heartland."
+    },
+    {
+      "id": "tt9288030",
+      "type": "series",
+      "name": "Reacher",
+      "poster": "https://image.tmdb.org/t/p/w500/f1VCQIG2iCyOookdgOzwtUpwWC0.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/pF0qkRsrHkdYadPWY9AMeFZfcwk.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "8.1",
+      "genres": [
+        "Action & Adventure",
+        "Crime"
+      ],
+      "description": "Jack Reacher, a veteran military police investigator, has just recently entered civilian life. Reacher is a drifter, carrying no phone and the barest of essentials as he travels the country and explores the nation he once served."
+    },
+    {
+      "id": "tt21301278",
+      "type": "series",
+      "name": "Love Like the Galaxy",
+      "poster": "https://image.tmdb.org/t/p/w500/yrFtRnriHMa4qOkAuXzo7jcXQmp.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wNSLw756U5JQSpG6POYxHKL2KDH.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "7.7",
+      "genres": [
+        "Drama",
+        "Action & Adventure",
+        "War & Politics",
+        "Family",
+        "Comedy"
+      ],
+      "description": "Cheng Shaoshang, left behind by her parents who went off to war, faces challenges from a scheming aunt and struggles with estrangement from her family. Lacking love and security, she is cautious in choosing a marriage partner and meets three suitors: Ling Buyi, the emperor's adopted son; Yuan Shen, a talented figure from Bailu Mountain; and Lou Yao, an aristocrat. Despite a rocky path to love, Shaoshang remains steadfast. Her involvement with Ling Buyi leads them into a mystery surrounding his family and identity and together they confront a national crisis, growing through their experiences and upholding their ideals."
+    },
+    {
+      "id": "tt0813715",
+      "type": "series",
+      "name": "Heroes",
+      "poster": "https://image.tmdb.org/t/p/w500/lf0TcOkheYUZKpeh7c8lqJHNk5O.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zoetbPF7jYY0jjY5js3x6r1QjSW.jpg",
+      "releaseInfo": "2006",
+      "imdbRating": "7.4",
+      "genres": [
+        "Sci-Fi & Fantasy",
+        "Drama"
+      ],
+      "description": "Common people discover that they have super powers. Their lives intertwine as a devastating event must be prevented."
+    },
+    {
+      "id": "tt21908550",
+      "type": "series",
+      "name": "Vadhandhi",
+      "poster": "https://image.tmdb.org/t/p/w500/2EgR5kgv4yHbJpR3GutxzbGd4rw.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mRq7ZKtXp2eI52iQ2tLF2jWelLX.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "7.1",
+      "genres": [
+        "Mystery",
+        "Crime",
+        "Drama"
+      ],
+      "description": "Vivek, a diligent cop, takes charge of the investigation of the murder of a beautiful young girl, Velonie. The rumours about her that spring up post her death threatens to irrevocably damage Velonie's image, Vivek must wade through a web of half-truths and confusing leads to solve the case."
+    },
+    {
+      "id": "tt26656917",
+      "type": "series",
+      "name": "The Agency",
+      "poster": "https://image.tmdb.org/t/p/w500/zoLZbm5gtTQurjMxp5VOdHIpMmz.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/o9gr7EoGPDU1IIv8Buzm2neklUM.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.3",
+      "genres": [
+        "Drama",
+        "Mystery"
+      ],
+      "description": "Covert CIA agent Martian is ordered to abandon his undercover life and return to London Station. When the love he left behind unexpectedly reappears, their romance reignites, pitting his career, his real identity and his mission against his heart while hurling them both into a deadly game of international intrigue and espionage."
+    },
+    {
+      "id": "tt28077038",
+      "type": "series",
+      "name": "Pritam and Pedro",
+      "poster": "https://image.tmdb.org/t/p/w500/uA5hAexR9Xis3BzSOMKjNuYQUsj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/eAXSlqAJwpdsZ59G10lao9OJ4SG.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.2",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery",
+        "Comedy"
+      ],
+      "description": "The dynamic between the two contrasting personalities, a seasoned cop who prefers old-school methods and a tech-savvy cop who relies on modern technology for investigations, as they navigate their partnership in solving crimes."
+    },
+    {
+      "id": "tt9018736",
+      "type": "series",
+      "name": "Avatar: The Last Airbender",
+      "poster": "https://image.tmdb.org/t/p/w500/lzZpWEaqzP0qVA5nkCc5ASbNcSy.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xUB3xFMgsHgPmdWnUWkHTJ03vHa.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.8",
+      "genres": [
+        "Action & Adventure",
+        "Sci-Fi & Fantasy",
+        "Drama",
+        "Family"
+      ],
+      "description": "A young boy known as the Avatar must master the four elemental powers to save a world at war — and fight a ruthless enemy bent on stopping him."
+    },
+    {
+      "id": "tt11198330",
+      "type": "series",
+      "name": "House of the Dragon",
+      "poster": "https://image.tmdb.org/t/p/w500/7V0Ebks0GgpKvQ7QbLAIdX5dos4.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/577eXC8wFQT0eUrJcgznSiFPRmk.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "8.4",
+      "genres": [
+        "Sci-Fi & Fantasy",
+        "Drama",
+        "Action & Adventure"
+      ],
+      "description": "The Targaryen dynasty is at the absolute apex of its power, with more than 15 dragons under their yoke. Most empires crumble from such heights. In the case of the Targaryens, their slow fall begins when King Viserys breaks with a century of tradition by naming his daughter Rhaenyra heir to the Iron Throne. But when Viserys later fathers a son, the court is shocked when Rhaenyra retains her status as his heir, and seeds of division sow friction across the realm."
+    },
+    {
+      "id": "tt8628658",
+      "type": "series",
+      "name": "Lovely Horribly",
+      "poster": "https://image.tmdb.org/t/p/w500/z4H7HDScnXW270yFqjk7aGquNml.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8euBWjpN9NJhEXwq8YCih3WqYzW.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "6.0",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "description": "An actor and a screenwriter find their lives entwined by more than just work as the drama they're writing starts to play out in their real lives."
+    },
+    {
+      "id": "tt35870921",
+      "type": "series",
+      "name": "Raakh",
+      "poster": "https://image.tmdb.org/t/p/w500/r6SEQaSUmtl6S076AEDd5qkLaAD.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hAuYDYBgLJ1qIPoAOM7yOD56uCp.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.7",
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "description": "When two teenagers vanish, a close-knit family is shattered and the city is left on edge. Determined to uncover the truth, a relentless officer leads a nationwide manhunt that pulls him deep into a world of violence and human depravity."
+    },
+    {
+      "id": "tt34771210",
+      "type": "series",
+      "name": "I Will Find You",
+      "poster": "https://image.tmdb.org/t/p/w500/pb9oYHHNzauiCQZT03MpDAg46GI.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yOna5ZGXrvWO2HdOCKcahx2sCDN.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.1",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Crime"
+      ],
+      "description": "Wrongfully imprisoned for murdering his own son, a father sets out on a desperate rescue mission after learning the boy may still be alive."
+    },
+    {
+      "id": "tt34809853",
+      "type": "series",
+      "name": "Teach You a Lesson",
+      "poster": "https://image.tmdb.org/t/p/w500/fMECSPrTmRClSViMsXFYmiYIcWP.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/sGitHICLzIQQBiwE67lZLy6W67u.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "9.3",
+      "genres": [
+        "Action & Adventure",
+        "Drama",
+        "Comedy"
+      ],
+      "description": "An inspector from the Educational Rights Protection Bureau (ERPB) who is authorized by the government to use physical intervention and unconventional methods to discipline delinquent students and reform the educational system."
+    },
+    {
+      "id": "tt10530900",
+      "type": "series",
+      "name": "Gullak",
+      "poster": "https://image.tmdb.org/t/p/w500/arn3mvRYSrEqO7vaKbH8QxM8EEK.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/t0J74zw5N5Ux7CvvBtIHvjnSB4n.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "7.7",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Family"
+      ],
+      "description": "Set in quaint by-lanes in the heart of India, Gullak is a collection of disarming and relatable tales of the Mishra family."
+    },
+    {
+      "id": "tt35668375",
+      "type": "series",
+      "name": "Glory",
+      "poster": "https://image.tmdb.org/t/p/w500/juAQ7fFQGu2n3A2gW5tfNub1cW8.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/o9rD068PXoATK5H5Z3W2sJ4fA60.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.1",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Action & Adventure"
+      ],
+      "description": "In a small-town boxing hub, two brothers investigate a shocking murder while navigating a troubled reunion with their father, a renowned coach."
+    },
+    {
+      "id": "tt26766517",
+      "type": "series",
+      "name": "Brown",
+      "poster": "https://image.tmdb.org/t/p/w500/nRXe63wEpuoujZIQ4uMWI0VgmV2.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2ACQpK11dYsmwtqJRAJ9IrEyeKe.jpg",
+      "releaseInfo": "2026",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "description": "Brown is a recovering alcoholic, who works for Kolkata Police and has to investigate the murder of a young woman from a well-known family."
+    },
+    {
+      "id": "tt1600194",
+      "type": "series",
+      "name": "Hawaii Five-0",
+      "poster": "https://image.tmdb.org/t/p/w500/sIdCKlmM2nU4akIvFQaAIiU8YES.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tLccUh3uazZ9TkLhe53UwprJhI4.jpg",
+      "releaseInfo": "2010",
+      "imdbRating": "7.7",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Action & Adventure"
+      ],
+      "description": "Steve McGarrett returns home to Oahu, in order to find his father's killer. The governor offers him the chance to run his own task force (Five-0). Steve's team is joined by Chin Ho Kelly, Danny \"Danno\" Williams, and Kono Kalakaua."
+    },
+    {
+      "id": "tt15399640",
+      "type": "series",
+      "name": "Lawmen: Bass Reeves",
+      "poster": "https://image.tmdb.org/t/p/w500/94OpFcIZ3ZExqyJgrYafo41tZSt.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/KwKRSJ1bSES8hORdQQn34QwH3V.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "7.0",
+      "genres": [
+        "Drama"
+      ],
+      "description": "The story of Bass Reeves, the legendary lawman of the wild West, is brought to life. Reeves worked in the post-Reconstruction era as a federal peace officer in the Indian Territory, capturing over 3,000 of the most dangerous criminals without ever being wounded—and is believed to be the inspiration for The Lone Ranger."
+    },
+    {
+      "id": "tt34991493",
+      "type": "series",
+      "name": "Dutton Ranch",
+      "poster": "https://image.tmdb.org/t/p/w500/xsiecCxd8lkcAluw0wWwbW5CwSv.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ewlmL0nxo2lLqBj69upgp2gjHpV.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "9.1",
+      "genres": [
+        "Western",
+        "Drama"
+      ],
+      "description": "Rip Wheeler and Beth Dutton gamble everything on a new life in South Texas, but the promise of building a future far from the ghosts of Yellowstone quickly collides with brutal new realities and a rival ranch that will stop at nothing to protect its empire."
+    },
+    {
+      "id": "tt39333617",
+      "type": "series",
+      "name": "Perfect Crown",
+      "poster": "https://image.tmdb.org/t/p/w500/ocXkHSslrSWMz2ZJGl5MjF6dQr3.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/6ekykPwvAywJRjFEnUoCFWTO9O3.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.9",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "description": "In 21st-century Korea under a constitutional monarchy, a chaebol heiress with everything but status tries to take control of her future after crossing paths with a lonely prince with nothing but his title. Together, bound by a contract marriage, they begin a class-defying romance to rewrite destiny."
+    },
+    {
+      "id": "tt5768840",
+      "type": "series",
+      "name": "Bring It On, Ghost",
+      "poster": "https://image.tmdb.org/t/p/w500/6tPDqJOnOPDwYv2CN7OPE29UoS.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/s2YOthQx4KxrUrNH6YxeFXzeaAX.jpg",
+      "releaseInfo": "2016",
+      "imdbRating": "8.0",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Hyun-ji, a 19-year-old ghost meets exorcist Park Bong-pal. They team up to listen to and solve the problems of various ghosts in order to help them rest peacefully."
+    },
+    {
+      "id": "tt21088136",
+      "type": "series",
+      "name": "Criminal Record",
+      "poster": "https://image.tmdb.org/t/p/w500/kpnfeVRExCutHXFVXzaSdT8tAJl.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/Q9FMVA1UvX8cnNImaZc0dlpMdB.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "6.5",
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "description": "In the heart of London, an anonymous phone call draws two brilliant detectives—a young woman in the early stages of her career and a well-connected man determined to protect his legacy—into a fight to correct an old miscarriage of justice."
+    },
+    {
+      "id": "tt30826447",
+      "type": "series",
+      "name": "The Four Seasons",
+      "poster": "https://image.tmdb.org/t/p/w500/w09XeYl096pwES8riRMZwEA9rnh.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xJATsbyFLf4LMtJBOco08RNxqPE.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "6.9",
+      "genres": [
+        "Comedy"
+      ],
+      "description": "The decades-long friendship between three married couples is tested when one divorces, complicating their tradition of quarterly weekend getaways."
+    },
+    {
+      "id": "tt30217222",
+      "type": "series",
+      "name": "Murder Mindfully",
+      "poster": "https://image.tmdb.org/t/p/w500/rt6SspSLBl5PqWXGstR7HlUM3Nj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rsLZK4xAw1Oun0T5UWfG213qalP.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.6",
+      "genres": [
+        "Drama",
+        "Comedy",
+        "Crime"
+      ],
+      "description": "When mafia lawyer Björn attends a mindfulness class to find a better work-life balance, he discovers surprising new coping strategies — including murder."
+    },
+    {
+      "id": "tt28118211",
+      "type": "series",
+      "name": "A Good Girl's Guide to Murder",
+      "poster": "https://image.tmdb.org/t/p/w500/pVV62HbgLP7JsZv096XmjPZtjdP.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8zLyVhEsH6SM9diX7CUUWcaRlk0.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.5",
+      "genres": [
+        "Drama",
+        "Crime",
+        "Mystery"
+      ],
+      "description": "Five years after the death of schoolgirl Andie Bell, Pippa Fitz-Amobi sets out to uncover what really happened to her. Sal Singh, Andie's boyfriend, admitted to the murder before taking his own life, but Pip doesn't believe he's responsible and teams up with Sal's brother Ravi to uncover the truth. If Sal Singh isn't a murderer and the real killer is still out there, how far will they go to keep Pip from finding out the truth?"
+    },
+    {
+      "id": "tt30460310",
+      "type": "series",
+      "name": "Spider-Noir",
+      "poster": "https://image.tmdb.org/t/p/w500/oD8WSVqz84ZRfelkr7JPeJwR9Iv.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/6t2FvBr9DS8MOq0m5FAwPBCdAW5.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.3",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Crime"
+      ],
+      "description": "Ben Reilly, an aging and down on his luck private investigator in 1930s New York, is forced to grapple with his past life as the city's one and only superhero."
+    },
+    {
+      "id": "tt14596630",
+      "type": "series",
+      "name": "Yumi's Cells",
+      "poster": "https://image.tmdb.org/t/p/w500/wb0ysW1H4bjceY551Dh4VW2jOzF.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4TJG9k0u1WZfs9iwhLpHshnryaR.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "8.1",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "description": "Yumi is a 30-year old, ordinary woman who struggles with expressing her feelings. Told from the perspective of the many brain cells in her head, she experiences growth in both her love life, her career, and finds happiness in the small joys of everyday life."
+    },
+    {
+      "id": "tt6111130",
+      "type": "series",
+      "name": "S.W.A.T.",
+      "poster": "https://image.tmdb.org/t/p/w500/1l7vsAIkqOzrqiPwjO27Cb5QdfJ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7j4ug9B6JXVeh5HhQjjPScrdj4Z.jpg",
+      "releaseInfo": "2017",
+      "imdbRating": "8.0",
+      "genres": [
+        "Crime",
+        "Action & Adventure",
+        "Drama"
+      ],
+      "description": "A Los Angeles S.W.A.T. sergeant is assigned to lead a highly skilled unit in the community where he grew up. Torn between loyalty to the streets, where the cops are sometimes the enemy, and allegiance to his brothers in blue, he strategically straddles the two worlds."
+    },
+    {
+      "id": "tt27557289",
+      "type": "series",
+      "name": "The Boroughs",
+      "poster": "https://image.tmdb.org/t/p/w500/oKxBWbXmnWFO2Wh1QRTtshdfIRa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/iftYIh1OjJb99EOTHIrDcx59zWb.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.2",
+      "genres": [
+        "Sci-Fi & Fantasy",
+        "Mystery"
+      ],
+      "description": "In a seemingly perfect retirement community, a crew of unlikely heroes must stop an otherworldly threat from stealing the one thing they don't have: time."
+    },
+    {
+      "id": "tt34440854",
+      "type": "series",
+      "name": "The WONDERfools",
+      "poster": "https://image.tmdb.org/t/p/w500/jj7AYkz2OLRDL1wfJmjTXyWQ5I4.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/y2u7d8evmnTivi3LaVql01Sfea4.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.7",
+      "genres": [
+        "Action & Adventure",
+        "Comedy",
+        "Sci-Fi & Fantasy",
+        "Drama"
+      ],
+      "description": "A goofy group of townies stumbles into superpowers and fights rising evil as doomsday panic grows in this wild, turn-of-the-century action comedy."
+    },
+    {
+      "id": "tt14879018",
+      "type": "series",
+      "name": "Running Point",
+      "poster": "https://image.tmdb.org/t/p/w500/66EyhDRHAFqE6OQDasY7Nz2LXTw.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xY3RLTXgV0IHmyPAE97p3ePWY1R.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.3",
+      "genres": [
+        "Comedy"
+      ],
+      "description": "A reformed party girl must prove herself as a businesswoman when she's unexpectedly put in charge of her family's pro basketball team."
+    }
+  ]
+}

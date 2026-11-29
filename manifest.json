@@ -1,0 +1,17 @@
+{
+  "id": "com.sadmanhadi.bdcatalogs",
+  "version": "1.0.0",
+  "name": "DhakaFlix & MovieLinkBD",
+  "description": "Home catalogs for DhakaFlix and MovieLinkBD movies and series.",
+  "resources": ["catalog"],
+  "types": ["movie", "series"],
+  "idPrefixes": ["tt"],
+  "catalogs": [
+    { "type": "movie", "id": "dhakaflix-movies", "name": "DhakaFlix Movies" },
+    { "type": "series", "id": "dhakaflix-series", "name": "DhakaFlix Series" },
+    { "type": "movie", "id": "dhakaflix-hindi-south", "name": "DhakaFlix Hindi & South" },
+    { "type": "movie", "id": "movielinkbd-movies", "name": "MovieLinkBD Movies" },
+    { "type": "series", "id": "movielinkbd-series", "name": "MovieLinkBD Series" },
+    { "type": "movie", "id": "movielinkbd-bangla-hindi", "name": "MovieLinkBD Bangla & Hindi" }
+  ]
+}
