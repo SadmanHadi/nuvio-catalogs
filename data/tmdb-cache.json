@@ -7960,5 +7960,150 @@
       "description": "A brand new original theatrical film that depicts what happens after the \"Alicization\" arc, long-awaited by fans. The new story of \"Sword Art Online\" is finally about to begin!"
     },
     "ts": 1796037051273
+  },
+  "tmdb-detail|tv|60863": {
+    "detail": {
+      "name": "Haikyu!!",
+      "poster_path": "/8WEr48swcqe89Zsy5sdrGCASlIg.jpg",
+      "backdrop_path": "/zr1MDQCPVB5uJEHxiO6Tukn4OjH.jpg",
+      "releaseInfo": "2014",
+      "imdbRating": "8.6",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Drama"
+      ],
+      "description": "Inspired by a small-statured pro volleyball player, Hinata creates a volleyball team in his last year of middle school. Unfortunately the team is matched up against the \"King of the Court\" Tobio Kageyama’s team in their first tournament and inevitably lose. After the crushing defeat, Hinata vows to surpass Kageyama After entering high school, Hinata joins the volleyball team only to find that Tobio has also joined."
+    },
+    "ts": 1796087729090
+  },
+  "tmdb-detail|tv|46261": {
+    "detail": {
+      "name": "Fairy Tail",
+      "poster_path": "/AsfCVSHnFnUnbepLucvIB1N30Il.jpg",
+      "backdrop_path": "/bifZUqMGfI2WdPMLKQAiTsJbwCj.jpg",
+      "releaseInfo": "2009",
+      "imdbRating": "7.9",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Comedy",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Lucy is a 17-year-old girl, who wants to be a full-fledged mage. One day when visiting Harujion Town, she meets Natsu, a young man who gets sick easily by any type of transportation. But Natsu isn't just any ordinary kid, he's a member of one of the world's most infamous mage guilds: Fairy Tail."
+    },
+    "ts": 1796087729111
+  },
+  "tmdb-detail|tv|240411": {
+    "detail": {
+      "name": "Dan Da Dan",
+      "poster_path": "/6qfZAOEUFIrbUH3JvePclx1nXzz.jpg",
+      "backdrop_path": "/uNTrRKIOyKYISthoeizghtXPEOK.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "8.5",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Comedy",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "In a bet to prove whether ghosts or aliens exist, two high schoolers face terrifying paranormal threats, gain superpowers and maybe even fall in love?!"
+    },
+    "ts": 1796087729202
+  },
+  "movie|the garden of sinners chapter 1 thanatos overlooking view|2007": {
+    "meta": {
+      "id": "tt1155650",
+      "type": "movie",
+      "name": "The Garden of Sinners: Overlooking View",
+      "poster": "https://image.tmdb.org/t/p/w500/bMmHdhAM1xCQTQ4O3XhXLuXQ0k.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/x4pfbhYvn0Nr5mYqBkJAD9LwLoD.jpg",
+      "releaseInfo": "2007",
+      "imdbRating": "6.7",
+      "genres": [
+        "Animation",
+        "Crime",
+        "Action",
+        "Fantasy",
+        "Mystery"
+      ],
+      "description": "The story starts following an incident: a young girl jumps from the top of a building. The image provokes a certain dread, as the girl appears to have been a corpse even before she jumped. The case is dismissed, yet more and more of these suicides occur, and all from the same building. Thus began the rumour, that a ghost inhabited the rooftop of the building."
+    },
+    "ts": 1796087729242
+  },
+  "movie|code geass lelouch of the rebellion i initiation|2017": {
+    "meta": {
+      "id": "tt8100900",
+      "type": "movie",
+      "name": "Code Geass: Lelouch of the Rebellion I - Initiation",
+      "poster": "https://image.tmdb.org/t/p/w500/lRfTNdwfcXnECZXeZswMOSV3q36.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cU9HXBinAA0Q67pWlsj0kpKfsG3.jpg",
+      "releaseInfo": "2017",
+      "imdbRating": "7.1",
+      "genres": [
+        "Science Fiction",
+        "Animation",
+        "Drama",
+        "Action"
+      ],
+      "description": "The world is at war. Lelouch Lamperouge, an exiled prince, encounters a strange girl known as C.C., who gifts him with a great power. With this ability, Lelouch can get anyone to do as he wills. But the power of Geass: is it a blessing…or a curse?"
+    },
+    "ts": 1796087729256
+  },
+  "movie|code geass lelouch of the rebellion ii transgression|2018": {
+    "meta": {
+      "id": "tt9598270",
+      "type": "movie",
+      "name": "Code Geass: Lelouch of the Rebellion II - Transgression",
+      "poster": "https://image.tmdb.org/t/p/w500/wENcjUrDmCj6gyhSSdA39U8RbIQ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/de94egii0q7C6GZu6gFTJS6MeMB.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "7.0",
+      "genres": [
+        "Science Fiction",
+        "Animation",
+        "Drama",
+        "Action"
+      ],
+      "description": "Having achieved miraculous victories in a series of battles against the Britannian Army, Lelouch Lamperouge has brought the Black Knights, his paramilitary organization, to a more powerful state than ever before. Nothing seems impossible for him when he utilizes his military strength, intellect, and Geass power of absolute obedience. However, obstacles in the face of the uprising never cease, putting Lelouch in a difficult predicament. Most worryingly, Kururugi Suzaku's combat prowess and the appearance of a mysterious child named V.V. threaten to put an end Lelouch's great rebellion."
+    },
+    "ts": 1796087729259
+  },
+  "movie|mobile suit gundam hathaway the sorcery of nymph circe|2026": {
+    "meta": {
+      "id": "tt32915652",
+      "type": "movie",
+      "name": "MOBILE SUIT GUNDAM HATHAWAY The Sorcery of Nymph Circe",
+      "poster": "https://image.tmdb.org/t/p/w500/6YkVpc9Dn1L2FHNlLOybpSKeGc7.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/dp9FPgUwPc2XIXYct2cQ1PgFv7f.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.0",
+      "genres": [
+        "Animation",
+        "Science Fiction",
+        "War",
+        "Drama"
+      ],
+      "description": "Hathaway Noa plans his attack on the Adelaide Conference while Federation officer Kenneth Sleg prepares to defend it. With each man pursuing his own goal, Gigi Andalucia heads to Hong Kong to fulfill a role of her own."
+    },
+    "ts": 1796087729435
+  },
+  "movie|chao|2025": {
+    "meta": {
+      "id": "tt36592916",
+      "type": "movie",
+      "name": "ChaO",
+      "poster": "https://image.tmdb.org/t/p/w500/mhatkIu25HQ4orQTunuFNQZzrFl.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tsItQhylPPcoD5qtEHfsG5Pm4mH.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "8.1",
+      "genres": [
+        "Animation",
+        "Fantasy",
+        "Romance"
+      ],
+      "description": "In a futuristic world where humans and mermaids coexist, the life of mild-mannered office worker Stephan is upended when he is suddenly proposed to by Chao — a princess from the mermaid kingdom. With no time to make sense of what's happening, Stephan soon finds himself living with the unpredictable, wholehearted Chao, and her sincere love begins to break down his emotional barriers."
+    },
+    "ts": 1796087729609
   }
 }
