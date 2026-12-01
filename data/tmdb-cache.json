@@ -8105,5 +8105,96 @@
       "description": "In a futuristic world where humans and mermaids coexist, the life of mild-mannered office worker Stephan is upended when he is suddenly proposed to by Chao — a princess from the mermaid kingdom. With no time to make sense of what's happening, Stephan soon finds himself living with the unpredictable, wholehearted Chao, and her sincere love begins to break down his emotional barriers."
     },
     "ts": 1796087729609
+  },
+  "series|koe ga dasenai shoujo wa kanojo ga yasashi sugiru to omotteiru|": {
+    "meta": null,
+    "ts": 1796150775803
+  },
+  "movie|fate stay night heavens feel ii lost butterfly|2019": {
+    "meta": {
+      "id": "tt8091892",
+      "type": "movie",
+      "name": "Fate/stay night: Heaven's Feel II. Lost Butterfly",
+      "poster": "https://image.tmdb.org/t/p/w500/4tS0iyKQBDFqVpVcH21MSJwXZdq.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/Amvdexp1W0uqqSEkWlYjM9nDJfa.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "7.1",
+      "genres": [
+        "Animation",
+        "Action",
+        "Fantasy",
+        "Drama",
+        "Romance"
+      ],
+      "description": "Shirou has lost his Servant, Saber, and is no longer a Master in the Holy Grail War. Despite this, he refuses to leave the battle, determined to protect Sakura. Meanwhile, a mysterious shadow engulfs the city, killing Masters and Servants one by one. As Shirou faces new dangers, Sakura is drawn deeper into her own destiny as a mage."
+    },
+    "ts": 1796150775835
+  },
+  "tmdb-detail|tv|83121": {
+    "detail": {
+      "name": "Kaguya-sama: Love Is War",
+      "poster_path": "/5khbC6AuNgnvnoDbjIMKCOhEtIc.jpg",
+      "backdrop_path": "/dJ8yrSokdTMnhKJw06MllSfCegb.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "8.5",
+      "genres": [
+        "Comedy",
+        "Animation"
+      ],
+      "description": "Considered a genius due to having the highest grades in the country, Miyuki Shirogane leads the prestigious Shuchiin Academy's student council as its president, working alongside the beautiful and wealthy vice president Kaguya Shinomiya. The two are often regarded as the perfect couple by students despite them not being in any sort of romantic relationship."
+    },
+    "ts": 1796150775836
+  },
+  "tmdb-detail|tv|312949": {
+    "detail": {
+      "name": "Chainsmoker Cat",
+      "poster_path": "/m7AnmAtTDC5qfEp3BcLSSJerBzM.jpg",
+      "backdrop_path": "/4ei68OmZr0XHnN82OjiV8GBqfyN.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.1",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Catgirl Yani struggles to pay her rent and keep a job while feeding her smoking habit. As her loved ones' concerns grow, she must rethink her future."
+    },
+    "ts": 1796150775863
+  },
+  "tmdb-detail|tv|286345": {
+    "detail": {
+      "name": "Though I Am an Inept Villainess",
+      "poster_path": "/yZHCMXL2xYS988rYxR1D8YrTzeD.jpg",
+      "backdrop_path": "/iNhtAnOhqQjiw7NMHrWbUw8mh4w.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.0",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Just as His Highness’s favored butterfly Reirin is beloved by the prince, jealous “court sewer rat” Keigetsu uses magic to swap their bodies—and their destinies. With a looming execution, Reirin embraces her new, healthy body, while Keigetsu learns Reirin’s life isn’t what it seems as she’s pulled into an inner-court conspiracy."
+    },
+    "ts": 1796150775875
+  },
+  "movie|fate stay night heavens feel iii spring song|2020": {
+    "meta": {
+      "id": "tt8092118",
+      "type": "movie",
+      "name": "Fate/stay night: Heaven's Feel III. Spring Song",
+      "poster": "https://image.tmdb.org/t/p/w500/hIK5kEdFwOHnHTa06ntTVSfG9im.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tLfQZkB4yBlO1h5WMIFLJgHYcZD.jpg",
+      "releaseInfo": "2020",
+      "imdbRating": "7.8",
+      "genres": [
+        "Animation",
+        "Romance",
+        "Fantasy",
+        "Action",
+        "Drama"
+      ],
+      "description": "The battle rages on as Shirou continues to protect Sakura, now consumed by the darkness. He joins forces with Rin to end the Holy Grail War, while Illyasviel, who knows the truth behind it, confronts her fate. Amidst the chaos, Zouken plots to manipulate Sakura for his own desires. The final fight begins."
+    },
+    "ts": 1796150775892
   }
 }
