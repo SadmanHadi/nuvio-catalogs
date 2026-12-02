@@ -8196,5 +8196,38 @@
       "description": "The battle rages on as Shirou continues to protect Sakura, now consumed by the darkness. He joins forces with Rin to end the Holy Grail War, while Illyasviel, who knows the truth behind it, confronts her fate. Amidst the chaos, Zouken plots to manipulate Sakura for his own desires. The final fight begins."
     },
     "ts": 1796150775892
+  },
+  "tmdb-detail|tv|12971": {
+    "detail": {
+      "name": "Dragon Ball Z",
+      "poster_path": "/tusvRAKTvKseubkfepvYkNHx5xH.jpg",
+      "backdrop_path": "/ydf1CeiBLfdxiyNTpskM0802TKl.jpg",
+      "releaseInfo": "1989",
+      "imdbRating": "8.4",
+      "genres": [
+        "Animation",
+        "Sci-Fi & Fantasy",
+        "Action & Adventure"
+      ],
+      "description": "Now happily married and with a son, martial arts champion Goku must defend Earth from a series of extraterrestrial invaders bent on destruction."
+    },
+    "ts": 1796227111719
+  },
+  "series|dark machine the animation|2026": {
+    "meta": {
+      "id": "tt39390769",
+      "type": "series",
+      "name": "DARK MACHINE THE ANIMATION",
+      "poster": "https://image.tmdb.org/t/p/w500/hNNba8tLjCgRGcTSKcB1E0kpBhG.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fvzlpOEJS2eIPtcIwQi4oYcBwdh.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.0",
+      "genres": [
+        "Animation",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "“Find Senki,” those were the final words of Kairi’s grandfather and now his mission. DARK MACHINE, a new and captivating eSport game, transformed Japan’s economy. The most powerful player controls it with the title Senki. Now, on the seventh Senki, Kairi plays to finally meet them and ultimately take claim. Will he be able to hold his own, though?"
+    },
+    "ts": 1796227111736
   }
 }
