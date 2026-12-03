@@ -8229,5 +8229,124 @@
       "description": "“Find Senki,” those were the final words of Kairi’s grandfather and now his mission. DARK MACHINE, a new and captivating eSport game, transformed Japan’s economy. The most powerful player controls it with the title Senki. Now, on the seventh Senki, Kairi plays to finally meet them and ultimately take claim. Will he be able to hold his own, though?"
     },
     "ts": 1796227111736
+  },
+  "movie|jump shorts|": {
+    "meta": null,
+    "ts": 1796320838124
+  },
+  "tmdb-detail|tv|302020": {
+    "detail": {
+      "name": "TETSURYO! Meet with Tetsudou Musume",
+      "poster_path": "/rvByMyqAdcziOnJQkQYa8ghNueF.jpg",
+      "backdrop_path": "/3jnuPu5CMCDWX7h9JM7SAuF2Ick.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.0",
+      "genres": [
+        "Animation",
+        "Comedy"
+      ],
+      "description": "Misaki wants to escape her everyday life and set out on a journey somewhere. And while she doesn’t yet know what she will be in the future, Misaki knows for certain that she wants to find something she is passionate about. Soon after arriving on campus to start her college life, she meets the members of the Railway Travel Club. Misaki’s heart now beats with excitement for the new world that lies ahead on the railway."
+    },
+    "ts": 1796320838129
+  },
+  "movie|takopii no genzai arigatou mata ashita|2026": {
+    "meta": null,
+    "ts": 1796320838204
+  },
+  "movie|made in abyss mezameru shinpi|": {
+    "meta": {
+      "id": "tt38864557",
+      "type": "movie",
+      "name": "Made in Abyss: Mezameru Shinpi",
+      "poster": "https://image.tmdb.org/t/p/w500/7HfBlYDlMVaHnvd7NEpZLd8r7FO.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7vZSK3hXn9fNiaij2YjvNXdwOUn.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "5.5",
+      "genres": [
+        "Animation",
+        "Science Fiction",
+        "Fantasy",
+        "Adventure"
+      ],
+      "description": "Sequel to Made in Abyss: The Golden City of the Scorching Sun."
+    },
+    "ts": 1796320838382
+  },
+  "movie|one piece film god valley|2027": {
+    "meta": {
+      "id": "tt44733971",
+      "type": "movie",
+      "name": "ONE PIECE FILM GOD VALLEY",
+      "poster": "https://image.tmdb.org/t/p/w500/9lcarbZWxHwaCtURhUIOJ5zaFjW.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rqUTReetczemvN1HMv4rvxKcPV8.jpg",
+      "releaseInfo": "2027",
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Action",
+        "Animation"
+      ],
+      "description": "An adaptation of the God Valley Incident from the One Piece manga."
+    },
+    "ts": 1796320838395
+  },
+  "series|with vengeance sincerely your broken saintess|2026": {
+    "meta": {
+      "id": "tt36986811",
+      "type": "series",
+      "name": "With Vengeance, Sincerely, Your Broken Saintess",
+      "poster": "https://image.tmdb.org/t/p/w500/hAjtpAeDK389pBGzssHEw82DLip.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3Yl6mfqbyRPRKCHBmWoqANKrxPw.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "6.2",
+      "genres": [
+        "Animation",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Lua is a saintess candidate who possesses the power of healing. But her ability had one flaw: she could only heal others by transferring their wounds onto herself. Because of this, others bullied her, calling her the \"Fallen Saintess.\" But it didn't bother Lua because her best friend Arianne always stood up for her.\n\nOne day, Lua's crush, Commander Garrett, was on the brink of death from a beast attack. Lua healed him, which left her on the verge of death. When she woke up, she learned that all the credit was given to Arianne, and she finally saw her best friend's true color. Devastated, Lua is lost and helpless when the second prince appears in front of her with a tempting offer. What would happen to Lua as she begins her new life as a villainess?"
+    },
+    "ts": 1796320838404
+  },
+  "movie|attack on titan part i crimson bow and arrow|2014": {
+    "meta": {
+      "id": "tt3646944",
+      "type": "movie",
+      "name": "Attack on Titan: Crimson Bow and Arrow",
+      "poster": "https://image.tmdb.org/t/p/w500/k4E04qJvSTQYUPOpYp5YYvdrdcc.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/sUnJT97Fp9uHkwwhuIzAxtxs3wO.jpg",
+      "releaseInfo": "2014",
+      "imdbRating": "8.1",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "description": "When man-eating Titans first appeared 100 years ago, humans found safety behind massive walls that stopped the giants in their tracks. But the safety they have had for so long is threatened when a colossal Titan smashes through the barriers, causing a flood of the giants into what had been the humans' safe zone."
+    },
+    "ts": 1796320838557
+  },
+  "series|koudo ni hattatsu shita igaku wa mahou to kubetsu ga tsukanai|2027": {
+    "meta": null,
+    "ts": 1796320838562
+  },
+  "movie|attack on titan part ii wings of freedom|2015": {
+    "meta": {
+      "id": "tt3646946",
+      "type": "movie",
+      "name": "Attack on Titan: Wings of Freedom",
+      "poster": "https://image.tmdb.org/t/p/w500/53iOetezK5fJsABy1XykJw4WRq3.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/dSHJ9JRiuGwhhdS819ifScoYx7x.jpg",
+      "releaseInfo": "2015",
+      "imdbRating": "8.2",
+      "genres": [
+        "Animation",
+        "Action",
+        "Fantasy",
+        "Adventure"
+      ],
+      "description": "As the Trost District is reclaimed from the Titans, Eren is taken under the wing of Captain Levi and his squad, who decide to try and teach him to master his mysterious abilities."
+    },
+    "ts": 1796320838567
   }
 }
