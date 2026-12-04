@@ -8348,5 +8348,131 @@
       "description": "As the Trost District is reclaimed from the Titans, Eren is taken under the wing of Captain Levi and his squad, who decide to try and teach him to master his mysterious abilities."
     },
     "ts": 1796320838567
+  },
+  "series|jojo no kimyou na bouken steel ball run 4th 6th stage|2027": {
+    "meta": null,
+    "ts": 1796378843445
+  },
+  "series|welsh and shedar|2026": {
+    "meta": {
+      "id": "tt46653736",
+      "type": "series",
+      "name": "Welsh & Shedar",
+      "poster": "https://image.tmdb.org/t/p/w500/dmOW3kfhfm4BOqINfsifY6QL64o.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8iJ4IPl8BPVOL7C6lFKq2zeLdDs.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.5",
+      "genres": [
+        "Action & Adventure",
+        "Animation"
+      ],
+      "description": "Zabelle Sheran Sharm, queen of Bonta and guardian of the Ebony Dofus, dreams of uniting the nations of the World of Twelve. But her tyrannical reign and thirst for power have plunged the lands into misery. A prophecy, proclaimed by her son Shedar, foretells her fall and that a boy with azure blue eyes will bring an end to her power.\n\nThis boy is Welsh, a young cook from Brassica. His life is upended when a black dragon, Asalar, attacks his village. To save his world, Welsh must find the Ivory Dofus, the only artifact capable of defeating Zabelle. Accompanied by his faithful friend Béchamel and the adventurers Joris and Khan Karkass, Welsh discovers his true origins and embraces his fate as a hero. Together, they must face unsuspected dangers to free the World of Twelve from Zabelle's clutches."
+    },
+    "ts": 1796378843483
+  },
+  "series|petitcure precure fairies|2026": {
+    "meta": {
+      "id": "tt36295071",
+      "type": "series",
+      "name": "PetitCure ~Precure Fairies~",
+      "poster": "https://image.tmdb.org/t/p/w500/gFOHk8WTmEMvVh2QGL9CuhgGuAn.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2FMxYPOOLcpjmKB7uVTn9Y5K0K9.jpg",
+      "releaseInfo": "2025",
+      "genres": [
+        "Animation"
+      ],
+      "description": "Get all Cure and Relaxed with PetitCure, Precure's first series featuring \"Little Friends.\""
+    },
+    "ts": 1796378843465
+  },
+  "movie|detective conan the two great detectives|2027": {
+    "meta": null,
+    "ts": 1796378843479
+  },
+  "tmdb-detail|tv|65844": {
+    "detail": {
+      "name": "KONOSUBA - God's blessing on this wonderful world!",
+      "poster_path": "/oRaOeQlwktbGSd2T31FYAcgHZlh.jpg",
+      "backdrop_path": "/rvZJxD36tKoglL8fXoMMWKGQfM.jpg",
+      "releaseInfo": "2016",
+      "imdbRating": "8.5",
+      "genres": [
+        "Action & Adventure",
+        "Animation",
+        "Comedy",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "After a traffic accident, Kazuma Sato’s  disappointingly brief life was supposed to be over, but he wakes up to  see a beautiful girl before him. She claims to be a goddess, Aqua, and  asks if he would like to go to another world and bring only one thing  with him. Kazuma decides to bring the goddess herself, and they are  transported to a fantasy world filled with adventure, ruled by a demon  king. Now Kazuma only wants to live in peace, but Aqua wants to solve  many of this world’s problems, and the demon king will only turn a blind  eye for so long…"
+    },
+    "ts": 1796378843502
+  },
+  "tmdb-detail|tv|204832": {
+    "detail": {
+      "name": "MASHLE: MAGIC AND MUSCLES",
+      "poster_path": "/hfSh6ISwUvtvihITPMK6TPOWarK.jpg",
+      "backdrop_path": "/p1swd15DRtCnNj20U904dbXeVsi.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "8.3",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "This is a world of magic where magic is used for everything. But deep in the forest exists a young man who spends his time training and bulking up. He can't use magic, but he enjoys a peaceful life with his father. But one day, his life is put in danger! Will his muscular body protect him from the magic users who are out to get him? Powerfully trained muscles crush magic as this abnormal magical fantasy begins!"
+    },
+    "ts": 1796378843527
+  },
+  "tmdb-detail|tv|117465": {
+    "detail": {
+      "name": "Hell's Paradise",
+      "poster_path": "/1V9I7SvZbYoMbSvdtnlkkq9SB1k.jpg",
+      "backdrop_path": "/zlXW7Y5LvqTQBlhalMKc0gUrYYE.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "8.2",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "For a chance at a pardon, a ninja assassin joins other condemned criminals on a journey to a mysterious island to retrieve an elixir of immortality."
+    },
+    "ts": 1796378843527
+  },
+  "movie|meitantei conan futari no sherlock|2027": {
+    "meta": null,
+    "ts": 1796378843528
+  },
+  "tmdb-detail|tv|120089": {
+    "detail": {
+      "name": "SPY x FAMILY",
+      "poster_path": "/7NAvPYPAu7MeHwP8E9sn81PqsRh.jpg",
+      "backdrop_path": "/lysUnU6V0VfcthDbviuVlIqgHOR.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "8.5",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Comedy"
+      ],
+      "description": "A spy, an assassin and a telepath come together to pose as a family, each for their own reasons, while hiding their true identities from each other."
+    },
+    "ts": 1796378843548
+  },
+  "tmdb-detail|tv|65676": {
+    "detail": {
+      "name": "My Teen Romantic Comedy SNAFU",
+      "poster_path": "/sb5MNoeZGHX21qvtwhmizUsJJqq.jpg",
+      "backdrop_path": "/5VL7HC4aeLhepAaGxaQBUBWgIGo.jpg",
+      "releaseInfo": "2013",
+      "imdbRating": "8.2",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Drama"
+      ],
+      "description": "So exactly what’s going to happen when Hachiman Hikigaya, an isolated high school student with no friends, no interest in making any and a belief that everyone else’s supposedly great high school experiences are either delusions or outright lies, is coerced by a well meaning faculty member into joining the one member “Volunteer Services Club” run by Yukino Yukinoshita, who’s smart, attractive and generally considers everyone in her school to be her complete inferior?"
+    },
+    "ts": 1796378843571
   }
 }
