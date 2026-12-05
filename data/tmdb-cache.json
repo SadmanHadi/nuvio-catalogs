@@ -8543,5 +8543,60 @@
       "description": "The war is over, and Violet Evergarden needs a job. Scarred and emotionless, she takes a job as a letter writer to understand herself and her past."
     },
     "ts": 1796440976596
+  },
+  "movie|haikyuu vs chiisana kyojin|": {
+    "meta": null,
+    "ts": 1796475534116
+  },
+  "tmdb-detail|tv|62110": {
+    "detail": {
+      "name": "Assassination Classroom",
+      "poster_path": "/qf0l0nQ2t06Es3cSXflqx6l6vsJ.jpg",
+      "backdrop_path": "/dOCpqck500K9JmdEIOye6Ivmoip.jpg",
+      "releaseInfo": "2015",
+      "imdbRating": "8.4",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "The students of Class 3-E have a mission: kill their teacher before graduation. He has already destroyed the moon, and has promised to destroy the Earth if he can not be killed within a year. But how can this class of misfits kill a tentacled monster, capable of reaching Mach 20 speed, who may be the best teacher any of them have ever had?"
+    },
+    "ts": 1796475534116
+  },
+  "tmdb-detail|tv|76121": {
+    "detail": {
+      "name": "DARLING in the FRANXX",
+      "poster_path": "/m6R8gI3brohD6izeVCXFmuGeV2m.jpg",
+      "backdrop_path": "/tKh3pc5MEjCIGV7hSJX76qi8aGA.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "8.5",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Sci-Fi & Fantasy",
+        "Comedy"
+      ],
+      "description": "The distant future: Humanity established the mobile fort city, Plantation, upon the ruined wasteland. Within the city were pilot quarters, Mistilteinn, otherwise known as the “Birdcage.” That is where the children live... Their only mission in life was the fight. Their enemies are the mysterious giant organisms known as Kyoryu. The children operate robots known as FRANXX in order to face these still unseen enemies. Among them was a boy who was once called a child prodigy: Code number 016, Hiro. One day, a mysterious girl called Zero Two appears in front of Hiro. “I’ve found you, my Darling.”"
+    },
+    "ts": 1796475534171
+  },
+  "tmdb-detail|tv|100565": {
+    "detail": {
+      "name": "86 EIGHTY-SIX",
+      "poster_path": "/1RAD6bMQayJPoO8ry4vJy3GwCYt.jpg",
+      "backdrop_path": "/lSlL2CAPSDJ9gf2MZX0x2u2inKX.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "8.1",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy",
+        "War & Politics"
+      ],
+      "description": "Called “Juggernaut,” these are the unmanned combat drones developed by the Republic of San Magnolia in answer to the attacks by the autonomous unmanned drones of the neighboring Empire of Giad, the “Legion”. But they’re only unmanned in name. In reality, they are piloted by the Eighty-sixers—those considered to be less than human and treated as mere tools. Determined to achieve his own mysterious ends, Shin, the captain of Spearhead Squadron, which is comprised of Eighty-sixers, continues to fight a hopeless war on a battlefield where only death awaits him."
+    },
+    "ts": 1796475534219
   }
 }
