@@ -8478,5 +8478,70 @@
   "series|steel ball run jojos bizarre adventure 4th 6th stage|2027": {
     "meta": null,
     "ts": 1796415871870
+  },
+  "tmdb-detail|tv|46671": {
+    "detail": {
+      "name": "The Future Diary",
+      "poster_path": "/lQ466CW06VQ30SbHupdLLfxF234.jpg",
+      "backdrop_path": "/eziTZNETERfYgflR9RENyy5QhSo.jpg",
+      "releaseInfo": "2011",
+      "imdbRating": "7.5",
+      "genres": [
+        "Action & Adventure",
+        "Animation",
+        "Drama",
+        "Mystery"
+      ],
+      "description": "Reality quickly unravels when antisocial Yukiteru is called into a death match against 11 other mentally scarred individuals. Each player has a prophetic device tuned to their personality, giving them control over their future—and the fate of their foes."
+    },
+    "ts": 1796440976383
+  },
+  "movie|rakuen tsuihou kokoro no resonance|2026": {
+    "meta": null,
+    "ts": 1796440976383
+  },
+  "movie|detective conan fallen angel of the highway|2026": {
+    "meta": {
+      "id": "tt39123115",
+      "type": "movie",
+      "name": "Detective Conan: Fallen Angel of the Highway",
+      "poster": "https://image.tmdb.org/t/p/w500/vvOk7a7k7Sp6UdHcqV4baRlK6CC.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zT5S4GNs8Eu2gIkGORoN6yC1uE2.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.1",
+      "genres": [
+        "Action",
+        "Animation",
+        "Mystery",
+        "Crime"
+      ],
+      "description": "When a string of deadly highway incidents begin, Conan Edogawa's investigations point towards an orchestrated plot rather than mere accidents. As he uncovers a conspiracy involving hidden identities and advanced technology, the case escalates into a high-speed race against time to stop a calculating mastermind before more lives are lost."
+    },
+    "ts": 1796440976422
+  },
+  "movie|bang dream its mygo haru no hidamari mayoi neko|2024": {
+    "meta": null,
+    "ts": 1796440976469
+  },
+  "series|ghost meets gal|2026": {
+    "meta": null,
+    "ts": 1796440976508
+  },
+  "tmdb-detail|tv|75214": {
+    "detail": {
+      "name": "Violet Evergarden",
+      "poster_path": "/61EwFPqc0r1uJo6la49J55F8bQ8.jpg",
+      "backdrop_path": "/2e2AEk7Jmn8CztM62hoUyEEWw0B.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "8.5",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Sci-Fi & Fantasy",
+        "War & Politics"
+      ],
+      "description": "The war is over, and Violet Evergarden needs a job. Scarred and emotionless, she takes a job as a letter writer to understand herself and her past."
+    },
+    "ts": 1796440976596
   }
 }
