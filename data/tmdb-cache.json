@@ -8659,5 +8659,62 @@
       "description": "January 1999: Apprentice mage Azaka Kokutou, Mikiya's younger sister, has been ordered by her mentor, Touko Aozaki, to investigate a certain incident in which fairies steal the memories of students at Azaka's school, Reien Academy. Azaka launches an investigation with the help of Shiki."
     },
     "ts": 1796507092362
+  },
+  "tmdb-detail|tv|278196": {
+    "detail": {
+      "name": "The Summer Hikaru Died",
+      "poster_path": "/x0wiTO87UMiVCUe24nKaHlp7AIc.jpg",
+      "backdrop_path": "/fhkZqCjCE8GIxyqfKfknIQBmdns.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "8.1",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Mystery",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Six months ago, Hikaru vanished for a week. Now, as his best friend Yoshiki senses something amiss and confronts him, the harrowing truth emerges."
+    },
+    "ts": 1796525983068
+  },
+  "movie|girls und panzer saishuushou 5|2026": {
+    "meta": null,
+    "ts": 1796525983074
+  },
+  "series|nezumi kun no chokki tv|2026": {
+    "meta": null,
+    "ts": 1796525983112
+  },
+  "movie|persona 3 the movie 2 midsummer knights dream|2014": {
+    "meta": {
+      "id": "tt3898504",
+      "type": "movie",
+      "name": "Persona3 THE MOVIE #2 Midsummer Knight's Dream",
+      "poster": "https://image.tmdb.org/t/p/w500/zkt5xjY2sLBKvdpZ46MBW3baVTk.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9aWh6kgDcveGnPCQ3BomxadMwOL.jpg",
+      "releaseInfo": "2014",
+      "imdbRating": "7.2",
+      "genres": [
+        "Animation",
+        "Fantasy",
+        "Adventure"
+      ],
+      "description": "After realizing the value of life and the importance of his own allies, Makoto finally got his smile back. He finds himself learning more about those comrades and getting closer to them. Makoto wishes that everything will continue just as they are. However, little by little, the pieces and people in Makoto's new, happy life begin to fall apart."
+    },
+    "ts": 1796525983120
+  },
+  "tmdb-detail|tv|285797": {
+    "detail": {
+      "name": "Koupen-chan",
+      "poster_path": "/3nm8laFJMcJ4QsGfqWmJtuVStLr.jpg",
+      "backdrop_path": "/cWELfrOJoS7E4X4vFeC2cP5bOmN.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "8.0",
+      "genres": [
+        "Animation"
+      ],
+      "description": "Koupen-chan is an adorable baby emperor penguin who spreads positivity and cheer."
+    },
+    "ts": 1796525983164
   }
 }
