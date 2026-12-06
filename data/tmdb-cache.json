@@ -6075,7 +6075,7 @@
   },
   "series|steel ball run jojos bizarre adventure 2nd 3rd stage|2026": {
     "meta": null,
-    "ts": 1795947733584
+    "ts": 1796561744096
   },
   "tmdb-detail|tv|46298": {
     "detail": {
@@ -6146,7 +6146,7 @@
   },
   "series|jojo no kimyou na bouken steel ball run 2nd and 3rd stage|2026": {
     "meta": null,
-    "ts": 1795947733972
+    "ts": 1796561744170
   },
   "tmdb-detail|tv|312359": {
     "detail": {
@@ -6671,7 +6671,7 @@
   },
   "series|false memory 2026|2026": {
     "meta": null,
-    "ts": 1795947734768
+    "ts": 1796561744570
   },
   "tmdb-detail|tv|321518": {
     "detail": {
@@ -6874,7 +6874,7 @@
   },
   "series|jiyi guanli ju 2026|2026": {
     "meta": null,
-    "ts": 1795947735342
+    "ts": 1796561744643
   },
   "movie|fate stay night heavens feel i presage flower|2017": {
     "meta": {
@@ -7168,7 +7168,7 @@
   },
   "series|holo no graffiti|2019": {
     "meta": null,
-    "ts": 1795947736528
+    "ts": 1796561744098
   },
   "movie|gundam g no reconguista iv gekitou ni sakebu ai|2022": {
     "meta": null,
@@ -7325,11 +7325,11 @@
   },
   "series|now that i can control reality with a mouse cursor im gonna click away on the girls|2026": {
     "meta": null,
-    "ts": 1795947737400
+    "ts": 1796561744169
   },
   "series|mouse cursor de genjitsu wo sousa dekiru you ni natta node onnanoko wo ippai click shimasu|2026": {
     "meta": null,
-    "ts": 1795947737690
+    "ts": 1796561744204
   },
   "tmdb-detail|tv|223911": {
     "detail": {
@@ -7397,7 +7397,7 @@
   },
   "series|hololive alternative teaser pvs|2021": {
     "meta": null,
-    "ts": 1795947738331
+    "ts": 1796561744281
   },
   "series|shinguang dailiren iii part two|": {
     "meta": null,
@@ -8716,5 +8716,74 @@
       "description": "Koupen-chan is an adorable baby emperor penguin who spreads positivity and cheer."
     },
     "ts": 1796525983164
+  },
+  "movie|kumi to tulip|2015": {
+    "meta": {
+      "id": "tt14147268",
+      "type": "movie",
+      "name": "Kumi and Tulip",
+      "poster": "https://image.tmdb.org/t/p/w500/9WDkSNGI5Qe9fnlYkX4wZhnUBvQ.jpg",
+      "releaseInfo": "2015",
+      "imdbRating": "4.0",
+      "genres": [
+        "Animation",
+        "Family",
+        "Science Fiction"
+      ],
+      "description": "Kumi is a little girl who lives in a world with sparkling metal skyscrapers, and where robots support everything. Kumi's playground is a garden by one of those skyscrapers with a man-made water fountain, artificial vegetation, and digital water and butterflies. Kumi meets an old man who visits the park every day to paint the artificial flowers. The old man tells Kumi of when he discovered a \"breathing\" tulip sprouting amidst the artificial flowers, and the two decide to watch over the tulip together as it grows. (From ANN)"
+    },
+    "ts": 1796561744103
+  },
+  "movie|haikyu the movie talent and sense|2017": {
+    "meta": {
+      "id": "tt7328554",
+      "type": "movie",
+      "name": "Haikyu!! The Movie: Talent and Sense",
+      "poster": "https://image.tmdb.org/t/p/w500/zstCDlJbuLfZYHNCYygI4syDwrd.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zdxaHMnyGdNl9xoksAsCl8HGeuE.jpg",
+      "releaseInfo": "2017",
+      "imdbRating": "7.9",
+      "genres": [
+        "Animation",
+        "Drama"
+      ],
+      "description": "A compilation film depicting the match against Aoba Johsai High School in the second season of the anime series. It will also include new scenes portraying what happened after the match."
+    },
+    "ts": 1796561744179
+  },
+  "series|maiden blood|2027": {
+    "meta": null,
+    "ts": 1796561744284
+  },
+  "tmdb-detail|tv|284751": {
+    "detail": {
+      "name": "The Guy She Was Interested In Wasn't a Guy at All",
+      "poster_path": "/ylaAAp6YaVD9rJBepBZ12VpZugM.jpg",
+      "backdrop_path": "/tZXyWrgYODo6toSrlbVLl46JhGH.jpg",
+      "releaseInfo": "2027",
+      "imdbRating": "",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Drama"
+      ],
+      "description": "Fashionable and upbeat high schooler Aya falls head over heels for an employee at a local CD shop. He's got an air of mystery about him, great style, and an impeccable music taste. Little does she know—this supposedly male employee is actually her female classmate Mitsuki! Mitsuki generally keeps to herself, but since her seat is right next to Aya's, she can't help but be extremely aware of the other's crush. Revealing the truth is out of the question for Mitsuki—but perhaps getting closer to Aya wouldn't be so bad…"
+    },
+    "ts": 1796561745055
+  },
+  "tmdb-detail|tv|235758": {
+    "detail": {
+      "name": "Alya Sometimes Hides Her Feelings in Russian",
+      "poster_path": "/hfnzByZIRj6rx8xaxzS2zDilei1.jpg",
+      "backdrop_path": "/3197ZU1CWDjdFsmqvWPZGXAYaoi.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "8.1",
+      "genres": [
+        "Animation",
+        "Comedy"
+      ],
+      "description": "Alya is a transfer student enjoying popularity at her new high school, often sporting a cold shoulder while earning high marks in class. She ignores her nerdy classmate, Kuze Masachika, except for when she blurts out a flirtatious line to him in Russian. Little does she know, Kuze understands Russian, though he pretends not to. Let’s see where this wacky love story takes them!"
+    },
+    "ts": 1796561745094
   }
 }
