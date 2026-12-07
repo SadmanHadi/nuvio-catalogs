@@ -8785,5 +8785,43 @@
       "description": "Alya is a transfer student enjoying popularity at her new high school, often sporting a cold shoulder while earning high marks in class. She ignores her nerdy classmate, Kuze Masachika, except for when she blurts out a flirtatious line to him in Russian. Little does she know, Kuze understands Russian, though he pretends not to. Let’s see where this wacky love story takes them!"
     },
     "ts": 1796561745094
+  },
+  "movie|kabaneri of the iron fortress life that burns|2017": {
+    "meta": {
+      "id": "tt38069220",
+      "type": "movie",
+      "name": "Kabaneri of the Iron Fortress: Life That Burns",
+      "poster": "https://image.tmdb.org/t/p/w500/reReCsvViMiN5fXJ9PIDK5obZez.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/aqpw8FjW800Pu9CwfhyRKrhfdHb.jpg",
+      "releaseInfo": "2017",
+      "imdbRating": "7.7",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Action",
+        "Science Fiction"
+      ],
+      "description": "In the midst of an industrial revolution, the people of Hinomoto fight hordes of undead creatures, known as Kabane, using powerful armored trains. (Compilation film of the second half of the original TV series.)"
+    },
+    "ts": 1796612519506
+  },
+  "movie|kabaneri of the iron fortress light that gathers|2016": {
+    "meta": {
+      "id": "tt37529471",
+      "type": "movie",
+      "name": "Kabaneri of the Iron Fortress: Light That Gathers",
+      "poster": "https://image.tmdb.org/t/p/w500/tewA14DJyonCowjFhhMD7itLg6.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/aqpw8FjW800Pu9CwfhyRKrhfdHb.jpg",
+      "releaseInfo": "2016",
+      "imdbRating": "7.9",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Action",
+        "Science Fiction"
+      ],
+      "description": "In the midst of an industrial revolution, the people of Hinomoto fight hordes of undead creatures, known as Kabane, using powerful armored trains. (Compilation film of the first half of the original TV series.)"
+    },
+    "ts": 1796612519510
   }
 }
