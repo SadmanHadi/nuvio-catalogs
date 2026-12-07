@@ -7758,7 +7758,7 @@
   },
   "movie|doukyuusei classmates|2016": {
     "meta": null,
-    "ts": 1796003610676
+    "ts": 1796654734951
   },
   "movie|persona 3 the movie 1 spring of birth|2013": {
     "meta": {
@@ -7780,7 +7780,7 @@
   },
   "movie|doukyuusei|2016": {
     "meta": null,
-    "ts": 1796003610695
+    "ts": 1796654735042
   },
   "series|shiguang dailiren iii part two|": {
     "meta": null,
@@ -8823,5 +8823,21 @@
       "description": "In the midst of an industrial revolution, the people of Hinomoto fight hordes of undead creatures, known as Kabane, using powerful armored trains. (Compilation film of the first half of the original TV series.)"
     },
     "ts": 1796612519510
+  },
+  "tmdb-detail|tv|65930": {
+    "detail": {
+      "name": "My Hero Academia",
+      "poster_path": "/phuYuzqWW9ru8EA3HVjE9W2Rr3M.jpg",
+      "backdrop_path": "/3ILMlmC30QUnYkY3XEBOyJ82Dqu.jpg",
+      "releaseInfo": "2016",
+      "imdbRating": "8.6",
+      "genres": [
+        "Action & Adventure",
+        "Animation",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Izuku has dreamt of being a hero all his life—a lofty goal for anyone, but especially challenging for a kid with no superpowers. That’s right, in a world where eighty percent of the population has some kind of super-powered \"quirk,\" Izuku was unlucky enough to be born completely normal. But that’s not enough to stop him from enrolling in one of the world’s most prestigious hero academies."
+    },
+    "ts": 1796654734885
   }
 }
