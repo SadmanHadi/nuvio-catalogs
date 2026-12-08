@@ -8857,5 +8857,93 @@
       "description": "After the collapse of the Destiny Plan proposed by Dullindal, Cagalli has been working to bring about a peaceful new order by establishing a global peace monitoring agency called COMPS (pronounced \"Compass\"). In C.E.74, the great war is over but Shinn has yet to decide what course he should follow. When a mobile suit that survived many past battlefields is stolen from COMPS's temporary base on Onogoro Island, Shinn and his comrades once again throw themselves into battle."
     },
     "ts": 1796705407982
+  },
+  "tmdb-detail|tv|12609": {
+    "detail": {
+      "name": "Dragon Ball",
+      "poster_path": "/onCLyCOgszTIyyVs2XKYSkKPOPG.jpg",
+      "backdrop_path": "/30L49n4Dhn7dzuGG50GV3ybMhC3.jpg",
+      "releaseInfo": "1986",
+      "imdbRating": "8.3",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Young Goku sets off on a quest with his teenage friend Bulma to find the seven Dragon Balls, which grant whoever possesses them a single wish."
+    },
+    "ts": 1796751967126
+  },
+  "movie|ghost in the shell arise border 1 ghost pain|2013": {
+    "meta": {
+      "id": "tt2636124",
+      "type": "movie",
+      "name": "Ghost in the Shell: Arise - Border 1: Ghost Pain",
+      "poster": "https://image.tmdb.org/t/p/w500/p0kHK9nJoLzpqa6tqOzPgPkdxYN.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/j2ExXeaolTgJzWPgX1n3jfy3KBH.jpg",
+      "releaseInfo": "2013",
+      "imdbRating": "7.0",
+      "genres": [
+        "Action",
+        "Animation",
+        "Crime",
+        "Science Fiction"
+      ],
+      "description": "The story is set in 2027, one year after the end of the fourth non-nuclear war. New Port City is still reeling from the war's aftermath when it suffers a bombing caused by a self-propelled mine. Then, a military member implicated in arms-dealing bribes is gunned down.  During the investigation, Public Security Section's Daisuke Aramaki encounters Motoko Kusanagi, the cyborg, wizard-level hacker assigned to the military's 501st Secret Unit. Batou, a man with the \"eye that does not sleep,\" suspects that Kusanagi is the one behind the bombing. The Niihama Prefectural Police detective Togusa is pursuing his own dual cases of the shooting death and a prostitute's murder. Motoko herself is being watched by the 501st Secret Unit's head Kurutsu and cyborg agents."
+    },
+    "ts": 1796751967199
+  },
+  "movie|pok mon wild card|2027": {
+    "meta": {
+      "id": "tt44925696",
+      "type": "movie",
+      "name": "Pokémon: Wild Card",
+      "poster": "https://image.tmdb.org/t/p/w500/93AksDzu58UNQbGI7dftHtWDJpC.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/sUjH2D1cGuat7AV6prW11j9Yy1f.jpg",
+      "genres": [
+        "Animation",
+        "Fantasy"
+      ],
+      "description": "With his secret weapon—a Mimikyu card—Mikiya spends his days battling on a neon-lit bridge in Fukuoka, Japan. Seeking stronger opponents, he departs the city and sets out across the country, meeting other players with \"wild cards\" of their own."
+    },
+    "ts": 1796751967492
+  },
+  "movie|puella magi madoka magica the movie part 2 eternal|2012": {
+    "meta": {
+      "id": "tt2205948",
+      "type": "movie",
+      "name": "Puella Magi Madoka Magica the Movie Part I: Beginnings",
+      "poster": "https://image.tmdb.org/t/p/w500/kJjtXLRR1mV7kEUuSnCKDEmN94G.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4YbVJmtXjRL3tmbVHbhZoHqCOka.jpg",
+      "releaseInfo": "2012",
+      "imdbRating": "7.6",
+      "genres": [
+        "Thriller",
+        "Animation",
+        "Fantasy"
+      ],
+      "description": "Madoka Kaname, an ordinary middle-schooler, along with her best friend Sayaka Miki, are offered the chance to have any wish they want granted by the mysterious Kyubey, and become magical girls and fight witches. However, fellow magical girl Homura Akemi seems intent on stopping Madoka from becoming a magical girl at any cost. Puella Magi Madoka Magica the Movie Part I: Beginnings is a retelling of the first half of the TV anime series."
+    },
+    "ts": 1796751967662
+  },
+  "movie|berserk the golden age arc i the egg of the king|2012": {
+    "meta": {
+      "id": "tt2210479",
+      "type": "movie",
+      "name": "Berserk: The Golden Age Arc I - The Egg of the King",
+      "poster": "https://image.tmdb.org/t/p/w500/bIOHfyVo1mU2dGrn4hZHELsRe41.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/v7GQxa9ZmdMZjt4JwZF54mvAiTv.jpg",
+      "releaseInfo": "2012",
+      "imdbRating": "7.3",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Drama"
+      ],
+      "description": "Guts, an immensely strong sword-for-hire, has little direction in his life, simply fighting one battle after the next. However, this all changes suddenly when he meets and is bested by Griffith, a beautiful and charismatic young man who leads the Band of the Hawk mercenary army. After Guts joins the Band and the relationship between the two men begins to blossom, Casca, the tough, lone swordswoman in the Band of the Hawk, struggles to accept Guts and the influence he has on the world around her.  While the two men begin to fight together, Griffith continues to rise to power, all seemingly in order to reach his mysterious, prophesied goals. What lengths will Guts and Griffith go to in order to reach these goals, and where will fate take the two men?"
+    },
+    "ts": 1796751967665
   }
 }
