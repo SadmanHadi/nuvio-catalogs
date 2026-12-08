@@ -7734,7 +7734,7 @@
   },
   "movie|date a live f last date|2027": {
     "meta": null,
-    "ts": 1796003610612
+    "ts": 1796705408007
   },
   "movie|berserk the golden age arc ii the battle for doldrey|2012": {
     "meta": {
@@ -7840,7 +7840,7 @@
   },
   "movie|kaijuu 8 gou kanketsu hen|": {
     "meta": null,
-    "ts": 1796037050757
+    "ts": 1796705408004
   },
   "tmdb-detail|tv|82739": {
     "detail": {
@@ -8839,5 +8839,23 @@
       "description": "Izuku has dreamt of being a hero all his life—a lofty goal for anyone, but especially challenging for a kid with no superpowers. That’s right, in a world where eighty percent of the population has some kind of super-powered \"quirk,\" Izuku was unlucky enough to be born completely normal. But that’s not enough to stop him from enrolling in one of the world’s most prestigious hero academies."
     },
     "ts": 1796654734885
+  },
+  "movie|mobile suit gundam seed freedom zero|2027": {
+    "meta": {
+      "id": "tt34424243",
+      "type": "movie",
+      "name": "Mobile Suit Gundam SEED FREEDOM ZERO",
+      "poster": "https://image.tmdb.org/t/p/w500/b3jkbA0cmpMQxxNh5bKrKNpq8Y8.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/z6HZ6lLu37UEz6cYmbD3dF1Wo7Z.jpg",
+      "releaseInfo": "2027",
+      "genres": [
+        "Science Fiction",
+        "Animation",
+        "Action",
+        "Drama"
+      ],
+      "description": "After the collapse of the Destiny Plan proposed by Dullindal, Cagalli has been working to bring about a peaceful new order by establishing a global peace monitoring agency called COMPS (pronounced \"Compass\"). In C.E.74, the great war is over but Shinn has yet to decide what course he should follow. When a mobile suit that survived many past battlefields is stolen from COMPS's temporary base on Onogoro Island, Shinn and his comrades once again throw themselves into battle."
+    },
+    "ts": 1796705407982
   }
 }
