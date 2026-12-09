@@ -8945,5 +8945,41 @@
       "description": "Guts, an immensely strong sword-for-hire, has little direction in his life, simply fighting one battle after the next. However, this all changes suddenly when he meets and is bested by Griffith, a beautiful and charismatic young man who leads the Band of the Hawk mercenary army. After Guts joins the Band and the relationship between the two men begins to blossom, Casca, the tough, lone swordswoman in the Band of the Hawk, struggles to accept Guts and the influence he has on the world around her.  While the two men begin to fight together, Griffith continues to rise to power, all seemingly in order to reach his mysterious, prophesied goals. What lengths will Guts and Griffith go to in order to reach these goals, and where will fate take the two men?"
     },
     "ts": 1796751967665
+  },
+  "tmdb-detail|tv|24835": {
+    "detail": {
+      "name": "Clannad",
+      "poster_path": "/2Js34XrgobWACykMn3kAmHSYmOf.jpg",
+      "backdrop_path": "/vB7HwJNhlRA9tPViK32bK0hVCmb.jpg",
+      "releaseInfo": "2007",
+      "imdbRating": "8.3",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Drama",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Tomoya Okazaki is a third year high school student resentful of his life. His mother passed away from a car accident when he was younger, causing his father to resort to alcohol and cigarettes. This results in fights between the two until Tomoya's shoulder is injured in a fight. Since then, Tomoya has had distant relationships with his father, causing him to become a delinquent over time. While on a walk to school, he meets a strange girl named Nagisa Furukawa who is a year older, but is repeating due to illness. Due to this, she is often alone as most of her friends have moved on. The two begin hanging out and slowly, as time goes by, Tomoya finds his life shifting in a new direction."
+    },
+    "ts": 1796786426631
+  },
+  "movie|the garden of sinners chapter 4 garan no dou the hollow shrine|2008": {
+    "meta": {
+      "id": "tt1233474",
+      "type": "movie",
+      "name": "The Garden of Sinners: The Hollow Shrine",
+      "poster": "https://image.tmdb.org/t/p/w500/5jycWY9V9Chf8XlAwrjBSVWONTi.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uUqvPLW2hcKi3zIUoFA7CG61Az6.jpg",
+      "releaseInfo": "2008",
+      "imdbRating": "6.8",
+      "genres": [
+        "Animation",
+        "Fantasy",
+        "Action",
+        "Mystery"
+      ],
+      "description": "June 1998: After spending two years in a coma caused by a traffic accident, Shiki Ryougi awakens with amnesia. She is visited by Touko Aozaki, a wizard and proprietor of a studio called Garan no Dou. Shiki has lost not only the memory of her accident, but also any real sense that she's even alive. Strangely, enigmatic beings begin to attack her..."
+    },
+    "ts": 1796786426667
   }
 }
