@@ -8981,5 +8981,46 @@
       "description": "June 1998: After spending two years in a coma caused by a traffic accident, Shiki Ryougi awakens with amnesia. She is visited by Touko Aozaki, a wizard and proprietor of a studio called Garan no Dou. Shiki has lost not only the memory of her accident, but also any real sense that she's even alive. Strangely, enigmatic beings begin to attack her..."
     },
     "ts": 1796786426667
+  },
+  "series|ogami tsumiki to kinichijou|": {
+    "meta": null,
+    "ts": 1796887454729
+  },
+  "tmdb-detail|tv|67676": {
+    "detail": {
+      "name": "The Disastrous Life of Saiki K.",
+      "poster_path": "/tpym31HVeQgenaubvCxkMF3kFHy.jpg",
+      "backdrop_path": "/hI76O9slOz3vPkhQWWQoN36WyhG.jpg",
+      "releaseInfo": "2016",
+      "imdbRating": "8.3",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "High school sophomore Kusuo Saiki swore as a child that he would keep his psychic talents hidden, but his abilities still make his life difficult."
+    },
+    "ts": 1796887454753
+  },
+  "series|cookin idol ai mai main|2009": {
+    "meta": null,
+    "ts": 1796887454776
+  },
+  "movie|the garden of sinners recalled out summer extra chorus|2013": {
+    "meta": {
+      "id": "tt2983564",
+      "type": "movie",
+      "name": "The Garden of Sinners: Future Gospel",
+      "poster": "https://image.tmdb.org/t/p/w500/pGqY3fWs0f5Yg60hUzq1Qkv9Rf1.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/h25KhFRshGYuq0fkPx3R3oTAOqu.jpg",
+      "releaseInfo": "2013",
+      "imdbRating": "7.2",
+      "genres": [
+        "Animation",
+        "Science Fiction"
+      ],
+      "description": "A side story of the original Kara no Kyōkai - the Garden of sinners movie series divided into 2 parts. In the first part, Shizune Seo, who finds her life too predictable due to her precognition, and Mitsuru‎ Kamekura, who uses his precognition to be a professional bomber, meet Mikiya and Shiki, respectively, and their futures begin to change. In the second part, 10 years after the original series, Shiki and Mikiya's daughter, Mana Ryōgi, spends a day with Mitsuru."
+    },
+    "ts": 1796887454789
   }
 }
