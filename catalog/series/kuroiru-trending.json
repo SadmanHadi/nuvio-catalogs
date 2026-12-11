@@ -16,20 +16,6 @@
       "description": "Born into a prestigious family of master swordsmen, Elymas Edvaughn's future shatters when he awakens the so-called \"defective\" Heavy Knight class. Disowned and cast out, he regains memories of another life—and realizes this world mirrors a VR game he once mastered. Armed with knowledge no one else possesses, he sets out to rewrite his fate and prove the strength of the \"weakest\" class."
     },
     {
-      "id": "tt39123061",
-      "type": "series",
-      "name": "The Ramparts of Ice",
-      "poster": "https://image.tmdb.org/t/p/w500/x7o4iZDnwCZphxkWzFyW3RujLMO.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ht6WUmez8cFbwlrFmGdjbYyn3RG.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "8.6",
-      "genres": [
-        "Animation",
-        "Drama"
-      ],
-      "description": "Weighed down by memories she can't shake, high schooler Koyuki Hikawa keeps everyone at arm's length — until three schoolmates draw her out of her shell."
-    },
-    {
       "id": "tt26743760",
       "type": "series",
       "name": "The Apothecary Diaries",
@@ -45,19 +31,18 @@
       "description": "Maomao lived a peaceful life with her apothecary father. Until one day, she's sold as a lowly servant to the emperor's palace. But she wasn't meant for a compliant life among royalty. So when imperial heirs fall ill, she decides to step in and find a cure! This catches the eye of Jinshi, a handsome palace official who promotes her. Now, she's making a name for herself solving medical mysteries!"
     },
     {
-      "id": "tt25531288",
+      "id": "tt39123061",
       "type": "series",
-      "name": "The Iceblade Sorcerer Shall Rule the World",
-      "poster": "https://image.tmdb.org/t/p/w500/u2KOdIKAr7XsZjbi6Ku8POnAcIu.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/oL459mgvcnc3jL90K7zkfvXQu0.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "6.9",
+      "name": "The Ramparts of Ice",
+      "poster": "https://image.tmdb.org/t/p/w500/x7o4iZDnwCZphxkWzFyW3RujLMO.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ht6WUmez8cFbwlrFmGdjbYyn3RG.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.6",
       "genres": [
         "Animation",
-        "Action & Adventure",
-        "Sci-Fi & Fantasy"
+        "Drama"
       ],
-      "description": "The Arnold Academy of Magic is a school for the elite...and Ray White is just your ordinary guy. In fact, he doesn't seem particularly skilled with magic at all, and is a bit of a klutz. Which is why he has nothing to do with the rumor that one of the great magicians, the Iceblade Sorcerer, is a member of the incoming class...right?"
+      "description": "Weighed down by memories she can't shake, high schooler Koyuki Hikawa keeps everyone at arm's length — until three schoolmates draw her out of her shell."
     },
     {
       "id": "tt7441658",
@@ -104,19 +89,19 @@
       "description": "Satoko Kirigaya has everything a noblewoman could want—except time. With her life running out, she’s determined to marry well and make her father proud. But when a ruthless assassin kidnaps her, she makes a desperate offer: “Marry me, and we’ll have it all.” Shinpei Goto accepts, only to become dangerously obsessed. Now Satoko must choose between duty and a love that could consume them both."
     },
     {
-      "id": "tt43650323",
+      "id": "tt25531288",
       "type": "series",
-      "name": "I'm Dating a Dark Summoner",
-      "poster": "https://image.tmdb.org/t/p/w500/lTClxPrhV9WqW8R6LVuzT9l68ad.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ew8rknzuC55Qai4roLSz69qdtPy.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "8.4",
+      "name": "The Iceblade Sorcerer Shall Rule the World",
+      "poster": "https://image.tmdb.org/t/p/w500/u2KOdIKAr7XsZjbi6Ku8POnAcIu.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/oL459mgvcnc3jL90K7zkfvXQu0.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "6.9",
       "genres": [
         "Animation",
-        "Comedy",
+        "Action & Adventure",
         "Sci-Fi & Fantasy"
       ],
-      "description": "Amona, a dark summoner and demi-human girl who's too weak to resist her desires, and Roni, an overly serious priest! Roni welcomes Amona as a new member to his adventuring party. Everyone expected the two would clash and become sworn enemies. But, to their surprise and on their first day together, they have a one-night stand...!"
+      "description": "The Arnold Academy of Magic is a school for the elite...and Ray White is just your ordinary guy. In fact, he doesn't seem particularly skilled with magic at all, and is a bit of a klutz. Which is why he has nothing to do with the rumor that one of the great magicians, the Iceblade Sorcerer, is a member of the incoming class...right?"
     },
     {
       "id": "tt43613803",
@@ -135,64 +120,19 @@
       "description": "In a sunless future where humans become plants to make oxygen, a desperate young man begins the transformation — and unearths a deep-rooted conspiracy."
     },
     {
-      "id": "tt15483602",
+      "id": "tt43650323",
       "type": "series",
-      "name": "Reincarnated as a Sword",
-      "poster": "https://image.tmdb.org/t/p/w500/yZ3VZVc7iyF7KtIjERBGEedVXqA.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fo5qwDAVqY7j2jmL350WKjk6kmi.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "7.2",
+      "name": "I'm Dating a Dark Summoner",
+      "poster": "https://image.tmdb.org/t/p/w500/lTClxPrhV9WqW8R6LVuzT9l68ad.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ew8rknzuC55Qai4roLSz69qdtPy.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.4",
       "genres": [
         "Animation",
         "Comedy",
         "Sci-Fi & Fantasy"
       ],
-      "description": "Reincarnated as a sentient weapon with memories of his past life, but not his name, a magical sword saves a young beastgirl from a life of slavery. Fran, the cat-eared girl, becomes his wielder, and wants only to grow stronger, while the sword wants to know why he is here. Together, the strange duo's journey has only just begun!"
-    },
-    {
-      "id": "tt28313387",
-      "type": "series",
-      "name": "A Returner's Magic Should Be Special",
-      "poster": "https://image.tmdb.org/t/p/w500/svwCvfLCUqc5tn85lijkKqTXQLF.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2KKDIwALX3HJWCjeDnvLa3Ag6ki.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "7.1",
-      "genres": [
-        "Animation",
-        "Sci-Fi & Fantasy",
-        "Action & Adventure"
-      ],
-      "description": "In a land dominated by the formidable Shadow Worlds, most of humanity has been destroyed. To rescue their planet from impending doom, six brave heroes fight a perilous battle…and fail. But there’s a glimpse of hope when Desir, one of the last mages, is suddenly sent back in time 13 years! Now armed with knowledge of the grim future, can he alter the course of history and save the world?"
-    },
-    {
-      "id": "tt0388629",
-      "type": "series",
-      "name": "One Piece",
-      "poster": "https://image.tmdb.org/t/p/w500/dB4EDhre2dsC2kxYDavyKWqLQwi.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2rmK7mnchw9Xr3XdiTFSxTTLXqv.jpg",
-      "releaseInfo": "1999",
-      "imdbRating": "8.8",
-      "genres": [
-        "Action & Adventure",
-        "Comedy",
-        "Animation"
-      ],
-      "description": "Years ago, the fearsome Pirate King, Gol D. Roger was executed leaving a huge pile of treasure and the famous \"One Piece\" behind. Whoever claims the \"One Piece\" will be named the new King of the Pirates.\n\nMonkey D. Luffy, a boy who consumed a \"Devil Fruit,\" decides to follow in the footsteps of his idol, the pirate Shanks, and find the One Piece. It helps, of course, that his body has the properties of rubber and that he's surrounded by a bevy of skilled fighters and thieves to help him along the way.\n\nLuffy will do anything to get the One Piece and become King of the Pirates!"
-    },
-    {
-      "id": "tt12343534",
-      "type": "series",
-      "name": "JUJUTSU KAISEN",
-      "poster": "https://image.tmdb.org/t/p/w500/fHpKWq9ayzSk8nSwqRuaAUemRKh.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gmECX1DvFgdUPjtio2zaL8BPYPu.jpg",
-      "releaseInfo": "2020",
-      "imdbRating": "8.6",
-      "genres": [
-        "Animation",
-        "Sci-Fi & Fantasy",
-        "Action & Adventure"
-      ],
-      "description": "Yuji Itadori is a boy with tremendous physical strength, though he lives a completely ordinary high school life. One day, to save a classmate who has been attacked by curses, he eats the finger of Ryomen Sukuna, taking the curse into his own soul. From then on, he shares one body with Ryomen Sukuna. Guided by the most powerful of sorcerers, Satoru Gojo, Itadori is admitted to Tokyo Jujutsu High School, an organization that fights the curses... and thus begins the heroic tale of a boy who became a curse to exorcise a curse, a life from which he could never turn back."
+      "description": "Amona, a dark summoner and demi-human girl who's too weak to resist her desires, and Roni, an overly serious priest! Roni welcomes Amona as a new member to his adventuring party. Everyone expected the two would clash and become sworn enemies. But, to their surprise and on their first day together, they have a one-night stand...!"
     },
     {
       "id": "tt43691412",
@@ -211,34 +151,49 @@
       "description": "Rein spent years enhancing his guildmates’ gear with magic, only to be expelled the moment he enchanted everything. Unfazed, Rein steals back his magic, pours it into his own sword, and makes the best of his newfound freedom as he sets off as an adventurer. Along the way, Rein gathers a band of fellow outcasts and together they fight monsters and carve out their place in an enchanted world."
     },
     {
-      "id": "tt26692417",
+      "id": "tt15483602",
       "type": "series",
-      "name": "Pokémon Horizons",
-      "poster": "https://image.tmdb.org/t/p/w500/amemXW39lMbNBJFRMJ5W7q9mLP2.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/d0axpGojOqDag5lDa0eNSEtw11l.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "8.5",
+      "name": "Reincarnated as a Sword",
+      "poster": "https://image.tmdb.org/t/p/w500/yZ3VZVc7iyF7KtIjERBGEedVXqA.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fo5qwDAVqY7j2jmL350WKjk6kmi.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "7.2",
       "genres": [
         "Animation",
-        "Action & Adventure",
-        "Sci-Fi & Fantasy",
-        "Kids"
-      ],
-      "description": "Follow Liko and Roy as they unravel the mysteries that surround them and encounter Friede, Captain Pikachu, Amethio, and others during their exciting adventures!"
-    },
-    {
-      "id": "tt36986811",
-      "type": "series",
-      "name": "With Vengeance, Sincerely, Your Broken Saintess",
-      "poster": "https://image.tmdb.org/t/p/w500/hAjtpAeDK389pBGzssHEw82DLip.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3Yl6mfqbyRPRKCHBmWoqANKrxPw.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "6.2",
-      "genres": [
-        "Animation",
+        "Comedy",
         "Sci-Fi & Fantasy"
       ],
-      "description": "Lua is a saintess candidate who possesses the power of healing. But her ability had one flaw: she could only heal others by transferring their wounds onto herself. Because of this, others bullied her, calling her the \"Fallen Saintess.\" But it didn't bother Lua because her best friend Arianne always stood up for her.\n\nOne day, Lua's crush, Commander Garrett, was on the brink of death from a beast attack. Lua healed him, which left her on the verge of death. When she woke up, she learned that all the credit was given to Arianne, and she finally saw her best friend's true color. Devastated, Lua is lost and helpless when the second prince appears in front of her with a tempting offer. What would happen to Lua as she begins her new life as a villainess?"
+      "description": "Reincarnated as a sentient weapon with memories of his past life, but not his name, a magical sword saves a young beastgirl from a life of slavery. Fran, the cat-eared girl, becomes his wielder, and wants only to grow stronger, while the sword wants to know why he is here. Together, the strange duo's journey has only just begun!"
+    },
+    {
+      "id": "tt0388629",
+      "type": "series",
+      "name": "One Piece",
+      "poster": "https://image.tmdb.org/t/p/w500/dB4EDhre2dsC2kxYDavyKWqLQwi.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2rmK7mnchw9Xr3XdiTFSxTTLXqv.jpg",
+      "releaseInfo": "1999",
+      "imdbRating": "8.8",
+      "genres": [
+        "Action & Adventure",
+        "Comedy",
+        "Animation"
+      ],
+      "description": "Years ago, the fearsome Pirate King, Gol D. Roger was executed leaving a huge pile of treasure and the famous \"One Piece\" behind. Whoever claims the \"One Piece\" will be named the new King of the Pirates.\n\nMonkey D. Luffy, a boy who consumed a \"Devil Fruit,\" decides to follow in the footsteps of his idol, the pirate Shanks, and find the One Piece. It helps, of course, that his body has the properties of rubber and that he's surrounded by a bevy of skilled fighters and thieves to help him along the way.\n\nLuffy will do anything to get the One Piece and become King of the Pirates!"
+    },
+    {
+      "id": "tt28313387",
+      "type": "series",
+      "name": "A Returner's Magic Should Be Special",
+      "poster": "https://image.tmdb.org/t/p/w500/svwCvfLCUqc5tn85lijkKqTXQLF.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2KKDIwALX3HJWCjeDnvLa3Ag6ki.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "7.1",
+      "genres": [
+        "Animation",
+        "Sci-Fi & Fantasy",
+        "Action & Adventure"
+      ],
+      "description": "In a land dominated by the formidable Shadow Worlds, most of humanity has been destroyed. To rescue their planet from impending doom, six brave heroes fight a perilous battle…and fail. But there’s a glimpse of hope when Desir, one of the last mages, is suddenly sent back in time 13 years! Now armed with knowledge of the grim future, can he alter the course of history and save the world?"
     },
     {
       "id": "tt13196080",
@@ -257,6 +212,51 @@
       "description": "Takemichi Hanagaki is a freelancer that’s reached the absolute pits of despair in his life. He finds out that the only girlfriend he ever had, in middle school, Hinata Tachibana, had been killed by the ruthless Tokyo Manji Gang. The day after hearing about her death, he’s standing on the station platform and ends up being pushed over onto the tracks by a herd of people. He closes his eyes thinking he’s about to die, but when he opens his eyes back up, he somehow had gone back in time 12 years. Now that he’s back living the best days of his life, Takemichi decides to get revenge on his life."
     },
     {
+      "id": "tt12343534",
+      "type": "series",
+      "name": "JUJUTSU KAISEN",
+      "poster": "https://image.tmdb.org/t/p/w500/fHpKWq9ayzSk8nSwqRuaAUemRKh.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gmECX1DvFgdUPjtio2zaL8BPYPu.jpg",
+      "releaseInfo": "2020",
+      "imdbRating": "8.6",
+      "genres": [
+        "Animation",
+        "Sci-Fi & Fantasy",
+        "Action & Adventure"
+      ],
+      "description": "Yuji Itadori is a boy with tremendous physical strength, though he lives a completely ordinary high school life. One day, to save a classmate who has been attacked by curses, he eats the finger of Ryomen Sukuna, taking the curse into his own soul. From then on, he shares one body with Ryomen Sukuna. Guided by the most powerful of sorcerers, Satoru Gojo, Itadori is admitted to Tokyo Jujutsu High School, an organization that fights the curses... and thus begins the heroic tale of a boy who became a curse to exorcise a curse, a life from which he could never turn back."
+    },
+    {
+      "id": "tt26692417",
+      "type": "series",
+      "name": "Pokémon Horizons",
+      "poster": "https://image.tmdb.org/t/p/w500/amemXW39lMbNBJFRMJ5W7q9mLP2.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/d0axpGojOqDag5lDa0eNSEtw11l.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "8.5",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy",
+        "Kids"
+      ],
+      "description": "Follow Liko and Roy as they unravel the mysteries that surround them and encounter Friede, Captain Pikachu, Amethio, and others during their exciting adventures!"
+    },
+    {
+      "id": "tt43650242",
+      "type": "series",
+      "name": "Even the Student Council Has Its Holes!",
+      "poster": "https://image.tmdb.org/t/p/w500/lpjQKu1KfceCLeO8ga71gwJMieg.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kuYMjcQ6BeLTBYUR1l1T8W8ZMcf.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.8",
+      "genres": [
+        "Animation",
+        "Comedy"
+      ],
+      "description": "In a student council filled with weirdos, one new member is about to have a hell of a school year! Mizunoe Ume just wanted to avoid repeating a grade when he joined the student council. After all, it seemed like an easy fix to his current academic problems. But then, he met his fellow council members. Each of them is eccentric in their own way—one's an airhead, another's scary, one's secretly a pervert, but all in all, they're just really weird! Yet somehow, they're also oddly cute and endearing. Which means Mizunoe is stuck with them and all the chaos they bring to the table. Get ready for a slice-of-life story that's irresistibly charming, quirky, and a little bit naughty!"
+    },
+    {
       "id": "tt43691408",
       "type": "series",
       "name": "The World's Strongest Witch",
@@ -273,63 +273,33 @@
       "description": "Cast out by her aristocratic family after manifesting a seemingly useless skill, Lorna discovers her ability, “Internet,” is an SSS-rank cheat that grants her access to the entirety of the world’s knowledge. All Lorna wants is a peaceful life, but as she collects rare gear and potent items, the “world’s weakest witch” suddenly becomes very powerful, landing in one chaotic adventure after another."
     },
     {
-      "id": "tt12590266",
+      "id": "tt43650300",
       "type": "series",
-      "name": "Cyberpunk: Edgerunners",
-      "poster": "https://image.tmdb.org/t/p/w500/v3JuB15WybKmxDeT1hWdK3j6eSJ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bknKZO7DWVYKeByuJMnGI46PFZg.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "8.5",
-      "genres": [
-        "Animation",
-        "Action & Adventure",
-        "Sci-Fi & Fantasy",
-        "Crime"
-      ],
-      "description": "In a dystopia riddled with corruption and cybernetic implants, a talented but reckless street kid strives to become a mercenary outlaw — an edgerunner."
-    },
-    {
-      "id": "tt15222080",
-      "type": "series",
-      "name": "BLUE LOCK",
-      "poster": "https://image.tmdb.org/t/p/w500/fcKH1NQzoTXiYO1OrhaFFwTKhBp.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/seMRyWVwIVBWbC9xaMzDMZJ8fUH.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "8.3",
-      "genres": [
-        "Animation",
-        "Action & Adventure",
-        "Drama"
-      ],
-      "description": "High school soccer players from across Japan gather for a controversial project designed to create the best — and most egoistic — striker in the world."
-    },
-    {
-      "id": "tt43691383",
-      "type": "series",
-      "name": "So What's Wrong with Getting Reborn as a Goblin?",
-      "poster": "https://image.tmdb.org/t/p/w500/3EMDTHdIMRRKbNCjTkAGg1hMiCG.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3knNVqZlEdwYPwYBWQechjvRzx0.jpg",
+      "name": "Hello, I Am a Witch and My Crush Wants Me to Make a Love Potion!",
+      "poster": "https://image.tmdb.org/t/p/w500/jBb1VBvfCdM6HXeMANGDkzu99Kx.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hEE9n9tZAjoT3eE5lL4MhZZ2DbB.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "9.1",
+      "imdbRating": "8.8",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Rose, a lone witch who lives quietly by the lake, is asked by the knight she secretly loves to brew a love potion—for someone else. Though heartbroken, she cannot refuse him, choosing instead to treasure the fleeting time they spend together gathering ingredients. And as the days quietly slip by, Rose finds herself clinging to each shared moment, dreading the day the potion is finally complete."
+    },
+    {
+      "id": "tt36986811",
+      "type": "series",
+      "name": "With Vengeance, Sincerely, Your Broken Saintess",
+      "poster": "https://image.tmdb.org/t/p/w500/hAjtpAeDK389pBGzssHEw82DLip.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3Yl6mfqbyRPRKCHBmWoqANKrxPw.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "6.2",
       "genres": [
         "Animation",
         "Sci-Fi & Fantasy"
       ],
-      "description": "When office worker Akira Yagami gives his life saving a child, he awakens in another world as a weak goblin. But luckily, he’s granted a unique skill that extends his lifespan decades beyond their species limit and allows him to inherit the abilities of fallen goblins. In a realm of powerful races like demons and elves, Akira’s rise to becoming the strongest goblin begins."
-    },
-    {
-      "id": "tt41296544",
-      "type": "series",
-      "name": "Nia Liston: The Merciless Maiden",
-      "poster": "https://image.tmdb.org/t/p/w500/vsEJaex0keh3dmBC9sVymiKfSwA.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5obfnImCRn0LzQnRb4jxuCJRlxd.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.6",
-      "genres": [
-        "Animation",
-        "Sci-Fi & Fantasy"
-      ],
-      "description": "A dying girl is saved when a fallen warrior’s soul is placed in her body, giving her new life, healing powers, and an unstoppable thirst for battle that brings chaos in its wake."
+      "description": "Lua is a saintess candidate who possesses the power of healing. But her ability had one flaw: she could only heal others by transferring their wounds onto herself. Because of this, others bullied her, calling her the \"Fallen Saintess.\" But it didn't bother Lua because her best friend Arianne always stood up for her.\n\nOne day, Lua's crush, Commander Garrett, was on the brink of death from a beast attack. Lua healed him, which left her on the verge of death. When she woke up, she learned that all the credit was given to Arianne, and she finally saw her best friend's true color. Devastated, Lua is lost and helpless when the second prince appears in front of her with a tempting offer. What would happen to Lua as she begins her new life as a villainess?"
     },
     {
       "id": "tt1773185",
@@ -347,30 +317,35 @@
       "description": "She has a loving family and best friends, laughs and cries from time to time... Madoka Kaname, an eighth grader of Mitakihara middle school, is one of those who lives such a life. One day, she had a very magical encounter. She doesn't know if it happened by chance or by fate yet. This is a fateful encounter that can change her destiny. This is a beginning of the new story of the magical witch girls."
     },
     {
-      "id": "tt36295071",
+      "id": "tt0434665",
       "type": "series",
-      "name": "PetitCure ~Precure Fairies~",
-      "poster": "https://image.tmdb.org/t/p/w500/gFOHk8WTmEMvVh2QGL9CuhgGuAn.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2FMxYPOOLcpjmKB7uVTn9Y5K0K9.jpg",
-      "releaseInfo": "2025",
+      "name": "Bleach",
+      "poster": "https://image.tmdb.org/t/p/w500/2EewmxXe72ogD0EaWM8gqa0ccIw.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/o0NsbcIvsllg6CJX0FBFY8wWbsn.jpg",
+      "releaseInfo": "2004",
+      "imdbRating": "8.3",
       "genres": [
-        "Animation"
+        "Action & Adventure",
+        "Animation",
+        "Sci-Fi & Fantasy"
       ],
-      "description": "Get all Cure and Relaxed with PetitCure, Precure's first series featuring \"Little Friends.\""
+      "description": "For as long as he can remember, Ichigo Kurosaki has been able to see ghosts. But when he meets Rukia, a Soul Reaper who battles evil spirits known as Hollows, he finds his life is changed forever. Now, with a newfound wealth of spiritual energy, Ichigo discovers his true calling: to protect the living and the dead from evil."
     },
     {
-      "id": "tt43650242",
+      "id": "tt12590266",
       "type": "series",
-      "name": "Even the Student Council Has Its Holes!",
-      "poster": "https://image.tmdb.org/t/p/w500/lpjQKu1KfceCLeO8ga71gwJMieg.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/kuYMjcQ6BeLTBYUR1l1T8W8ZMcf.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "8.8",
+      "name": "Cyberpunk: Edgerunners",
+      "poster": "https://image.tmdb.org/t/p/w500/v3JuB15WybKmxDeT1hWdK3j6eSJ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bknKZO7DWVYKeByuJMnGI46PFZg.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "8.5",
       "genres": [
         "Animation",
-        "Comedy"
+        "Action & Adventure",
+        "Sci-Fi & Fantasy",
+        "Crime"
       ],
-      "description": "In a student council filled with weirdos, one new member is about to have a hell of a school year! Mizunoe Ume just wanted to avoid repeating a grade when he joined the student council. After all, it seemed like an easy fix to his current academic problems. But then, he met his fellow council members. Each of them is eccentric in their own way—one's an airhead, another's scary, one's secretly a pervert, but all in all, they're just really weird! Yet somehow, they're also oddly cute and endearing. Which means Mizunoe is stuck with them and all the chaos they bring to the table. Get ready for a slice-of-life story that's irresistibly charming, quirky, and a little bit naughty!"
+      "description": "In a dystopia riddled with corruption and cybernetic implants, a talented but reckless street kid strives to become a mercenary outlaw — an edgerunner."
     },
     {
       "id": "tt13293588",

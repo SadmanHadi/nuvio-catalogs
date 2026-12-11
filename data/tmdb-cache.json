@@ -9066,5 +9066,61 @@
       "description": "High school soccer players from across Japan gather for a controversial project designed to create the best — and most egoistic — striker in the world."
     },
     "ts": 1796951460850
+  },
+  "movie|mardock scramble the first compression|2010": {
+    "meta": {
+      "id": "tt1754177",
+      "type": "movie",
+      "name": "Mardock Scramble: The First Compression",
+      "poster": "https://image.tmdb.org/t/p/w500/xdeuUQGv0nZMnztMUjzrxlG0nnN.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tHXVS60sI0jeU2RcMb3ry9aHrG1.jpg",
+      "releaseInfo": "2010",
+      "imdbRating": "6.9",
+      "genres": [
+        "Thriller",
+        "Animation",
+        "Action",
+        "Drama"
+      ],
+      "description": "Rune Ballot is a down-and-out teen prostitute in Mardock City. One day, she's picked up by an ambitious casino manager named Shell who gives her everything she could want. Renewed by a false innocence, a false past, and now the false life Shell has given her, Ballot feels grateful. However, she can't help but be curious about why he's done so much for her, so she does some research about his past on a computer. This turns out to be a mistake which will change her life greatly. When Shell finds out what she's done, he attempts to burn her to death by blowing up her car."
+    },
+    "ts": 1797010998193
+  },
+  "series|demvamps|2026": {
+    "meta": null,
+    "ts": 1797010998216
+  },
+  "movie|haikyu the movie the end and the beginning|2015": {
+    "meta": {
+      "id": "tt5443130",
+      "type": "movie",
+      "name": "Haikyu!! the Movie: The End and the Beginning",
+      "poster": "https://image.tmdb.org/t/p/w500/5HlpuETjDOob8yzddD1MF7QwZwV.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/A1LNfBInlBq2kJRhGyyjRMYD956.jpg",
+      "releaseInfo": "2015",
+      "imdbRating": "8.4",
+      "genres": [
+        "Animation",
+        "Drama"
+      ],
+      "description": "Shouyou Hinata, after losing to Kitagawa Daiichi Junior High's setter Tobio Kageyama in his first official volleyball match, transfers to Karasuno High, intent on finally having a proper volleyball team and getting his revenge on Kageyama. Upon arrival at Karasuno, however, Hinata finds out Kageyama has also gone to Karasuno. Initially at odds with each other, the two form an oddball combination and fight together with the other members of the volleyball club. Karasuno reunites with a former rival school, Nekoma High, in a practice match and reignites their school rivalry."
+    },
+    "ts": 1797010998267
+  },
+  "movie|haikyuu the movie the winner and the loser|2015": {
+    "meta": {
+      "id": "tt5445056",
+      "type": "movie",
+      "name": "Haikyu!! the Movie: The Winner and the Loser",
+      "poster": "https://image.tmdb.org/t/p/w500/kilrCmrOOQqM4RFLnuOAlgUfRZC.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/naU69rMDXM4T3PkgsDyCDYNxjIf.jpg",
+      "releaseInfo": "2015",
+      "imdbRating": "8.0",
+      "genres": [
+        "Animation"
+      ],
+      "description": "Compilation film of the second half of the first season of the anime Haikyu!!"
+    },
+    "ts": 1797010998297
   }
 }
