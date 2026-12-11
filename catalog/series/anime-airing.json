@@ -416,21 +416,6 @@
       "description": "When office worker Akira Yagami gives his life saving a child, he awakens in another world as a weak goblin. But luckily, he’s granted a unique skill that extends his lifespan decades beyond their species limit and allows him to inherit the abilities of fallen goblins. In a realm of powerful races like demons and elves, Akira’s rise to becoming the strongest goblin begins."
     },
     {
-      "id": "tt39181351",
-      "type": "series",
-      "name": "PSYREN",
-      "poster": "https://image.tmdb.org/t/p/w500/3imj2VLU77bLOyJ4aPnEUlpJZDX.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qRgXreXNyUO30yAniTckVAho2va.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.3",
-      "genres": [
-        "Action & Adventure",
-        "Sci-Fi & Fantasy",
-        "Animation"
-      ],
-      "description": "One day, high schooler Ageha Yoshina picks up a mysterious red phone card. Days later, his childhood friend, Sakurako Amamiya, who possessed the same card, suddenly vanishes. In search of her, he's drawn into rumors of a nationwide string of mysterious disappearances by a secret organization known as Psyren. When he accesses the group, a deadly game that changes his fate forever begins."
-    },
-    {
       "id": "tt43691408",
       "type": "series",
       "name": "The World's Strongest Witch",
@@ -445,6 +430,21 @@
         "Sci-Fi & Fantasy"
       ],
       "description": "Cast out by her aristocratic family after manifesting a seemingly useless skill, Lorna discovers her ability, “Internet,” is an SSS-rank cheat that grants her access to the entirety of the world’s knowledge. All Lorna wants is a peaceful life, but as she collects rare gear and potent items, the “world’s weakest witch” suddenly becomes very powerful, landing in one chaotic adventure after another."
+    },
+    {
+      "id": "tt39181351",
+      "type": "series",
+      "name": "PSYREN",
+      "poster": "https://image.tmdb.org/t/p/w500/3imj2VLU77bLOyJ4aPnEUlpJZDX.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qRgXreXNyUO30yAniTckVAho2va.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.3",
+      "genres": [
+        "Action & Adventure",
+        "Sci-Fi & Fantasy",
+        "Animation"
+      ],
+      "description": "One day, high schooler Ageha Yoshina picks up a mysterious red phone card. Days later, his childhood friend, Sakurako Amamiya, who possessed the same card, suddenly vanishes. In search of her, he's drawn into rumors of a nationwide string of mysterious disappearances by a secret organization known as Psyren. When he accesses the group, a deadly game that changes his fate forever begins."
     },
     {
       "id": "tt25531288",
@@ -882,19 +882,18 @@
       "description": "On her 14th birthday, Anna Akechi meets a magical fairy and suddenly time-slips from 2027 to 1999! There, she befriends Mikuru, a spirited girl who dreams of becoming a detective. When mysterious thefts stir rumors of the Phantom Thieves, the two transform into Detective Precure, using courage, deduction, and friendship to solve cases and uncover the secret of Anna's journey through time."
     },
     {
-      "id": "tt27432264",
+      "id": "tt43691343",
       "type": "series",
-      "name": "Renegade Immortal",
-      "poster": "https://image.tmdb.org/t/p/w500/wbZVuX5wbliibnuzphp2EsEhqF5.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/crn53sSGWRZ8wAtEGso52nepEkz.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "8.3",
+      "name": "Uncle's Obsession with Cute Things",
+      "poster": "https://image.tmdb.org/t/p/w500/mYsHzAdPXhlhqkcaxF6YiSmIoY0.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kn0Vt7Zft7cDIp5YKwLkoNWJbJy.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.0",
       "genres": [
         "Animation",
-        "Drama",
-        "Action & Adventure"
+        "Comedy"
       ],
-      "description": "It tells the story of Wang Lin, an ordinary young man in the countryside, who is moved by his heart and cultivates against immortality. His pursuit is not only for longevity, but also for getting rid of the ants behind it. He firmly believed in human beings and entered the path of cultivation with mediocre qualifications. After experiencing ups and downs, with his wise mind, he gradually reached the pinnacle and became famous in the cultivation world with his own strength."
+      "description": "By day, Mitsutaka Oji is the handsome, dependable boss everyone admires. By night, he dotes on his favorite mascot, Pugtaro, and indulges his secret obsession with all things cute! He's kept his double life hidden for years—but one unexpected encounter turns everything upside down and forces Oji to face his feelings head-on!"
     }
   ]
 }

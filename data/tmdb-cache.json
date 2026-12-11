@@ -9022,5 +9022,49 @@
       "description": "A side story of the original Kara no Kyōkai - the Garden of sinners movie series divided into 2 parts. In the first part, Shizune Seo, who finds her life too predictable due to her precognition, and Mitsuru‎ Kamekura, who uses his precognition to be a professional bomber, meet Mikiya and Shiki, respectively, and their futures begin to change. In the second part, 10 years after the original series, Shiki and Mikiya's daughter, Mana Ryōgi, spends a day with Mitsuru."
     },
     "ts": 1796887454789
+  },
+  "tmdb-detail|tv|195459": {
+    "detail": {
+      "name": "Ragna Crimson",
+      "poster_path": "/z3ymAW3LveYyq0TqHSicuU8S5tG.jpg",
+      "backdrop_path": "/8Tv140K71PVsiU5z0vRNrgZpKAM.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "7.3",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Ragna teams up with the enigmatic Crimson to stand against the dragons menacing the world. Although Crimson's motivations are mysterious, his goal and Ragna's perfectly align, and together they'll vanquish the dragons once and for all."
+    },
+    "ts": 1796951460694
+  },
+  "series|rakshasa street 5|2027": {
+    "meta": null,
+    "ts": 1796951460711
+  },
+  "series|zhen hun jie 5|2027": {
+    "meta": null,
+    "ts": 1796951460740
+  },
+  "series|chiichai maou sama|2022": {
+    "meta": null,
+    "ts": 1796951460836
+  },
+  "tmdb-detail|tv|131041": {
+    "detail": {
+      "name": "BLUE LOCK",
+      "poster_path": "/fcKH1NQzoTXiYO1OrhaFFwTKhBp.jpg",
+      "backdrop_path": "/seMRyWVwIVBWbC9xaMzDMZJ8fUH.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "8.3",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Drama"
+      ],
+      "description": "High school soccer players from across Japan gather for a controversial project designed to create the best — and most egoistic — striker in the world."
+    },
+    "ts": 1796951460850
   }
 }
