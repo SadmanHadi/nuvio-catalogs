@@ -6142,7 +6142,7 @@
   },
   "movie|soukou kihei votoms haiiro no hexe|2026": {
     "meta": null,
-    "ts": 1795947733540
+    "ts": 1797066796455
   },
   "series|jojo no kimyou na bouken steel ball run 2nd and 3rd stage|2026": {
     "meta": null,
@@ -8525,7 +8525,7 @@
   },
   "series|ghost meets gal|2026": {
     "meta": null,
-    "ts": 1796440976508
+    "ts": 1797066796506
   },
   "tmdb-detail|tv|75214": {
     "detail": {
@@ -9122,5 +9122,111 @@
       "description": "Compilation film of the second half of the first season of the anime Haikyu!!"
     },
     "ts": 1797010998297
+  },
+  "tmdb-detail|tv|232230": {
+    "detail": {
+      "name": "Lord of Mysteries",
+      "poster_path": "/c8fHePq3yTn3WvZd4hupkHwsjm5.jpg",
+      "backdrop_path": "/gdvUUqWutEulHSB4JBoWWnbsLo6.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "8.6",
+      "genres": [
+        "Animation",
+        "Mystery",
+        "Sci-Fi & Fantasy",
+        "Action & Adventure"
+      ],
+      "description": "In a Victorian world of steam, dreadnoughts, and occult horrors, Zhou Mingrui awakens as Klein Moretti. He walks a razor’s edge between light and darkness, entangled with warring Churches. This is the legend of unlimited potential…and unspeakable danger."
+    },
+    "ts": 1797066796505
+  },
+  "movie|berserk the golden age arc iii the advent|2013": {
+    "meta": {
+      "id": "tt2358913",
+      "type": "movie",
+      "name": "Berserk: The Golden Age Arc III - The Advent",
+      "poster": "https://image.tmdb.org/t/p/w500/r1jPigbOaR2rkxgFlyk71761odh.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mrVUkTJHY8MeZRvBDxxmnAhRcxa.jpg",
+      "releaseInfo": "2013",
+      "imdbRating": "7.7",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure",
+        "Drama",
+        "Fantasy"
+      ],
+      "description": "One year has passed since Guts left the Band of the Hawk and Griffith was imprisoned by the Kingdom of Midland for treason. In the dead of night, at a camping site where they hide, the Band of the Hawk is attacked by Bakiraka assassins led by Silat. When all seems lost, Guts returns from his journey. \"You destroyed everything.\" Crying that Griffith is nothing without Guts, Casca and Guts are joined together body and soul. Griffith is imprisoned in the oldest building in Wyndham Catle, the Tower of Rebirth."
+    },
+    "ts": 1797066796567
+  },
+  "movie|date a bullet dead or bullet and nightmare or queen|2020": {
+    "meta": null,
+    "ts": 1797066796679
+  },
+  "movie|free the final stroke the first volume|2021": {
+    "meta": {
+      "id": "tt14531302",
+      "type": "movie",
+      "name": "Free! the Final Stroke the First Volume",
+      "poster": "https://image.tmdb.org/t/p/w500/9cWnWgmiZe0mobDkOwvYki5hDC5.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tMEc0OvdROS0X4aPIq8EdOgqzjx.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "6.6",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Comedy"
+      ],
+      "description": "As representatives of Japan, Haruka, Rin, and Ikuya are heading to Sydney to participate in the Swimming World Cup. They will finally compete with world class athletes but can they survive these games? This is the climax of the “Free!” series from Kyoto Animation."
+    },
+    "ts": 1797066796692
+  },
+  "movie|date a bullet nightmare or queen|2020": {
+    "meta": {
+      "id": "tt13308788",
+      "type": "movie",
+      "name": "Date A Bullet: Nightmare or Queen",
+      "poster": "https://image.tmdb.org/t/p/w500/xXUGzAVZUN1l5RvKBIhQ9c0z3cm.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3GZxrU5MH45zaRu2SlDACIumLBT.jpg",
+      "releaseInfo": "2020",
+      "imdbRating": "7.7",
+      "genres": [
+        "Animation",
+        "Action",
+        "Romance",
+        "Science Fiction"
+      ],
+      "description": "Second part of the \"Date A Bullet\" films."
+    },
+    "ts": 1797066797164
+  },
+  "movie|kaguya sama wa kokurasetai kanketsu hen|": {
+    "meta": null,
+    "ts": 1797066797218
+  },
+  "movie|unanswered butterfly sword art online|2026": {
+    "meta": {
+      "id": "tt43625959",
+      "type": "movie",
+      "name": "Unanswered//butterfly",
+      "poster": "https://image.tmdb.org/t/p/w500/5DVeBaDAdLCHlLg1nn4sjhUwgcg.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5uuTwHfgGrP8QRZOjegZxCZxr3X.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "9.0",
+      "genres": [
+        "Action",
+        "Science Fiction",
+        "Animation",
+        "Fantasy",
+        "Adventure"
+      ],
+      "description": "In Sword Art Online, the first full-dive VRMMO, dying in the game means dying in real life. Emirun and Rex, who knew each other before entering the game, reunite by chance and join forces to survive. After their team is slaughtered by the mysterious PK known as the Black Swordsman, the two resolve to become stronger. Determined to avenge their fallen comrades, they seek out the legendary swordswoman Asuna and begin an intense training regimen. In a deadly game where even fellow players can become enemies, what fate awaits them at the end of this journey?"
+    },
+    "ts": 1797066797274
+  },
+  "movie|one piece film baad|": {
+    "meta": null,
+    "ts": 1797066797279
   }
 }
