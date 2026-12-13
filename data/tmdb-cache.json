@@ -6075,7 +6075,7 @@
   },
   "series|steel ball run jojos bizarre adventure 2nd 3rd stage|2026": {
     "meta": null,
-    "ts": 1796561744096
+    "ts": 1797176306961
   },
   "tmdb-detail|tv|46298": {
     "detail": {
@@ -6146,7 +6146,7 @@
   },
   "series|jojo no kimyou na bouken steel ball run 2nd and 3rd stage|2026": {
     "meta": null,
-    "ts": 1796561744170
+    "ts": 1797176307035
   },
   "tmdb-detail|tv|312359": {
     "detail": {
@@ -6671,7 +6671,7 @@
   },
   "series|false memory 2026|2026": {
     "meta": null,
-    "ts": 1796561744570
+    "ts": 1797176306967
   },
   "tmdb-detail|tv|321518": {
     "detail": {
@@ -6874,7 +6874,7 @@
   },
   "series|jiyi guanli ju 2026|2026": {
     "meta": null,
-    "ts": 1796561744643
+    "ts": 1797176307047
   },
   "movie|fate stay night heavens feel i presage flower|2017": {
     "meta": {
@@ -7168,7 +7168,7 @@
   },
   "series|holo no graffiti|2019": {
     "meta": null,
-    "ts": 1796561744098
+    "ts": 1797176306950
   },
   "movie|gundam g no reconguista iv gekitou ni sakebu ai|2022": {
     "meta": null,
@@ -7397,7 +7397,7 @@
   },
   "series|hololive alternative teaser pvs|2021": {
     "meta": null,
-    "ts": 1796561744281
+    "ts": 1797176307031
   },
   "series|shinguang dailiren iii part two|": {
     "meta": null,
@@ -9285,5 +9285,23 @@
       "description": "The battle is over, and they can go about their normal lives now... or so they thought. With no time to rejoice after miraculously saving Mirai from Beyond the Boundary, Mirai lost all her memories. Akihito, now a high school senior, starts to avoid Mirai thinking it’s for the better. Not aware of Akihito’s feelings, Mirai tries to get closer to Akihito. Then, someone who knows of Mirai appears in front of the two. With Akihito’s troubles in vain, Mirai once again sets forth on a battle that forces her to look within."
     },
     "ts": 1797126652170
+  },
+  "tmdb-detail|tv|226688": {
+    "detail": {
+      "name": "Beyblade X",
+      "poster_path": "/66wkm14IWdrY5LaKZDAbkD2T9Jt.jpg",
+      "backdrop_path": "/t1OnKzqQDTBZKD0KrUCIIu9PlRp.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "7.1",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Comedy",
+        "Sci-Fi & Fantasy",
+        "Kids"
+      ],
+      "description": "Beginner blader Robin Kazami joins up with influencer Multi Nana-iro and former champion Jaxon Cross to form this unlikely trio - ready to climb to the top of The X and win the title of champion blader!"
+    },
+    "ts": 1797176307025
   }
 }
