@@ -9228,5 +9228,62 @@
   "movie|one piece film baad|": {
     "meta": null,
     "ts": 1797066797279
+  },
+  "series|futsuu no keionbu|2027": {
+    "meta": null,
+    "ts": 1797126652130
+  },
+  "tmdb-detail|tv|42821": {
+    "detail": {
+      "name": "Welcome to the N-H-K",
+      "poster_path": "/hIsRcWso57zxD2MWBSqze5G4NDS.jpg",
+      "backdrop_path": "/5jtc5va1gDiRi9pjnGqgCN1W0hF.jpg",
+      "releaseInfo": "2006",
+      "imdbRating": "8.3",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Drama"
+      ],
+      "description": "Sato is a tangle of anxieties and conspiracy theories, believing that the nefarious N-H-K wants to turn society’s misfits into a mob of hopeless recluses. Mysterious Misaki might be able to help Sato overcome his phobias—if she can pull him out of his existential foxhole and get him to face the world."
+    },
+    "ts": 1797126652141
+  },
+  "tmdb-detail|tv|88046": {
+    "detail": {
+      "name": "Fire Force",
+      "poster_path": "/96jrp8XIEPKC7xHhbkpWLD15oYW.jpg",
+      "backdrop_path": "/xkNnQ3IGGRQcXnl1zTb5H6Vb3SP.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "8.3",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy",
+        "Comedy"
+      ],
+      "description": "Year 198 of the Solar Era in Tokyo, special fire brigades are fighting against a phenomenon called spontaneous human combustion where humans beings are turned into living infernos called \"Infernals\". While the Infernals are first generation cases of spontaneous human combustion, later generations possess the ability to manipulate flames while retaining human form. Shinra Kusakabe, a youth who gained the nickname Devil's Footprints for his ability to ignite his feet at will, joins the Special Fire Force Company 8 which composes of other flames users as they work to extinguish any Infernals they encounter. As a faction that is creating Infernals appears, Shira begins to uncover the truth behind a mysterious fire that caused the death of his family twelve years ago."
+    },
+    "ts": 1797126652155
+  },
+  "movie|beyond the boundary ill be here future|2015": {
+    "meta": {
+      "id": "tt4539114",
+      "type": "movie",
+      "name": "Beyond the Boundary: I'll Be Here – Future",
+      "poster": "https://image.tmdb.org/t/p/w500/qkXH0FuFEMVbEcX9ypFA9tQhlzl.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cRtFsijFloplP2tjvP8ndlqFiqC.jpg",
+      "releaseInfo": "2015",
+      "imdbRating": "7.5",
+      "genres": [
+        "Animation",
+        "Action",
+        "Fantasy",
+        "Drama",
+        "Comedy"
+      ],
+      "description": "The battle is over, and they can go about their normal lives now... or so they thought. With no time to rejoice after miraculously saving Mirai from Beyond the Boundary, Mirai lost all her memories. Akihito, now a high school senior, starts to avoid Mirai thinking it’s for the better. Not aware of Akihito’s feelings, Mirai tries to get closer to Akihito. Then, someone who knows of Mirai appears in front of the two. With Akihito’s troubles in vain, Mirai once again sets forth on a battle that forces her to look within."
+    },
+    "ts": 1797126652170
   }
 }
