@@ -9303,5 +9303,41 @@
       "description": "Beginner blader Robin Kazami joins up with influencer Multi Nana-iro and former champion Jaxon Cross to form this unlikely trio - ready to climb to the top of The X and win the title of champion blader!"
     },
     "ts": 1797176307025
+  },
+  "tmdb-detail|tv|138357": {
+    "detail": {
+      "name": "Call of the Night",
+      "poster_path": "/rDhwDG2ii8c3nCcfUNp6mogGQ93.jpg",
+      "backdrop_path": "/ohgC4YPhYO4mjTW64JRK0abx6lQ.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "7.6",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Ko's new companion, Nazuna, could offer him dark gifts and a vampire's immortality. But there are conditions that Ko must meet before he can sink his teeth into vampirism, and he'll discover just how far he's willing to go to satisfy his desires."
+    },
+    "ts": 1797228442825
+  },
+  "movie|medalist movie|2027": {
+    "meta": {
+      "id": "tt48284343",
+      "type": "movie",
+      "name": "Medalist Movie",
+      "poster": "https://image.tmdb.org/t/p/w500/AgAzS5ICvdkqNatvInSbPm1YtHC.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qf9KW4uPzu9yYZaHRgsoEOlD0EX.jpg",
+      "releaseInfo": "2027",
+      "genres": [
+        "Animation",
+        "Drama"
+      ],
+      "description": "Sequel to Medalist 2nd Season."
+    },
+    "ts": 1797228442840
+  },
+  "series|wu dong qiankun 7|2026": {
+    "meta": null,
+    "ts": 1797228442841
   }
 }
