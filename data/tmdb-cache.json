@@ -8546,7 +8546,7 @@
   },
   "movie|haikyuu vs chiisana kyojin|": {
     "meta": null,
-    "ts": 1796475534116
+    "ts": 1797309295168
   },
   "tmdb-detail|tv|62110": {
     "detail": {
@@ -9339,5 +9339,73 @@
   "series|wu dong qiankun 7|2026": {
     "meta": null,
     "ts": 1797228442841
+  },
+  "series|haru no arashi to monster|": {
+    "meta": null,
+    "ts": 1797309294832
+  },
+  "movie|digimon adventure tri chapter 1 reunion|2015": {
+    "meta": {
+      "id": "tt4307880",
+      "type": "movie",
+      "name": "Digimon Adventure tri. Part 1: Reunion",
+      "poster": "https://image.tmdb.org/t/p/w500/hUB2K3u82VAOGyLTZjhh7XIRQZN.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5NrTEJfBJkKXVtn0aruyuH1rQ4.jpg",
+      "releaseInfo": "2015",
+      "imdbRating": "6.8",
+      "genres": [
+        "Adventure",
+        "Action",
+        "Animation",
+        "Drama",
+        "Family",
+        "Fantasy",
+        "Science Fiction"
+      ],
+      "description": "After years of inactivity, the DigiDestined regroup with their Digimon to save their world, but have the years changed their characters too much?"
+    },
+    "ts": 1797309294910
+  },
+  "movie|digimon adventure tri chapter 2 determination|2016": {
+    "meta": {
+      "id": "tt5216534",
+      "type": "movie",
+      "name": "Digimon Adventure tri. Part 2: Determination",
+      "poster": "https://image.tmdb.org/t/p/w500/bHWbJxybcWXgtGL5K4HKEelrXW0.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/u8tTmUczlBmDGeaM0eEWVNXLbki.jpg",
+      "releaseInfo": "2016",
+      "imdbRating": "6.9",
+      "genres": [
+        "Adventure",
+        "Action",
+        "Animation",
+        "Family",
+        "Fantasy",
+        "Science Fiction"
+      ],
+      "description": "The DigiDestined go to a nearby hot springs theme park and everyone has a good time, but Joe doesn't show up because he wants to study for his exams. Another infected Digimon, Ogremon, attacks Odaiba. Gomamon runs away from home while Mimi faces problems with the other DigiDestined and her classmates because of her selfish ideas."
+    },
+    "ts": 1797309294914
+  },
+  "movie|digimon adventure tri chapter 6 our future|2018": {
+    "meta": {
+      "id": "tt5468022",
+      "type": "movie",
+      "name": "Digimon Adventure tri. Part 6: Future",
+      "poster": "https://image.tmdb.org/t/p/w500/tNrvkKp3gb3DiotXma0g1GM0omC.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/dHrIOMTfsuYtIMqP7qeydNiWofE.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "6.6",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Action",
+        "Family",
+        "Fantasy",
+        "Science Fiction"
+      ],
+      "description": "The world has begun to collapse. The rampaging Meicoomon absorbs Tailmon, who underwent a dark evolution, and changes form into the immensely powerful Ordinemon. In accordance with Yggdrasil's expectation, the real world is about to be engulfed by the Digital World. Meanwhile, Homeostasis considers Ordinemon to be out of control and  puts into motion its final plan that will entangle the real world. Then the time comes for the DigiDestined to arrive at a final decision. What future do they choose for themselves?"
+    },
+    "ts": 1797309295083
   }
 }
