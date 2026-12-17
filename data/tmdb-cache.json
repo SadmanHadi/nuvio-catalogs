@@ -7840,7 +7840,7 @@
   },
   "movie|kaijuu 8 gou kanketsu hen|": {
     "meta": null,
-    "ts": 1796705408004
+    "ts": 1797533452489
   },
   "tmdb-detail|tv|82739": {
     "detail": {
@@ -9609,5 +9609,35 @@
       "description": "Kazuki Tsukigase is a high school boy who carries a certain secret. In search of a place where no one knows him, he enrolls at Sakijima High School on a remote island.  On Sakijima, there is a place known as the \"Cove of Spiriting Away.\" One early summer day, Kazuki finds a girl lying unconscious in the cove. The girl—Nanao, 16 years old—later regains consciousness in the hospital, but her identity remains unknown. What is the meaning behind the word \"1974\" that she murmured?"
     },
     "ts": 1797510633093
+  },
+  "series|the first order 2|2027": {
+    "meta": null,
+    "ts": 1797533452274
+  },
+  "movie|mononoke the movie chapter ii the ashes of rage|2025": {
+    "meta": {
+      "id": "tt35301440",
+      "type": "movie",
+      "name": "Mononoke the Movie: Chapter II - The Ashes of Rage",
+      "poster": "https://image.tmdb.org/t/p/w500/tPExtAM958Gx07itJ7nWqSddBQ9.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/p9TEEKXOPb3V92d3vvjQQ6ecG7b.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.5",
+      "genres": [
+        "Animation",
+        "Fantasy",
+        "Mystery"
+      ],
+      "description": "The Medicine Seller returns as the Edo harem faces a new crisis, with family feuds, inner turmoil and fiery envy igniting the birth of a raging spirit."
+    },
+    "ts": 1797533452285
+  },
+  "movie|kimetsu no yaiba mugenjou hen movie 3|": {
+    "meta": null,
+    "ts": 1797533452383
+  },
+  "series|diyi xulie 2|2027": {
+    "meta": null,
+    "ts": 1797533452480
   }
 }
