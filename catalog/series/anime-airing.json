@@ -342,20 +342,6 @@
       "description": "When office worker Akira Yagami gives his life saving a child, he awakens in another world as a weak goblin. But luckily, he’s granted a unique skill that extends his lifespan decades beyond their species limit and allows him to inherit the abilities of fallen goblins. In a realm of powerful races like demons and elves, Akira’s rise to becoming the strongest goblin begins."
     },
     {
-      "id": "tt43691365",
-      "type": "series",
-      "name": "The Cold Sato-san Is Only Sweet to Me",
-      "poster": "https://image.tmdb.org/t/p/w500/eInC49veg0lHg13BaBiKmQiPk6U.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ukHKDQO3ILHEAsZ6uXRCeT7tKlO.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.5",
-      "genres": [
-        "Animation",
-        "Comedy"
-      ],
-      "description": "Sato may be the most beautiful girl in school but she's also the coldest, never smiling at anyone. When her classmate Oshio spots her at a café, he learns Sato's secret: she's actually just shy and clumsy. As Sato and Oshio bond over their shared interests in photography and desserts, a sweet romance starts to blossom between two socially awkward people."
-    },
-    {
       "id": "tt43691408",
       "type": "series",
       "name": "The World's Strongest Witch",
@@ -370,6 +356,20 @@
         "Sci-Fi & Fantasy"
       ],
       "description": "Cast out by her aristocratic family after manifesting a seemingly useless skill, Lorna discovers her ability, “Internet,” is an SSS-rank cheat that grants her access to the entirety of the world’s knowledge. All Lorna wants is a peaceful life, but as she collects rare gear and potent items, the “world’s weakest witch” suddenly becomes very powerful, landing in one chaotic adventure after another."
+    },
+    {
+      "id": "tt43691365",
+      "type": "series",
+      "name": "The Cold Sato-san Is Only Sweet to Me",
+      "poster": "https://image.tmdb.org/t/p/w500/eInC49veg0lHg13BaBiKmQiPk6U.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ukHKDQO3ILHEAsZ6uXRCeT7tKlO.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.5",
+      "genres": [
+        "Animation",
+        "Comedy"
+      ],
+      "description": "Sato may be the most beautiful girl in school but she's also the coldest, never smiling at anyone. When her classmate Oshio spots her at a café, he learns Sato's secret: she's actually just shy and clumsy. As Sato and Oshio bond over their shared interests in photography and desserts, a sweet romance starts to blossom between two socially awkward people."
     },
     {
       "id": "tt39181351",
@@ -461,20 +461,6 @@
         "Sci-Fi & Fantasy"
       ],
       "description": "Fia always dreamed of being a great knight, despite her lack of talent as a swordswoman. Then, a brush with death in battle awakens memories of her past life as the legendary Saint who defeated the Demon King. Her powers return, but so do the enemies who killed her once before. Fia vows to conceal her true identity to survive. But how can a knight resist using her powers to help those in need?"
-    },
-    {
-      "id": "tt43119470",
-      "type": "series",
-      "name": "FX Fighter Kurumi-chan",
-      "poster": "https://image.tmdb.org/t/p/w500/deXU3vulNCrUHp4EGPbI91hWBDF.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qFELvRyy0C0vxYcKBQEX7BDe4vO.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "8.7",
-      "genres": [
-        "Animation",
-        "Comedy"
-      ],
-      "description": "Buy! Sell! Profit...or lose it all! University student Kurumi Fukuga jumps into the fast-moving world of foreign exchange trading to recover the 20 million yen her late mother lost. Together with fellow FX enthusiasts Mochiko, Mebuki, and Yasuko, she’ll battle volatile markets where every decision can lead to fortune—or disaster!"
     },
     {
       "id": "tt41153966",
@@ -891,6 +877,23 @@
         "Animation"
       ],
       "description": "Scouted for his potential, brash left-handed pitcher Eijun Sawamura joins baseball powerhouse Seido High to become the undisputed ace of the team."
+    },
+    {
+      "id": "tt27865962",
+      "type": "series",
+      "name": "Beyblade X",
+      "poster": "https://image.tmdb.org/t/p/w500/66wkm14IWdrY5LaKZDAbkD2T9Jt.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/t1OnKzqQDTBZKD0KrUCIIu9PlRp.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "7.1",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Comedy",
+        "Sci-Fi & Fantasy",
+        "Kids"
+      ],
+      "description": "Beginner blader Robin Kazami joins up with influencer Multi Nana-iro and former champion Jaxon Cross to form this unlikely trio - ready to climb to the top of The X and win the title of champion blader!"
     }
   ]
 }

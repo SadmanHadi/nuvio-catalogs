@@ -9490,5 +9490,124 @@
   "series|gelpiyo 2|2026": {
     "meta": null,
     "ts": 1797483172422
+  },
+  "movie|window between us|": {
+    "meta": null,
+    "ts": 1797510632988
+  },
+  "series|hoshitabi shounen|": {
+    "meta": null,
+    "ts": 1797510632990
+  },
+  "movie|mado 2027|": {
+    "meta": null,
+    "ts": 1797510633000
+  },
+  "tmdb-detail|tv|208493": {
+    "detail": {
+      "name": "I Got a Cheat Skill in Another World and Became Unrivaled in the Real World, Too",
+      "poster_path": "/dXrUejdxJFgk6FGoB8V3VQhYsjJ.jpg",
+      "backdrop_path": "/xi5O2Cxmss0pY7QgTBzUvSu9Ugk.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "8.1",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "A door to another world stretches out before a boy who's been brutally bullied all his life. This alternate reality grants him access to all sorts of things, like cheat skills and a portal that lets him travel between his old and new worlds! Can this class loser turn his life around back home...?"
+    },
+    "ts": 1797510633002
+  },
+  "movie|cherry and virgin|2027": {
+    "meta": {
+      "id": "tt14576898",
+      "type": "movie",
+      "name": "CHERRY AND VIRGIN",
+      "poster": "https://image.tmdb.org/t/p/w500/wFFE3g5aoVfcZ993Ux7puTj72lR.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jN0I022kOWLTT2RblkKre5Cn2cj.jpg",
+      "releaseInfo": "2027",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "description": "Erotic manga artist Ryo knows a lot about drawing sex, but when it comes to real life, he hasn't had much luck. Ami, a talented commercial illustrator who draws \"boys' love\" manga on the side, is in much the same predicament. The two cynical, 30-ish virgins have all but given up on romance, until they connect through a dating app and share a tentatively promising first date."
+    },
+    "ts": 1797510633007
+  },
+  "tmdb-detail|tv|61459": {
+    "detail": {
+      "name": "Parasyte -the maxim-",
+      "poster_path": "/cXBfjZSdJelu2r0wKD7qCxS71kb.jpg",
+      "backdrop_path": "/zfk6siC4KRXurG4jJzSXHy9szGQ.jpg",
+      "releaseInfo": "2014",
+      "imdbRating": "8.3",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Sci-Fi & Fantasy",
+        "Action & Adventure"
+      ],
+      "description": "A species of parasitic aliens descends on Earth and quickly infiltrates humanity by entering the brains of vulnerable targets; insatiable beings that gain total control of their host and are capable of transforming themselves to feed on unsuspecting prey. High school student Shinichi Izumi falls victim to one of these parasites, but the creature fails to take over his brain and ends up in his right hand."
+    },
+    "ts": 1797510633014
+  },
+  "movie|fate grand order divine realm of the round table camelot wandering agateram|2020": {
+    "meta": {
+      "id": "tt9534948",
+      "type": "movie",
+      "name": "Fate/Grand Order the Movie: Divine Realm of the Round Table: Camelot 1 Wandering; Agateram",
+      "poster": "https://image.tmdb.org/t/p/w500/cGlzqEwMv1OLHi6n8s2wRd4zAMx.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hVCkzBOk8vKr0AklqSxcoZk2eGS.jpg",
+      "releaseInfo": "2020",
+      "imdbRating": "7.0",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure",
+        "History",
+        "Drama",
+        "Fantasy"
+      ],
+      "description": "The wandering knight, Bedivere, reaches the end of his journey. It is A.D. 1273 in Jerusalem. The Holy Land has been transformed into a massive desert and its people have been forced out of their homes as three major powers wage war with each other in this wasteland. The Knights of the Round Table come together to protect the Holy City and their Lion King. With the whole of his kingdom summoned into a strange land, Ozymandias, the Sun King, quietly plots against the tyranny of this bizarre realm. The mountain people, protectors of those who were stripped of their land, await their chance at rebellion. In order to fulfill his mission, Bedivere heads for the Holy City where the Lion King rules. There he meets humanity’s final Master, Ritsuka Fujimaru, who has come to Jerusalem, accompanied by his Demi-Servant, Mash Kyrielight, in their quest to restore human history."
+    },
+    "ts": 1797510633040
+  },
+  "movie|your letter|2025": {
+    "meta": {
+      "id": "tt38266673",
+      "type": "movie",
+      "name": "Your Letter",
+      "poster": "https://image.tmdb.org/t/p/w500/lC6PjARz6pq2kDpbnfkefytKf7O.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/thsAU92Ei2Nbm38ZdkvHI8xLaSc.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.5",
+      "genres": [
+        "Animation",
+        "Mystery",
+        "Adventure",
+        "Drama"
+      ],
+      "description": "A bullied girl transfers schools hoping for peace, but her past trauma isolates her-until she discovers a series of secret letters hidden around the school, leading her on a mysterious quest to uncover their sender's true intent."
+    },
+    "ts": 1797510633072
+  },
+  "movie|to you in the beyond|2026": {
+    "meta": {
+      "id": "tt43691434",
+      "type": "movie",
+      "name": "To You in the Beyond",
+      "poster": "https://image.tmdb.org/t/p/w500/h780YPP3PYU0Hp1A96nqp8DlwC9.jpg",
+      "releaseInfo": "2026",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Romance"
+      ],
+      "description": "Kazuki Tsukigase is a high school boy who carries a certain secret. In search of a place where no one knows him, he enrolls at Sakijima High School on a remote island.  On Sakijima, there is a place known as the \"Cove of Spiriting Away.\" One early summer day, Kazuki finds a girl lying unconscious in the cove. The girl—Nanao, 16 years old—later regains consciousness in the hospital, but her identity remains unknown. What is the meaning behind the word \"1974\" that she murmured?"
+    },
+    "ts": 1797510633093
   }
 }
