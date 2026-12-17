@@ -9639,5 +9639,30 @@
   "series|diyi xulie 2|2027": {
     "meta": null,
     "ts": 1797533452480
+  },
+  "tmdb-detail|tv|37305": {
+    "detail": {
+      "name": "Soul Eater",
+      "poster_path": "/8ROoGBnHBscVIIomFl7DjlGidYk.jpg",
+      "backdrop_path": "/yOkNYWCOWLh3HFtUlo3QT1g5pHG.jpg",
+      "releaseInfo": "2008",
+      "imdbRating": "7.8",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Comedy",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Set in the Shinigami technical school for weapon meisters, the series revolves around 3 groups of each a weapon meister and a human weapon. Trying to make the latter a \"Death Scythe\" which is the highest title for a weapon and thus fit for use by the Shinigami, they must collect the souls of 99 evil humans and 1 witch. Maka & Soul Eater, Black Star & Tsubaki, and Death the Kid with Patty and Liz Thompson are the characters Soul Eater revolves around. Besides taking the time to gather souls, these students of Shibusen defend Death City from some of the most powerful of creatures while still attending school and trying to become stronger."
+    },
+    "ts": 1797549786809
+  },
+  "movie|the garden of sinners chapter 2 and nothing heart murder speculation part a|2008": {
+    "meta": null,
+    "ts": 1797549786902
+  },
+  "movie|kara no kyoukai satsujin kousatsu zen|2008": {
+    "meta": null,
+    "ts": 1797549787063
   }
 }
