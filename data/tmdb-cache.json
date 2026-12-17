@@ -6071,7 +6071,7 @@
   },
   "movie|bocchi the rock hoshi no ashiato|": {
     "meta": null,
-    "ts": 1796593110472
+    "ts": 1797483172357
   },
   "series|steel ball run jojos bizarre adventure 2nd 3rd stage|2026": {
     "meta": null,
@@ -9470,5 +9470,25 @@
       "description": "When an attack shatters the fragile peace between the spirit world and humanity, Hei teams up with Luye, the last disciple of his Shifu Wuxian, to expose a conspiracy that threatens both realms - and the bond they've sworn to protect."
     },
     "ts": 1797458671499
+  },
+  "tmdb-detail|tv|323937": {
+    "detail": {
+      "name": "Dandivine",
+      "poster_path": "/hQQ3kZQxPC7Y2m6jEfDYhoIOgVY.jpg",
+      "backdrop_path": "/v4HLZ8FsBeYPjMBQZ1JFgrhkhG8.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.0",
+      "genres": [
+        "Animation",
+        "Sci-Fi & Fantasy",
+        "Action & Adventure"
+      ],
+      "description": "Twenty years have passed since the combining robot Dandivine repelled the mysterious enemy known as the Aposdoll. The world was at peace, but the toy manufacturer Kasuga, which once took the world by storm through its Dandivine toy line, was in a steady decline due to an over-reliance on the franchise. Genjuro Shijima, the president of Kasga, now yearns for the resurrection of Dandivine, even if it means disturbing the peace of the world. As if his desire reached the heavens, an Aposdoll appears in Tokyo once again."
+    },
+    "ts": 1797483172352
+  },
+  "series|gelpiyo 2|2026": {
+    "meta": null,
+    "ts": 1797483172422
   }
 }
