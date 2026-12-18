@@ -9088,7 +9088,7 @@
   },
   "series|demvamps|2026": {
     "meta": null,
-    "ts": 1797010998216
+    "ts": 1797619191271
   },
   "movie|haikyu the movie the end and the beginning|2015": {
     "meta": {
@@ -9737,5 +9737,112 @@
       "description": "The world's number one assassin has been reincarnated as the eldest son of a family of aristocrat assassins. In exchange for being reincarnated in another world, a goddess has imposed upon him one condition. \"Kill the Hero who is prophesied to destroy the world.\" This was to be the mission in his new life. The synergistic effect of the vast knowledge and experience he gained that made all manner of assassinations possible in the modern world, and the secret techniques and magic of the fantasy world's most powerful family of assassins turn him into the greatest assassin of all time."
     },
     "ts": 1797595541594
+  },
+  "movie|code geass akito the exiled the wyvern divided|2013": {
+    "meta": {
+      "id": "tt3354254",
+      "type": "movie",
+      "name": "Code Geass: Akito the Exiled 2: The Wyvern Divided",
+      "poster": "https://image.tmdb.org/t/p/w500/oyklF3LHto3jdwrVmQaze5Q3EDM.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7SJ4Oz86UgKuKivmMXvOanTVCJa.jpg",
+      "releaseInfo": "2013",
+      "imdbRating": "6.3",
+      "genres": [
+        "Action",
+        "Animation",
+        "Science Fiction"
+      ],
+      "description": "The war between Euro Britannia and the European Union  continues. New orders are given to the W-0 Unit. To land in the middle of the enemy territory as a diversion.  The pilots of the W-0 Unit consist only of the commanding officer, Leila, the only surviving Japanese from their last battle, Akito, and the three that escaped from the Eleven ghettos and lived in the underworld, Ryou, Yukiya, and Ayano. With everyone holding their respective expectations, the operation moves forward.  On the other side in Euro Britannia, Shin, who made his benefactor commit suicide with the mysterious power of “Geass”, is appointed the leader of the Knights of St. Michael. As Shin steadily advances for the sake of his own ambition, he and his subordinates in the Ashura squad are given orders to deploy.  The one that lives in order to fight, and the one that fights in order to live."
+    },
+    "ts": 1797619191294
+  },
+  "series|tougen anki nikko kegon no taki hen|2027": {
+    "meta": {
+      "id": "tt32344704",
+      "type": "series",
+      "name": "Tougen Anki",
+      "poster": "https://image.tmdb.org/t/p/w500/vnasRNhwT5M3OvTAMzYn4i5fQcT.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/k7h9p81H6X6TGV70TgOp4TmjXco.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.7",
+      "genres": [
+        "Animation",
+        "Mystery",
+        "Action & Adventure"
+      ],
+      "description": "After a Momotaro assassin suddenly kills his adoptive father, Shiki vows to avenge him. But first, he must learn to control his newly awakened Oni blood."
+    },
+    "ts": 1797619191368
+  },
+  "movie|made in abyss wandering twilight|2019": {
+    "meta": {
+      "id": "tt10068544",
+      "type": "movie",
+      "name": "Made in Abyss: Wandering Twilight",
+      "poster": "https://image.tmdb.org/t/p/w500/ivEZMkRng0VvDuQUoU8nhtqcfwe.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/p1nXKEZAzGuFNNSVD1WM1uVrk1F.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "8.1",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Fantasy",
+        "Mystery",
+        "Science Fiction"
+      ],
+      "description": "Second compilation movie of the TV series which covers episodes 9-13. Riko and Reg descend to the third and fourth layer where Riko has her first experience of the Curse."
+    },
+    "ts": 1797619191373
+  },
+  "tmdb-detail|tv|62715": {
+    "detail": {
+      "name": "Dragon Ball Super",
+      "poster_path": "/qEUrbXJ2qt4Rg84Btlx4STOhgte.jpg",
+      "backdrop_path": "/qA2UwUQbj05aeBMCuC0mHSQ4loE.jpg",
+      "releaseInfo": "2015",
+      "imdbRating": "8.2",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "With Majin Buu defeated, Goku has taken a completely new role as...a radish farmer?! With Earth at peace, our heroes have settled into normal lives. But they can’t get too comfortable. Far away, the powerful God of Destruction, Beerus, awakens to a prophecy revealing his demise at the hands of an even more formidable being. When his search for the Saiyan God brings him to Earth, can Goku and his friends take on their strongest foe yet?"
+    },
+    "ts": 1797619191387
+  },
+  "tmdb-detail|tv|97617": {
+    "detail": {
+      "name": "The Misfit of Demon King Academy",
+      "poster_path": "/xBNR7V4s5b0qQfRCiyEvIC5PS6v.jpg",
+      "backdrop_path": "/sOVhlzyHlu75e4deZVwQtrBj9NB.jpg",
+      "releaseInfo": "2020",
+      "imdbRating": "8.4",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Anos Voldigord was a tyrannical Demon King that eradicated humans, spirits, and even the gods, but became bored of eternal warfare and reincarnated with dreams of a peaceful world. However, what awaited him in reincarnation after 2000 years were descendants who became too weak after being accustomed to peace, and all sorts of magic that deteriorated to the extreme. Anos enters Demon King Academy that gathers and educates those who are viewed as the reincarnation of the Demon King, but the academy could not see through his true powers and ends up branding him as a misfit."
+    },
+    "ts": 1797619191406
+  },
+  "movie|code geass lelouch of the rebellion iii glorification|2018": {
+    "meta": {
+      "id": "tt9844256",
+      "type": "movie",
+      "name": "Code Geass: Lelouch of the Rebellion III - Glorification",
+      "poster": "https://image.tmdb.org/t/p/w500/qGoOP4VWAMQifbCRJkDPVSAkSi2.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jjlHf9ruKb0BMpR1sobMONIYKcy.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "7.4",
+      "genres": [
+        "Science Fiction",
+        "Animation",
+        "Drama",
+        "Action"
+      ],
+      "description": "With his spell of impressive successes seemingly behind him, Lelouch Lamperouge's hopes of destroying the Brittanian Empire presided over by his father are crumbling at an alarming rate. With his sister kidnapped, his former friend Suzaku ignoring his pleas for help, and his organisation The Black Knights losing their faith in him, the man behind Zero's mask is left with nowhere to turn."
+    },
+    "ts": 1797619191453
   }
 }
