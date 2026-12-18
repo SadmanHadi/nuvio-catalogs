@@ -9703,5 +9703,39 @@
   "series|manga nippon mukashibanashi 1976|1976": {
     "meta": null,
     "ts": 1797567181287
+  },
+  "tmdb-detail|tv|285166": {
+    "detail": {
+      "name": "Jack-of-All-Trades, Party of None",
+      "poster_path": "/qRvICaz6LJXz96DaYcpTjQf6QN8.jpg",
+      "backdrop_path": "/1nt43fq7CKbqAJAospEo63vYXBV.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.4",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Betrayed by his childhood friend and cast out of the Hero Party, Orhun Dura—once their loyal Enchanter—is branded by his former comrades as “a jack-of-all-trades but a master of none.” Alone, he sets out to forge a new path as a solo adventurer. His journey sparks explosive battles, deadly rivals, and unexpected allies—and he’ll rise to shatter every expectation. The ultimate solo comeback begins!"
+    },
+    "ts": 1797595541393
+  },
+  "series|the worlds finest assassin gets reincarnated in another world as an aristocrat|2027": {
+    "meta": {
+      "id": "tt14061838",
+      "type": "series",
+      "name": "The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat",
+      "poster": "https://image.tmdb.org/t/p/w500/iusQCT2pje1Mc8A8LKnW1uZ5BOO.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/aTIE2FOGSl0jFP46kSFc47vUKIp.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "8.0",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "The world's number one assassin has been reincarnated as the eldest son of a family of aristocrat assassins. In exchange for being reincarnated in another world, a goddess has imposed upon him one condition. \"Kill the Hero who is prophesied to destroy the world.\" This was to be the mission in his new life. The synergistic effect of the vast knowledge and experience he gained that made all manner of assassinations possible in the modern world, and the secret techniques and magic of the fantasy world's most powerful family of assassins turn him into the greatest assassin of all time."
+    },
+    "ts": 1797595541594
   }
 }

@@ -402,22 +402,6 @@
       "description": "The Arnold Academy of Magic is a school for the elite...and Ray White is just your ordinary guy. In fact, he doesn't seem particularly skilled with magic at all, and is a bit of a klutz. Which is why he has nothing to do with the rumor that one of the great magicians, the Iceblade Sorcerer, is a member of the incoming class...right?"
     },
     {
-      "id": "tt26692417",
-      "type": "series",
-      "name": "Pokémon Horizons",
-      "poster": "https://image.tmdb.org/t/p/w500/amemXW39lMbNBJFRMJ5W7q9mLP2.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/d0axpGojOqDag5lDa0eNSEtw11l.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "8.5",
-      "genres": [
-        "Animation",
-        "Action & Adventure",
-        "Sci-Fi & Fantasy",
-        "Kids"
-      ],
-      "description": "Follow Liko and Roy as they unravel the mysteries that surround them and encounter Friede, Captain Pikachu, Amethio, and others during their exciting adventures!"
-    },
-    {
       "id": "tt32344704",
       "type": "series",
       "name": "Tougen Anki",
@@ -736,7 +720,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/s7WJ5gQSLwk5vVxwhzJDx94mMf6.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/a5ibYt8Ri2w74TR99lbP2aHyFMY.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "6.2",
+      "imdbRating": "6.3",
       "genres": [
         "Animation",
         "Drama"
@@ -894,6 +878,20 @@
         "Kids"
       ],
       "description": "Beginner blader Robin Kazami joins up with influencer Multi Nana-iro and former champion Jaxon Cross to form this unlikely trio - ready to climb to the top of The X and win the title of champion blader!"
+    },
+    {
+      "id": "tt43691398",
+      "type": "series",
+      "name": "TETSURYO! Meet with Tetsudou Musume",
+      "poster": "https://image.tmdb.org/t/p/w500/rvByMyqAdcziOnJQkQYa8ghNueF.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3jnuPu5CMCDWX7h9JM7SAuF2Ick.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.0",
+      "genres": [
+        "Animation",
+        "Comedy"
+      ],
+      "description": "Misaki wants to escape her everyday life and set out on a journey somewhere. And while she doesn’t yet know what she will be in the future, Misaki knows for certain that she wants to find something she is passionate about. Soon after arriving on campus to start her college life, she meets the members of the Railway Travel Club. Misaki’s heart now beats with excitement for the new world that lies ahead on the railway."
     }
   ]
 }
