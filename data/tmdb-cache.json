@@ -7439,7 +7439,7 @@
   },
   "series|umayuru full gate|2026": {
     "meta": null,
-    "ts": 1795982386685
+    "ts": 1797636190407
   },
   "tmdb-detail|tv|114410": {
     "detail": {
@@ -9844,5 +9844,58 @@
       "description": "With his spell of impressive successes seemingly behind him, Lelouch Lamperouge's hopes of destroying the Brittanian Empire presided over by his father are crumbling at an alarming rate. With his sister kidnapped, his former friend Suzaku ignoring his pleas for help, and his organisation The Black Knights losing their faith in him, the man behind Zero's mask is left with nowhere to turn."
     },
     "ts": 1797619191453
+  },
+  "tmdb-detail|tv|30991": {
+    "detail": {
+      "name": "Cowboy Bebop",
+      "poster_path": "/xDiXDfZwC6XYC6fxHI1jl3A3Ill.jpg",
+      "backdrop_path": "/A4PHx94G7mvM3b8vsDJ5HEaQ6uv.jpg",
+      "releaseInfo": "1998",
+      "imdbRating": "8.5",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy",
+        "Western"
+      ],
+      "description": "In 2071, roughly fifty years after an accident with a hyperspace gateway made the Earth almost uninhabitable, humanity has colonized most of the rocky planets and moons of the Solar System. Amid a rising crime rate, the Inter Solar System Police (ISSP) set up a legalized contract system, in which registered bounty hunters, also referred to as \"Cowboys\", chase criminals and bring them in alive in return for a reward."
+    },
+    "ts": 1797636190358
+  },
+  "movie|code geass akito the exiled memories of hatred|2015": {
+    "meta": {
+      "id": "tt3354306",
+      "type": "movie",
+      "name": "Code Geass: Akito the Exiled 4: Memories of Hatred",
+      "poster": "https://image.tmdb.org/t/p/w500/4eNsnGy5zwzn0ro4BOv5rHfwhAV.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/nooftRGmR8HTdMYXGBQi5pUQNqR.jpg",
+      "releaseInfo": "2015",
+      "imdbRating": "6.1",
+      "genres": [
+        "Action",
+        "Animation",
+        "Science Fiction"
+      ],
+      "description": "While W-0 is away, Leila and the remaining crew at base find themselves surrounded by Britannian Knightmares. Piloting the Vercingetorix, Shin Hyuuga leads the enemy charge, having usurped the position of Grand Master in the Knights of St. Michael. With her core members unavailable, it's up to Leila to protect her comrades, but this may be much tougher than she realizes: a spy lurking among them is finally ready to reveal himself.  Left with no choice but to surrender, Leila arranges a meeting with Shin in order to ensure the safety of her squad. But as negotiations begin to fall apart, Akito and an unexpected ally return in the nick of time to turn things around."
+    },
+    "ts": 1797636190403
+  },
+  "movie|psycho pass sinners of the system 3 on the other side of love and hate|2019": {
+    "meta": {
+      "id": "tt11078522",
+      "type": "movie",
+      "name": "Psycho-Pass: Sinners of the System - Case.3 On the Other Side of Love and Hate",
+      "poster": "https://image.tmdb.org/t/p/w500/snAdedewKhxu1SU9ZUAh156Trlt.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/28rEDmMP8hrpdSPNSjUo6q3IQL5.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "6.9",
+      "genres": [
+        "Animation",
+        "Science Fiction",
+        "Crime"
+      ],
+      "description": "Following the incident in the Southeast Asia Union in 2116, Shinya Kogami resumes his vagrant journey. In a small South Asian nation, Kogami rescues a bus of refugees under attack by armed guerrilla forces. Among the refugees is a young lady by the name of Tenzin, who begs Kogami to teach her how to retaliate against the enemy. Just what does the girl who wishes for revenge and the man who has exacted revenge see as they gaze upon the edge of a world from which there is no escape?"
+    },
+    "ts": 1797636190478
   }
 }
