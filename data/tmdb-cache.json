@@ -9041,15 +9041,15 @@
   },
   "series|rakshasa street 5|2027": {
     "meta": null,
-    "ts": 1796951460711
+    "ts": 1797567181057
   },
   "series|zhen hun jie 5|2027": {
     "meta": null,
-    "ts": 1796951460740
+    "ts": 1797567181126
   },
   "series|chiichai maou sama|2022": {
     "meta": null,
-    "ts": 1796951460836
+    "ts": 1797567181200
   },
   "tmdb-detail|tv|131041": {
     "detail": {
@@ -9664,5 +9664,44 @@
   "movie|kara no kyoukai satsujin kousatsu zen|2008": {
     "meta": null,
     "ts": 1797549787063
+  },
+  "movie|persona 3 the movie 4 winter of rebirth|2016": {
+    "meta": {
+      "id": "tt5463052",
+      "type": "movie",
+      "name": "Persona3 the Movie #4 Winter of Rebirth",
+      "poster": "https://image.tmdb.org/t/p/w500/oskx42TdVIzi8ptArAaTjee2vTj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/eOMsAdWF2HS9Vxb4mlpDi2vGh9t.jpg",
+      "releaseInfo": "2016",
+      "imdbRating": "7.7",
+      "genres": [
+        "Animation",
+        "Fantasy",
+        "Adventure"
+      ],
+      "description": "Makoto Yuki and his allies have grown through the bonds they have formed and partings they have experienced. Using the power of Persona, they continue to fight to put an end to the Dark Hour, in hope that there are peaceful days waiting for them at the end of the battle. However, as the season shifts to winter, memories from ten years ago resurface and a boy believed to be their friend warns the members of S.E.E.S. that \"The Fall\"— an event that will destroy all of humanity is near, leaving the group with a difficult choice to be made by New Year’s Eve."
+    },
+    "ts": 1797567181075
+  },
+  "movie|haikyu the movie battle of concepts|2017": {
+    "meta": {
+      "id": "tt7328556",
+      "type": "movie",
+      "name": "Haikyu!! The Movie: Battle of Concepts",
+      "poster": "https://image.tmdb.org/t/p/w500/ewew32cuPfWjD8QKoHztkV8TS84.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bCOdRdbvZ5LrAfKH2VVgduoUCQL.jpg",
+      "releaseInfo": "2017",
+      "imdbRating": "8.0",
+      "genres": [
+        "Animation",
+        "Drama"
+      ],
+      "description": "A recap film depicting the match against Shiratorizawa Academy in the third season of the anime series."
+    },
+    "ts": 1797567181141
+  },
+  "series|manga nippon mukashibanashi 1976|1976": {
+    "meta": null,
+    "ts": 1797567181287
   }
 }
