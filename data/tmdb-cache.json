@@ -8251,7 +8251,7 @@
   },
   "movie|takopii no genzai arigatou mata ashita|2026": {
     "meta": null,
-    "ts": 1796320838204
+    "ts": 1797680104252
   },
   "movie|made in abyss mezameru shinpi|": {
     "meta": {
@@ -8525,7 +8525,7 @@
   },
   "series|ghost meets gal|2026": {
     "meta": null,
-    "ts": 1797066796506
+    "ts": 1797680104236
   },
   "tmdb-detail|tv|75214": {
     "detail": {
@@ -9947,5 +9947,13 @@
       "description": "Angel Beats takes place in the afterlife and focuses on Otonashi, a boy who lost his memories of his life after dying. He is enrolled into the afterlife school and meets a girl named Yuri who invites him to join the Afterlife Battlefront — an organization she leads which fights against God. The Battlefront fight against the student council president Angel, a girl with supernatural powers."
     },
     "ts": 1797653279579
+  },
+  "movie|boku no hero academia movie provisional title|": {
+    "meta": null,
+    "ts": 1797680104158
+  },
+  "series|girl meets rock|2027": {
+    "meta": null,
+    "ts": 1797680104374
   }
 }
