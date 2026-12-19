@@ -9955,5 +9955,97 @@
   "series|girl meets rock|2027": {
     "meta": null,
     "ts": 1797680104374
+  },
+  "tmdb-detail|tv|316551": {
+    "detail": {
+      "name": "Battle Spirits [Re] ZEKKAI NO KU",
+      "poster_path": "/1lATIjNfnDshZQAElqRJeViqsi3.jpg",
+      "backdrop_path": "/9V4zVVKqy7g2n6Vxts2DmXxuPiU.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.0",
+      "genres": [
+        "Animation",
+        "Kids",
+        "Sci-Fi & Fantasy",
+        "Action & Adventure"
+      ],
+      "description": "Keio 3, Hinomoto, Eito. As the Bakumatsu throws Japan into turmoil, young Kuu Bashin dreams of becoming stronger through Standard Battle Spirits. His world changes when he encounters Ajara Zetsu, a wandering samurai and formidable Eternal Battler pursued by anti-shogunate forces. As the worlds of Standard and Eternal Battle collide, Kuu is pulled into Zetsu's journey—and sets history in motion."
+    },
+    "ts": 1797698243925
+  },
+  "tmdb-detail|tv|34860": {
+    "detail": {
+      "name": "Ninja Boy Rantaro",
+      "poster_path": "/fzNiSp0HhCthOTYu9IYWlPPa7fU.jpg",
+      "backdrop_path": "/4fVwc77cov2q9i0szzYhlkAaqza.jpg",
+      "releaseInfo": "1993",
+      "imdbRating": "6.9",
+      "genres": [
+        "Comedy",
+        "Action & Adventure",
+        "Kids",
+        "Animation",
+        "Family"
+      ],
+      "description": "Rantarō, Shinbei and Kirimaru are ninja  apprentices in the Ninja Gakuen, where first grade ones are called  \"Nintamas\". They must learn  everything a ninja must know, but as for our heroes, money, food or  playing are more interesting. The series show the everyday adventures of  our heroes."
+    },
+    "ts": 1797698243973
+  },
+  "series|yu gi oh card game the chronicles|2025": {
+    "meta": {
+      "id": "tt37105192",
+      "type": "series",
+      "name": "Yu-Gi-Oh! CARD GAME THE CHRONICLES",
+      "poster": "https://image.tmdb.org/t/p/w500/13u5x10nDI1ls8kU8C1yztDB0Ow.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cR6dVPZfA1ZC7iceXtguhGT6Lzq.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "5.7",
+      "genres": [
+        "Animation"
+      ],
+      "description": "The stories that lie within the cards come to life..."
+    },
+    "ts": 1797698244046
+  },
+  "series|tian guan ci fu duanpian|2025": {
+    "meta": null,
+    "ts": 1797698244050
+  },
+  "series|soul land 2 the peerless tang clan|2023": {
+    "meta": {
+      "id": "tt28022382",
+      "type": "series",
+      "name": "Soul Land 2: The Peerless Tang Clan",
+      "poster": "https://image.tmdb.org/t/p/w500/pzemNbETZKXRzjvBwc1hydqbEeK.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/w2DBa4lRn97uvZkshoCX8XVvieZ.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "7.9",
+      "genres": [
+        "Animation",
+        "Sci-Fi & Fantasy",
+        "Action & Adventure",
+        "Drama"
+      ],
+      "description": "The Tang Sect in a turbulent world. There is nothing but martial spirit here. Ten thousand years after the founding of the Tang Sect, it is in relative decline. An extremely talented man was born. Can the new Shrek Seven Monsters revive the Tang Sect and bring it back to glory? A soul beast of over one million years old; Electrolux who can pick stars; The new soul utensil system that led to the decline of the Tang Sect... A lot of secrets are to be revealed. Can the secret weapons of the Tang Sect be sharp again? Can the Tang Sect regain its former glory?"
+    },
+    "ts": 1797698244053
+  },
+  "series|sazae san|1969": {
+    "meta": {
+      "id": "tt0236924",
+      "type": "series",
+      "name": "Sazae-san",
+      "poster": "https://image.tmdb.org/t/p/w500/ovOdOiGr0xHxB8rCwLSXAchCrta.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tsCAhbrs3RIsHz5sdURsWxqTNAK.jpg",
+      "releaseInfo": "1969",
+      "imdbRating": "7.0",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Family"
+      ],
+      "description": "The adventures of Sazae Fuguta and her family and friends in their Tokyo suburb."
+    },
+    "ts": 1797698244053
   }
 }
