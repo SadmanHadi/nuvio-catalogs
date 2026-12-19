@@ -9897,5 +9897,55 @@
       "description": "Following the incident in the Southeast Asia Union in 2116, Shinya Kogami resumes his vagrant journey. In a small South Asian nation, Kogami rescues a bus of refugees under attack by armed guerrilla forces. Among the refugees is a young lady by the name of Tenzin, who begs Kogami to teach her how to retaliate against the enemy. Just what does the girl who wishes for revenge and the man who has exacted revenge see as they gaze upon the edge of a world from which there is no escape?"
     },
     "ts": 1797636190478
+  },
+  "tmdb-detail|tv|320905": {
+    "detail": {
+      "name": "KAGURABACHI",
+      "poster_path": "/lCK1VFDcbY5FJ7OXBsjtcrQEyLA.jpg",
+      "backdrop_path": "/fR2wnADwKxS2uWDRxWkJzlfAWdt.jpg",
+      "releaseInfo": "2027",
+      "imdbRating": "",
+      "genres": [
+        "Action & Adventure",
+        "Animation",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Chihiro Rokuhira is a boy who aspires to become a swordsmith, and took daily training under his father Kunishige, a renowned swordsmith. Their days, once filled with laughter, are brutally torn apart by an attack from the mysterious sorcerer organization, the Hishaku. What is stolen from them are the six Enchanted Blades—swords of immense power capable of shaping the fate of the nation—and the gentle, warm life they once shared. From that day on, everything changed. In a world engulfed in darkness, Chihiro takes up Enten, the seventh Enchanted Blade left behind by his father, and sets out on a blood-soaked path of revenge."
+    },
+    "ts": 1797653279418
+  },
+  "series|akari the final boss girl|": {
+    "meta": null,
+    "ts": 1797653279420
+  },
+  "series|the school of knowledge|": {
+    "meta": null,
+    "ts": 1797653279427
+  },
+  "series|last boss shoujo akari watashi yori tsuyoi yatsu no ai ni gendai ni iku|": {
+    "meta": null,
+    "ts": 1797653279499
+  },
+  "series|kirin monoshiri yakata|": {
+    "meta": null,
+    "ts": 1797653279509
+  },
+  "tmdb-detail|tv|42942": {
+    "detail": {
+      "name": "Angel Beats!",
+      "poster_path": "/wz1PuXrg5ERQvyXKex3cGDie2hj.jpg",
+      "backdrop_path": "/4zeG5WpY0vp62OyRZMOoPouGuME.jpg",
+      "releaseInfo": "2010",
+      "imdbRating": "7.9",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Drama",
+        "Sci-Fi & Fantasy",
+        "Action & Adventure"
+      ],
+      "description": "Angel Beats takes place in the afterlife and focuses on Otonashi, a boy who lost his memories of his life after dying. He is enrolled into the afterlife school and meets a girl named Yuri who invites him to join the Afterlife Battlefront — an organization she leads which fights against God. The Battlefront fight against the student council president Angel, a girl with supernatural powers."
+    },
+    "ts": 1797653279579
   }
 }
