@@ -10243,5 +10243,109 @@
       "description": "On the Earth, a catastrophe triggered the variation of all kinds of species. The superior survived and the inferior were extinct. Under this circumstance, Luo Feng inherited from the owner of Yunmo Star and became one of the three strongest people on the Earth. He lost his flesh during the fight against giant swallowed monster but then he took the flesh of the monster. In the flesh, he developed a human body. Later, he stepped out of the Earth and headed to the universe."
     },
     "ts": 1797796178899
+  },
+  "tmdb-detail|tv|57775": {
+    "detail": {
+      "name": "Chibi Maruko-chan",
+      "poster_path": "/bfn54AAMuh47IFqeoco0jgeVH1a.jpg",
+      "backdrop_path": "/vuajwjep1FxphPhMEWKv4bfrCnf.jpg",
+      "releaseInfo": "1990",
+      "imdbRating": "7.7",
+      "genres": [
+        "Animation",
+        "Comedy"
+      ],
+      "description": "Meet Maruko, a sweet schoolgirl with a hefty dose of curiosity (and occasional laziness!). She sails through life in a cozy town alongside her loving parents, grandparents, and sister. Maruko has a band of loyal friends, including her closest pal, Tama-chan, but her playful and doting grandpa is at the heart of it all. Life is never dull in this charming series."
+    },
+    "ts": 1797808046430
+  },
+  "series|playing sister|2026": {
+    "meta": null,
+    "ts": 1797808046631
+  },
+  "series|onee chan gokko|2026": {
+    "meta": null,
+    "ts": 1797808046744
+  },
+  "tmdb-detail|tv|205493": {
+    "detail": {
+      "name": "The Prince of Tennis II U-17 WORLD CUP",
+      "poster_path": "/mEOTBBxaJ7h4B4Q7rN9MWZ8kkMZ.jpg",
+      "backdrop_path": "/x3kTIGpx66VUTlUsPASyfjAlp98.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "7.6",
+      "genres": [
+        "Animation",
+        "Comedy"
+      ],
+      "description": "The story follows the unfolding of the U-17 World Cup, which takes place at the KCC Arena, in Melbourne, Australia. A total of 32 countries are participating in this long-awaited competition, and only 16 of them will manage to qualify for the final stages…"
+    },
+    "ts": 1797808046825
+  },
+  "tmdb-detail|tv|299144": {
+    "detail": {
+      "name": "Rilakkuma",
+      "poster_path": "/yZHlb3AQl0tkJ2m0W6hSzRLxyV.jpg",
+      "backdrop_path": "/lHIfDwuhQcLVI8bncg2gXATgINz.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.4",
+      "genres": [
+        "Animation",
+        "Kids"
+      ],
+      "description": "No matter what your day brings, Rilakkuma—always by your side—is stepping out of the everyday and into a laid-back, expansive world of animation. A moment that makes your heart feel light and carefree. Wherever you are, whatever you’re doing, keep Rilakkuma close by. An exciting new story is about to unfold."
+    },
+    "ts": 1797808046827
+  },
+  "tmdb-detail|tv|56389": {
+    "detail": {
+      "name": "Let's Go! Anpanman",
+      "poster_path": "/1ymlL6N3EyIuX0XZY9DPIzqjCya.jpg",
+      "backdrop_path": "/c8db6dTAt0uLjYyQ4kyJrgZpmjQ.jpg",
+      "releaseInfo": "",
+      "imdbRating": "7.0",
+      "genres": [
+        "Animation",
+        "Kids"
+      ],
+      "description": "Anpanman is a superhero who dedicates himself to the cause of justice, aiding the plight of unfortunate souls. Anpanman will go anywhere to help anyone in trouble, to drive away villains, and to save people from starvation by allowing them to eat his face. What? Let his face be eaten? No need to worry. His face is made with sweet anpan (bread filled with bean jam), hence the name Anpanman. Anpanman's very life depends on allowing others to eat, and once eaten, Anpanman can restore himself endlessly. He does not look handsome or strong, but he never fears any adventure and is continuously flying to aid the hungry people and the children with difficulties. Anpanman is the hero of the new age, glowing with friendship, endeavour and justice."
+    },
+    "ts": 1797808046840
+  },
+  "tmdb-detail|tv|152271": {
+    "detail": {
+      "name": "Ninjala the Animation",
+      "poster_path": "/2EkTiYPBvW3R1221Sk4436PkoHt.jpg",
+      "backdrop_path": "/k2yStztk0X68RfSkexEXg9DpqkD.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "7.7",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "After years of experiments, three researchers finally create Ninja-Gum. This substance awakens dormant power within people descended from ninjas, but its creation isn’t without consequences and will lead them to the mysterious Ninjala Tournament."
+    },
+    "ts": 1797808046851
+  },
+  "series|enter the garden|2024": {
+    "meta": {
+      "id": "tt32272445",
+      "type": "series",
+      "name": "Enter the Garden",
+      "poster": "https://image.tmdb.org/t/p/w500/fQ42Kk0w9Dcx5l0nQDE6RMFrdg1.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/dpnqDocHAeJhVr6cDunsh15Cvds.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.0",
+      "genres": [
+        "Animation"
+      ],
+      "description": "There are two worlds. The world we live in now, The Alley; and another world, The Garden. But The Garden is a secret hidden from most, only accessible to a chosen few."
+    },
+    "ts": 1797808046929
+  },
+  "series|dungeons and television|": {
+    "meta": null,
+    "ts": 1797808046954
   }
 }
