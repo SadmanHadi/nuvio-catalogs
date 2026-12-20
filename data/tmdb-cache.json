@@ -10099,5 +10099,79 @@
       "description": "Chiikawa and friends set off on a whimsical summer adventure to a mysterious island said to hide a long-lost mermaid secret. What starts as a fun getaway quickly turns into a heartwarming journey filled with surprises, gentle thrills, and adorable chaos. With sparkling seas, strange legends, and unforgettable encounters, the trio learns about courage, friendship, and the magic hidden in small moments."
     },
     "ts": 1797726692138
+  },
+  "movie|dandadan movie|": {
+    "meta": null,
+    "ts": 1797752412260
+  },
+  "movie|spy family the movie 2|": {
+    "meta": null,
+    "ts": 1797752412262
+  },
+  "series|chainsaw man shikaku hen|2027": {
+    "meta": null,
+    "ts": 1797752412300
+  },
+  "movie|haikyuu vs chiisana kyojin|2027": {
+    "meta": null,
+    "ts": 1797752412431
+  },
+  "series|dan da dan|2027": {
+    "meta": {
+      "id": "tt30217403",
+      "type": "series",
+      "name": "Dan Da Dan",
+      "poster": "https://image.tmdb.org/t/p/w500/6qfZAOEUFIrbUH3JvePclx1nXzz.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uNTrRKIOyKYISthoeizghtXPEOK.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "8.5",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Comedy",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "In a bet to prove whether ghosts or aliens exist, two high schoolers face terrifying paranormal threats, gain superpowers and maybe even fall in love?!"
+    },
+    "ts": 1797752412516
+  },
+  "movie|fate grand order divine realm of the round table camelot paladin agateram|2021": {
+    "meta": {
+      "id": "tt13997358",
+      "type": "movie",
+      "name": "Fate/Grand Order the Movie: Divine Realm of the Round Table: Camelot 2 Paladin; Agateram",
+      "poster": "https://image.tmdb.org/t/p/w500/80agkgUWhjMn72ixSkX8BgUbzdI.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/AomMVgCPljAKJ1ZogMnwWQZ7jXW.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "6.2",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure",
+        "History",
+        "Drama",
+        "Fantasy"
+      ],
+      "description": "The second part in a two-part anime film project adapting the \"Sixth Singularity - Divine Realm of the Round Table: Camelot\" story from the game."
+    },
+    "ts": 1797752412543
+  },
+  "series|spy x family|2027": {
+    "meta": {
+      "id": "tt13706018",
+      "type": "series",
+      "name": "SPY x FAMILY",
+      "poster": "https://image.tmdb.org/t/p/w500/7NAvPYPAu7MeHwP8E9sn81PqsRh.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lysUnU6V0VfcthDbviuVlIqgHOR.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "8.5",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Comedy"
+      ],
+      "description": "A spy, an assassin and a telepath come together to pose as a family, each for their own reasons, while hiding their true identities from each other."
+    },
+    "ts": 1797752412671
   }
 }
