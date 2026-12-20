@@ -209,21 +209,6 @@
       "description": "When office worker Takahiro Satou awakens inside his favorite sci-fi game, he finds himself commanding a powerful spaceship. He takes to the stars as Hiro the mercenary, battling enemies and gathering allies along the way. But he soon faces a big problem: he has no home and, more importantly, no carbonated drinks! There's only one thing to do…buy himself a house on a planet!"
     },
     {
-      "id": "tt43650323",
-      "type": "series",
-      "name": "I'm Dating a Dark Summoner",
-      "poster": "https://image.tmdb.org/t/p/w500/lTClxPrhV9WqW8R6LVuzT9l68ad.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ew8rknzuC55Qai4roLSz69qdtPy.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "8.4",
-      "genres": [
-        "Animation",
-        "Comedy",
-        "Sci-Fi & Fantasy"
-      ],
-      "description": "Amona, a dark summoner and demi-human girl who's too weak to resist her desires, and Roni, an overly serious priest! Roni welcomes Amona as a new member to his adventuring party. Everyone expected the two would clash and become sworn enemies. But, to their surprise and on their first day together, they have a one-night stand...!"
-    },
-    {
       "id": "tt39395275",
       "type": "series",
       "name": "Dragon Ball Super: Beerus",
@@ -431,20 +416,6 @@
         "Sci-Fi & Fantasy"
       ],
       "description": "Pia Rockwell is a minor villainess in the game Caroline and the Rainbow Magic Sweets. At the end of the game, she's destined to be judged at her graduation party, see her engagement broken off, and be banished from the kingdom. Realizing she's doomed, Pia offers to end her engagement with Rufus Stan…but this only inspires the proud chancellor’s son to make a bet with her about their future!"
-    },
-    {
-      "id": "tt43650454",
-      "type": "series",
-      "name": "My Girlfriend's Friend",
-      "poster": "https://image.tmdb.org/t/p/w500/3DN0UnAUrLaY382mFdbv1wrVQNC.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7CSqPaizCugNAznzmUUVQKbj6KO.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.7",
-      "genres": [
-        "Animation",
-        "Drama"
-      ],
-      "description": "For the first time in my life, I have a girlfriend. But her friend tempts me with a body that's so seductive... What would you do if your girlfriend's friend came on to you like this?"
     },
     {
       "id": "tt41054228",
@@ -891,6 +862,37 @@
         "Action & Adventure"
       ],
       "description": "The story took the nine dragons and the coffin as an introduction and brought out a huge world of primeval ages. Climbing the sky road, and singing songs, to see how Ye Fan shrouding the heavens."
+    },
+    {
+      "id": "tt45373165",
+      "type": "series",
+      "name": "KERORO☆",
+      "poster": "https://image.tmdb.org/t/p/w500/eeifwBNM0Uf7b86KrJ22y0aQLI0.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qPJ7HP6w73k3FzsYsvnKHMfil8M.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "9.7",
+      "genres": [
+        "Animation",
+        "Kids",
+        "Comedy",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Sergeant Keroro lands on Earth with one mission: conquer it! But after he's captured by middle schooler Fuyuki and his older sister, Natsumi, he's stuck living with the Hinata family instead. As Keroro plots world domination and befriends Fuyuki, his grand invasion takes an unexpected turn, launching him into a hilarious new life and adventure on Earth!"
+    },
+    {
+      "id": "tt17050076",
+      "type": "series",
+      "name": "Swallowed Star",
+      "poster": "https://image.tmdb.org/t/p/w500/dShQsQFLSivwCIRjC7crsnznPXY.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lDVOl7wTFUIqwlSrWsGjBCHt3fQ.jpg",
+      "releaseInfo": "2020",
+      "imdbRating": "8.6",
+      "genres": [
+        "Animation",
+        "Sci-Fi & Fantasy",
+        "Action & Adventure"
+      ],
+      "description": "On the Earth, a catastrophe triggered the variation of all kinds of species. The superior survived and the inferior were extinct. Under this circumstance, Luo Feng inherited from the owner of Yunmo Star and became one of the three strongest people on the Earth. He lost his flesh during the fight against giant swallowed monster but then he took the flesh of the monster. In the flesh, he developed a human body. Later, he stepped out of the Earth and headed to the universe."
     }
   ]
 }

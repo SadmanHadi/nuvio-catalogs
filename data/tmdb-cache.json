@@ -6075,7 +6075,7 @@
   },
   "series|steel ball run jojos bizarre adventure 2nd 3rd stage|2026": {
     "meta": null,
-    "ts": 1797176306961
+    "ts": 1797796178847
   },
   "tmdb-detail|tv|46298": {
     "detail": {
@@ -6146,7 +6146,7 @@
   },
   "series|jojo no kimyou na bouken steel ball run 2nd and 3rd stage|2026": {
     "meta": null,
-    "ts": 1797176307035
+    "ts": 1797796178880
   },
   "tmdb-detail|tv|312359": {
     "detail": {
@@ -6671,7 +6671,7 @@
   },
   "series|false memory 2026|2026": {
     "meta": null,
-    "ts": 1797176306967
+    "ts": 1797796178911
   },
   "tmdb-detail|tv|321518": {
     "detail": {
@@ -6874,7 +6874,7 @@
   },
   "series|jiyi guanli ju 2026|2026": {
     "meta": null,
-    "ts": 1797176307047
+    "ts": 1797796178948
   },
   "movie|fate stay night heavens feel i presage flower|2017": {
     "meta": {
@@ -7168,7 +7168,7 @@
   },
   "series|holo no graffiti|2019": {
     "meta": null,
-    "ts": 1797176306950
+    "ts": 1797796178855
   },
   "movie|gundam g no reconguista iv gekitou ni sakebu ai|2022": {
     "meta": null,
@@ -7397,7 +7397,7 @@
   },
   "series|hololive alternative teaser pvs|2021": {
     "meta": null,
-    "ts": 1797176307031
+    "ts": 1797796178884
   },
   "series|shinguang dailiren iii part two|": {
     "meta": null,
@@ -10211,5 +10211,37 @@
       "description": "The story took the nine dragons and the coffin as an introduction and brought out a huge world of primeval ages. Climbing the sky road, and singing songs, to see how Ye Fan shrouding the heavens."
     },
     "ts": 1797775626600
+  },
+  "series|tank chair sensha isu|": {
+    "meta": {
+      "id": "tt43691394",
+      "type": "series",
+      "name": "TANK CHAIR",
+      "poster": "https://image.tmdb.org/t/p/w500/d4aAFoLt57BvnRUgdVqj9QDgp7X.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cFxouAuLIa54PEwYlCFdJwCm0lc.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.1",
+      "genres": [
+        "Animation"
+      ],
+      "description": "Nagi Taira was the strongest assassin until he fell into a coma protecting his younger sister from a bullet. However, his unique physical constitution allows him to regain consciousness for a short time when “intent to kill” is directed toward him. Now begins Nagi’s “rehabilitation”! He will fight powerful targets in his custom wheelchair until he achieves a full awakening!"
+    },
+    "ts": 1797796178848
+  },
+  "tmdb-detail|tv|101172": {
+    "detail": {
+      "name": "Swallowed Star",
+      "poster_path": "/dShQsQFLSivwCIRjC7crsnznPXY.jpg",
+      "backdrop_path": "/lDVOl7wTFUIqwlSrWsGjBCHt3fQ.jpg",
+      "releaseInfo": "2020",
+      "imdbRating": "8.6",
+      "genres": [
+        "Animation",
+        "Sci-Fi & Fantasy",
+        "Action & Adventure"
+      ],
+      "description": "On the Earth, a catastrophe triggered the variation of all kinds of species. The superior survived and the inferior were extinct. Under this circumstance, Luo Feng inherited from the owner of Yunmo Star and became one of the three strongest people on the Earth. He lost his flesh during the fight against giant swallowed monster but then he took the flesh of the monster. In the flesh, he developed a human body. Later, he stepped out of the Earth and headed to the universe."
+    },
+    "ts": 1797796178899
   }
 }
