@@ -10173,5 +10173,43 @@
       "description": "A spy, an assassin and a telepath come together to pose as a family, each for their own reasons, while hiding their true identities from each other."
     },
     "ts": 1797752412671
+  },
+  "tmdb-detail|tv|308977": {
+    "detail": {
+      "name": "KERORO☆",
+      "poster_path": "/eeifwBNM0Uf7b86KrJ22y0aQLI0.jpg",
+      "backdrop_path": "/qPJ7HP6w73k3FzsYsvnKHMfil8M.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "9.7",
+      "genres": [
+        "Animation",
+        "Kids",
+        "Comedy",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Sergeant Keroro lands on Earth with one mission: conquer it! But after he's captured by middle schooler Fuyuki and his older sister, Natsumi, he's stuck living with the Hinata family instead. As Keroro plots world domination and befriends Fuyuki, his grand invasion takes an unexpected turn, launching him into a hilarious new life and adventure on Earth!"
+    },
+    "ts": 1797775626509
+  },
+  "series|aoashi 2nd season|2027": {
+    "meta": null,
+    "ts": 1797775626597
+  },
+  "series|shrouding the heavens|2023": {
+    "meta": {
+      "id": "tt27617390",
+      "type": "series",
+      "name": "Shrouding the Heavens",
+      "poster": "https://image.tmdb.org/t/p/w500/6hGuisAsxzkOS8ssp9xPKE2q7kZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/civ57cXR6M6xJyRH3o1UjQays5u.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "8.8",
+      "genres": [
+        "Animation",
+        "Action & Adventure"
+      ],
+      "description": "The story took the nine dragons and the coffin as an introduction and brought out a huge world of primeval ages. Climbing the sky road, and singing songs, to see how Ye Fan shrouding the heavens."
+    },
+    "ts": 1797775626600
   }
 }
