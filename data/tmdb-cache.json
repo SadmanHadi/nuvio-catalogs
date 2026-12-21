@@ -10347,5 +10347,31 @@
   "series|dungeons and television|": {
     "meta": null,
     "ts": 1797808046954
+  },
+  "series|lian qi shiwan nian|2023": {
+    "meta": null,
+    "ts": 1797863207703
+  },
+  "series|ni tian zhizun|2021": {
+    "meta": null,
+    "ts": 1797863207703
+  },
+  "series|spirit circle|2027": {
+    "meta": {
+      "id": "tt50591156",
+      "type": "series",
+      "name": "Spirit Circle",
+      "poster": "https://image.tmdb.org/t/p/w500/4xzrAtYo1RJtQFum3j8fnbfeHtX.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/m5ykdDgBrquQmK4QsR72D4yrI5I.jpg",
+      "releaseInfo": "2026",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Comedy",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Confronted with a grave sin committed by his own soul... Fuuta Okeya is a middle school student who can see spirits. His life is turned upside down when he meets Kouko Ishigami, a mysterious transfer student. Kouko reveals that the two share a fateful connection stretching back to their previous lives. Why is Kouko after his life? And why must he fight her? Determined to uncover the truth, Fuuta embarks on an extraordinary journey through his past lives, traveling across time and space—from the distant ancient past to the far future. When all the secrets are finally revealed, will their intertwined destinies lead to destruction... or salvation?"
+    },
+    "ts": 1797863207786
   }
 }
