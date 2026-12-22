@@ -10472,5 +10472,93 @@
       "description": "The first part of Date A Bullet: Hibiki Higoromo, better known as, Empty, is an amnesiac young girl. She wakes up in the neighboring world, where she encounters Tokisaki Kurumi. In order to kill the mysterious girl, Kurumi leads Empty to a school. When arriving at the school, a number of girls, known as semi-spirits, gather together. Now then, a new battle begins."
     },
     "ts": 1797946574937
+  },
+  "series|oshi no ichizu sugiru shuuchaku wo watashi wa mada shiranai|2027": {
+    "meta": null,
+    "ts": 1797970508846
+  },
+  "series|disney twisted wonderland the animation season 2 episode of savanaclaw|2027": {
+    "meta": {
+      "id": "tt28306749",
+      "type": "series",
+      "name": "Disney Twisted-Wonderland: The Animation",
+      "poster": "https://image.tmdb.org/t/p/w500/4hT2pA7J7uvdlNZzYIHQzapXCY6.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/27ntwTTA3ygsktcwiJYcximegwb.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "8.2",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "High school student Yuken is suddenly transported to Twisted Wonderland, a world of magic and wonder. Now, he must face monsters, whimsical magicians-in-training, and mysterious incidents, all without any magic of his own. Will Yu ever find a way back to his own world?"
+    },
+    "ts": 1797970508934
+  },
+  "tmdb-detail|tv|312123": {
+    "detail": {
+      "name": "Onegai AiPri",
+      "poster_path": "/jLmoLyNogj8EoZoX263391UYHS.jpg",
+      "backdrop_path": null,
+      "releaseInfo": "2026",
+      "imdbRating": "7.0",
+      "genres": [
+        "Animation",
+        "Kids"
+      ],
+      "description": "Konomi Inori, who had just moved to Onegai Town, is a first-year middle school student who absolutely loves singing and dancing to AiPri! While praying to the goddess statue in the plaza, she happens to run into the popular AiPri idol Aoi Yumemiya and the stuffed animal plushie Fortu.\n\nAoi is searching for an AiPri who can grant Fouchuu's wishes. By that, opening the special Mirror Pact given by Aoi... Inori, makes her her long-awaited AiPri debut!\n\nAlthough Aoi and Fortu felt destiny in their encounter with Inori... What kind of encounters await them in AiPri from now on?"
+    },
+    "ts": 1797970509013
+  },
+  "series|wu shang shen di 2|2021": {
+    "meta": null,
+    "ts": 1797970509103
+  },
+  "series|little sharks day out|2026": {
+    "meta": null,
+    "ts": 1797970509268
+  },
+  "series|bono bono 2016|2016": {
+    "meta": null,
+    "ts": 1797970509278
+  },
+  "series|fanren xiu xian zhuan di wu ji|2026": {
+    "meta": null,
+    "ts": 1797970509287
+  },
+  "series|prince mackaroo|1998": {
+    "meta": {
+      "id": "tt0283783",
+      "type": "series",
+      "name": "Prince Mackaroo",
+      "poster": "https://image.tmdb.org/t/p/w500/a7x5iWtEVO5BkDFeCP0jrrxuOzY.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bi004Z6Ie4yP7SgzrEJ0Grfb7Vb.jpg",
+      "releaseInfo": "1998",
+      "imdbRating": "6.6",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Sci-Fi & Fantasy",
+        "Kids"
+      ],
+      "description": "Prince Mackaroo, known in Japan as Ojarumaru, is a Japanese manga series created by Rin Inumaru and published by Shogakukan and serialized in Ciao in 1993. The manga was republished by Shueisha and re-serialized in Saikyo Jump in 2011. It was adapted as an ongoing anime series produced by Gallop and broadcast on NHK beginning in October 1998. As of today, The show has become the second longest-running anime on NHK next to Nintama Rantaro."
+    },
+    "ts": 1797970509304
+  },
+  "series|beyond times gaze 2|2026": {
+    "meta": null,
+    "ts": 1797970509308
+  },
+  "series|bonobono 2016|2016": {
+    "meta": null,
+    "ts": 1797970509442
+  },
+  "series|guangyin zhi wai 2|2026": {
+    "meta": null,
+    "ts": 1797970509495
+  },
+  "series|odekake kozame|2026": {
+    "meta": null,
+    "ts": 1797970509516
   }
 }

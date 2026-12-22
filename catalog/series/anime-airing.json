@@ -90,22 +90,6 @@
       "description": "In a student council filled with weirdos, one new member is about to have a hell of a school year! Mizunoe Ume just wanted to avoid repeating a grade when he joined the student council. After all, it seemed like an easy fix to his current academic problems. But then, he met his fellow council members. Each of them is eccentric in their own way—one's an airhead, another's scary, one's secretly a pervert, but all in all, they're just really weird! Yet somehow, they're also oddly cute and endearing. Which means Mizunoe is stuck with them and all the chaos they bring to the table. Get ready for a slice-of-life story that's irresistibly charming, quirky, and a little bit naughty!"
     },
     {
-      "id": "tt43691412",
-      "type": "series",
-      "name": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
-      "poster": "https://image.tmdb.org/t/p/w500/rncb111IIBmIIO9I9ENW0Xc8mca.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/j7KrALvuZgBdwVZkOIRc9Xaeyt4.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "9.2",
-      "genres": [
-        "Animation",
-        "Comedy",
-        "Action & Adventure",
-        "Sci-Fi & Fantasy"
-      ],
-      "description": "Rein spent years enhancing his guildmates’ gear with magic, only to be expelled the moment he enchanted everything. Unfazed, Rein steals back his magic, pours it into his own sword, and makes the best of his newfound freedom as he sets off as an adventurer. Along the way, Rein gathers a band of fellow outcasts and together they fight monsters and carve out their place in an enchanted world."
-    },
-    {
       "id": "tt32639706",
       "type": "series",
       "name": "Blue Box",
@@ -331,20 +315,6 @@
       "description": "In Academy City, psychic powers promise a brighter future. But beneath the city's peaceful surface lurks a merciless dark side. ITEM, an elite team of four girls with deadly abilities, carries out dangerous missions that can never see the light of day. When a fifth girl enters their lives, ITEM is drawn deeper into a world of violence, brutality, and moral corruption."
     },
     {
-      "id": "tt35769369",
-      "type": "series",
-      "name": "Chitose Is in the Ramune Bottle",
-      "poster": "https://image.tmdb.org/t/p/w500/7tpcFkOpLcWkJU6mV5ooJyHA3DR.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4BE1aoCu5mCG3ZJ7alNDQkB3oK4.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.6",
-      "genres": [
-        "Animation",
-        "Comedy"
-      ],
-      "description": "Saku Chitose is a student at Fujishi High School, the most prestigious school in Fukui Prefecture. Outstanding in class, on the field, and in his social life, Saku attracts attention, good and bad. Naturally, he is surrounded by a circle of friends anyone would be happy to have. Now in the spring of his second year, with a new class, Saku is asked to help a shut-in classmate return to school life."
-    },
-    {
       "id": "tt27524116",
       "type": "series",
       "name": "Sasaki and Peeps",
@@ -465,20 +435,6 @@
         "Sci-Fi & Fantasy"
       ],
       "description": "Two young boys… the hero, Riliu, and his best friend Jowy, were members of a youth brigade of their home nation, the Highland Kingdom – a powerful military nation located in the north-east of the Dunan region. The two of them looked up at the same starry skies, slept in the same tent, and believed in the same future. Once the fighting was over, and the night ended, their daily lives were sure to return. Contrary to their hopes, the two boys become swept up in the whirlpool of fate, guided by the flames of war. The powerless boys reached for, and grasped immense power. As the 108 stars shine brightly in the murky horizon, the boys step forward, each with their own beliefs for an answer-less question."
-    },
-    {
-      "id": "tt43691391",
-      "type": "series",
-      "name": "Super Psychic Policeman Chojo",
-      "poster": "https://image.tmdb.org/t/p/w500/nyKhYyqk9f5ttGV0qMTPYLeFkyP.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ru9Nc9HBAUjTVjngbgNUCdKRNa0.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "8.0",
-      "genres": [
-        "Animation",
-        "Comedy"
-      ],
-      "description": "The ultimate police duo is here to keep the peace! Rookie officer Nao just joined the force. She’s got a black belt in judo and earned the nickname “Gorilla” for her insane strength. Then there’s her partner Chojo, who wields every psychic power imaginable. But for a guy who can read minds, he still can’t seem to read the room. Now, these two are taking on crime together in Chinjuku."
     },
     {
       "id": "tt48391033",
@@ -658,6 +614,21 @@
         "Sci-Fi & Fantasy"
       ],
       "description": "“Find Senki,” those were the final words of Kairi’s grandfather and now his mission. DARK MACHINE, a new and captivating eSport game, transformed Japan’s economy. The most powerful player controls it with the title Senki. Now, on the seventh Senki, Kairi plays to finally meet them and ultimately take claim. Will he be able to hold his own, though?"
+    },
+    {
+      "id": "tt28306749",
+      "type": "series",
+      "name": "Disney Twisted-Wonderland: The Animation",
+      "poster": "https://image.tmdb.org/t/p/w500/4hT2pA7J7uvdlNZzYIHQzapXCY6.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/27ntwTTA3ygsktcwiJYcximegwb.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "8.2",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "High school student Yuken is suddenly transported to Twisted Wonderland, a world of magic and wonder. Now, he must face monsters, whimsical magicians-in-training, and mysterious incidents, all without any magic of his own. Will Yu ever find a way back to his own world?"
     },
     {
       "id": "tt36270045",
@@ -893,6 +864,35 @@
         "Comedy"
       ],
       "description": "Kawaii is topped with speedy and humorous movements, which is the real pleasure of \"Tom and Jerry\", who are constantly chasing each other and fighting with each other. A pop and cute chasing game begins with a Japanese original character design! Tom, a fussy cat who can't be hated, Jerry, a cute but clever mouse, and Taffy, a small and cute mouse, all transform into adorable characters, such as their favorite food. The hottest series with fun transformations!"
+    },
+    {
+      "id": "tt40548570",
+      "type": "series",
+      "name": "Onegai AiPri",
+      "poster": "https://image.tmdb.org/t/p/w500/jLmoLyNogj8EoZoX263391UYHS.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.0",
+      "genres": [
+        "Animation",
+        "Kids"
+      ],
+      "description": "Konomi Inori, who had just moved to Onegai Town, is a first-year middle school student who absolutely loves singing and dancing to AiPri! While praying to the goddess statue in the plaza, she happens to run into the popular AiPri idol Aoi Yumemiya and the stuffed animal plushie Fortu.\n\nAoi is searching for an AiPri who can grant Fouchuu's wishes. By that, opening the special Mirror Pact given by Aoi... Inori, makes her her long-awaited AiPri debut!\n\nAlthough Aoi and Fortu felt destiny in their encounter with Inori... What kind of encounters await them in AiPri from now on?"
+    },
+    {
+      "id": "tt0283783",
+      "type": "series",
+      "name": "Prince Mackaroo",
+      "poster": "https://image.tmdb.org/t/p/w500/a7x5iWtEVO5BkDFeCP0jrrxuOzY.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bi004Z6Ie4yP7SgzrEJ0Grfb7Vb.jpg",
+      "releaseInfo": "1998",
+      "imdbRating": "6.6",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Sci-Fi & Fantasy",
+        "Kids"
+      ],
+      "description": "Prince Mackaroo, known in Japan as Ojarumaru, is a Japanese manga series created by Rin Inumaru and published by Shogakukan and serialized in Ciao in 1993. The manga was republished by Shueisha and re-serialized in Saikyo Jump in 2011. It was adapted as an ongoing anime series produced by Gallop and broadcast on NHK beginning in October 1998. As of today, The show has become the second longest-running anime on NHK next to Nintama Rantaro."
     }
   ]
 }
