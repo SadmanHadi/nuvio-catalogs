@@ -10392,5 +10392,20 @@
       "description": "Kawaii is topped with speedy and humorous movements, which is the real pleasure of \"Tom and Jerry\", who are constantly chasing each other and fighting with each other. A pop and cute chasing game begins with a Japanese original character design! Tom, a fussy cat who can't be hated, Jerry, a cute but clever mouse, and Taffy, a small and cute mouse, all transform into adorable characters, such as their favorite food. The hottest series with fun transformations!"
     },
     "ts": 1797893496211
+  },
+  "tmdb-detail|tv|88040": {
+    "detail": {
+      "name": "given",
+      "poster_path": "/lTP5yFKt2wzv8vM4EheNgIejEVu.jpg",
+      "backdrop_path": "/k76NuWGNLInN9WjhH7zhAcXBxvX.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "8.5",
+      "genres": [
+        "Animation",
+        "Drama"
+      ],
+      "description": "Ritsuka’s lost his spark for music—until he hears Mafuyu sing. One voice pulls him back in, and suddenly, everything starts to change between them."
+    },
+    "ts": 1797918396255
   }
 }
