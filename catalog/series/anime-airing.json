@@ -256,20 +256,6 @@
       "description": "Cast out by her aristocratic family after manifesting a seemingly useless skill, Lorna discovers her ability, “Internet,” is an SSS-rank cheat that grants her access to the entirety of the world’s knowledge. All Lorna wants is a peaceful life, but as she collects rare gear and potent items, the “world’s weakest witch” suddenly becomes very powerful, landing in one chaotic adventure after another."
     },
     {
-      "id": "tt43691365",
-      "type": "series",
-      "name": "The Cold Sato-san Is Only Sweet to Me",
-      "poster": "https://image.tmdb.org/t/p/w500/eInC49veg0lHg13BaBiKmQiPk6U.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ukHKDQO3ILHEAsZ6uXRCeT7tKlO.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.5",
-      "genres": [
-        "Animation",
-        "Comedy"
-      ],
-      "description": "Sato may be the most beautiful girl in school but she's also the coldest, never smiling at anyone. When her classmate Oshio spots her at a café, he learns Sato's secret: she's actually just shy and clumsy. As Sato and Oshio bond over their shared interests in photography and desserts, a sweet romance starts to blossom between two socially awkward people."
-    },
-    {
       "id": "tt39181351",
       "type": "series",
       "name": "PSYREN",
@@ -574,20 +560,6 @@
       "description": "It tells the story of Wang Lin, an ordinary young man in the countryside, who is moved by his heart and cultivates against immortality. His pursuit is not only for longevity, but also for getting rid of the ants behind it. He firmly believed in human beings and entered the path of cultivation with mediocre qualifications. After experiencing ups and downs, with his wise mind, he gradually reached the pinnacle and became famous in the cultivation world with his own strength."
     },
     {
-      "id": "tt46653736",
-      "type": "series",
-      "name": "Welsh & Shedar",
-      "poster": "https://image.tmdb.org/t/p/w500/dmOW3kfhfm4BOqINfsifY6QL64o.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8iJ4IPl8BPVOL7C6lFKq2zeLdDs.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "8.5",
-      "genres": [
-        "Action & Adventure",
-        "Animation"
-      ],
-      "description": "Zabelle Sheran Sharm, queen of Bonta and guardian of the Ebony Dofus, dreams of uniting the nations of the World of Twelve. But her tyrannical reign and thirst for power have plunged the lands into misery. A prophecy, proclaimed by her son Shedar, foretells her fall and that a boy with azure blue eyes will bring an end to her power.\n\nThis boy is Welsh, a young cook from Brassica. His life is upended when a black dragon, Asalar, attacks his village. To save his world, Welsh must find the Ivory Dofus, the only artifact capable of defeating Zabelle. Accompanied by his faithful friend Béchamel and the adventurers Joris and Khan Karkass, Welsh discovers his true origins and embraces his fate as a hero. Together, they must face unsuspected dangers to free the World of Twelve from Zabelle's clutches."
-    },
-    {
       "id": "tt3105422",
       "type": "series",
       "name": "Ace of the Diamond",
@@ -879,6 +851,19 @@
       "description": "Anpanman is a superhero who dedicates himself to the cause of justice, aiding the plight of unfortunate souls. Anpanman will go anywhere to help anyone in trouble, to drive away villains, and to save people from starvation by allowing them to eat his face. What? Let his face be eaten? No need to worry. His face is made with sweet anpan (bread filled with bean jam), hence the name Anpanman. Anpanman's very life depends on allowing others to eat, and once eaten, Anpanman can restore himself endlessly. He does not look handsome or strong, but he never fears any adventure and is continuously flying to aid the hungry people and the children with difficulties. Anpanman is the hero of the new age, glowing with friendship, endeavour and justice."
     },
     {
+      "id": "tt32272445",
+      "type": "series",
+      "name": "Enter the Garden",
+      "poster": "https://image.tmdb.org/t/p/w500/fQ42Kk0w9Dcx5l0nQDE6RMFrdg1.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/dpnqDocHAeJhVr6cDunsh15Cvds.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.0",
+      "genres": [
+        "Animation"
+      ],
+      "description": "There are two worlds. The world we live in now, The Alley; and another world, The Garden. But The Garden is a secret hidden from most, only accessible to a chosen few."
+    },
+    {
       "id": "tt17163876",
       "type": "series",
       "name": "Ninjala the Animation",
@@ -892,6 +877,22 @@
         "Sci-Fi & Fantasy"
       ],
       "description": "After years of experiments, three researchers finally create Ninja-Gum. This substance awakens dormant power within people descended from ninjas, but its creation isn’t without consequences and will lead them to the mysterious Ninjala Tournament."
+    },
+    {
+      "id": "tt23749170",
+      "type": "series",
+      "name": "Tom & Jerry Gokko",
+      "poster": "https://image.tmdb.org/t/p/w500/84zlQkxP9BOWjnaAfomySTNAmzH.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qVEUWxfuQSzdU7VHVtBUzMuBPKB.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "10.0",
+      "genres": [
+        "Kids",
+        "Animation",
+        "Family",
+        "Comedy"
+      ],
+      "description": "Kawaii is topped with speedy and humorous movements, which is the real pleasure of \"Tom and Jerry\", who are constantly chasing each other and fighting with each other. A pop and cute chasing game begins with a Japanese original character design! Tom, a fussy cat who can't be hated, Jerry, a cute but clever mouse, and Taffy, a small and cute mouse, all transform into adorable characters, such as their favorite food. The hottest series with fun transformations!"
     }
   ]
 }

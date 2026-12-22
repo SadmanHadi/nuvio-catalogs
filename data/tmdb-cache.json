@@ -9162,7 +9162,7 @@
   },
   "movie|date a bullet dead or bullet and nightmare or queen|2020": {
     "meta": null,
-    "ts": 1797066796679
+    "ts": 1797946574767
   },
   "movie|free the final stroke the first volume|2021": {
     "meta": {
@@ -10407,5 +10407,70 @@
       "description": "Ritsuka’s lost his spark for music—until he hears Mafuyu sing. One voice pulls him back in, and suddenly, everything starts to change between them."
     },
     "ts": 1797918396255
+  },
+  "series|yoku aru reijou tensei dato omotta noni|": {
+    "meta": null,
+    "ts": 1797946574676
+  },
+  "tmdb-detail|tv|249907": {
+    "detail": {
+      "name": "Sentenced to Be a Hero",
+      "poster_path": "/kzyNxTZFcWjkYJU9T9aJ8vXTAFN.jpg",
+      "backdrop_path": "/k8uBEraJWZf9o7oJbaVHrECwvjC.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.2",
+      "genres": [
+        "Animation",
+        "Sci-Fi & Fantasy",
+        "Action & Adventure"
+      ],
+      "description": "In a world where heroism is a punishment, Xylo Forbartz, a condemned goddess killer, battles endless hordes of monstrous abominations as part of Penal Hero Unit 9004. Death is no escape, only a cycle of resurrection and relentless combat. But when Xylo encounters a mysterious new goddess, their unlikely alliance sparks a rebellion that could shatter the chains of eternal punishment."
+    },
+    "ts": 1797946574753
+  },
+  "series|huo wang|2027": {
+    "meta": null,
+    "ts": 1797946574756
+  },
+  "tmdb-detail|tv|285993": {
+    "detail": {
+      "name": "BLACK TORCH",
+      "poster_path": "/fkZ19fifxAOAxbE2ZJvXGVvDDGs.jpg",
+      "backdrop_path": "/ceirDIa8QgeeiFKFnLcQpfAH5V7.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.9",
+      "genres": [
+        "Animation",
+        "Mystery",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Jiro Azuma is no average high schooler. A descendant of ninjas and trained in the ancient warrior art of the shinobi, Jiro is also able to talk with animals. After a mysterious encounter with an injured cat named Rago, Jiro discovers the feline is actually the legendary Black Star of Doom! Joined by the Bureau of Espionage, they fight off swarms of mononoke lying in wait to exploit Rago’s powers."
+    },
+    "ts": 1797946574767
+  },
+  "series|mofusand|2026": {
+    "meta": null,
+    "ts": 1797946574831
+  },
+  "movie|date a bullet dead or bullet|2020": {
+    "meta": {
+      "id": "tt12350118",
+      "type": "movie",
+      "name": "Date A Bullet: Dead or Bullet",
+      "poster": "https://image.tmdb.org/t/p/w500/1M0Guc3Zh5YWQjzsXwy95vxtg9G.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5UahgzPgL4F8LXd7cfX3ch1zh7j.jpg",
+      "releaseInfo": "2020",
+      "imdbRating": "6.9",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure",
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "description": "The first part of Date A Bullet: Hibiki Higoromo, better known as, Empty, is an amnesiac young girl. She wakes up in the neighboring world, where she encounters Tokisaki Kurumi. In order to kill the mysterious girl, Kurumi leads Empty to a school. When arriving at the school, a number of girls, known as semi-spirits, gather together. Now then, a new battle begins."
+    },
+    "ts": 1797946574937
   }
 }
