@@ -602,20 +602,6 @@
       "description": "Twenty years have passed since the combining robot Dandivine repelled the mysterious enemy known as the Aposdoll. The world was at peace, but the toy manufacturer Kasuga, which once took the world by storm through its Dandivine toy line, was in a steady decline due to an over-reliance on the franchise. Genjuro Shijima, the president of Kasga, now yearns for the resurrection of Dandivine, even if it means disturbing the peace of the world. As if his desire reached the heavens, an Aposdoll appears in Tokyo once again."
     },
     {
-      "id": "tt39390769",
-      "type": "series",
-      "name": "DARK MACHINE THE ANIMATION",
-      "poster": "https://image.tmdb.org/t/p/w500/hNNba8tLjCgRGcTSKcB1E0kpBhG.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fvzlpOEJS2eIPtcIwQi4oYcBwdh.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.0",
-      "genres": [
-        "Animation",
-        "Sci-Fi & Fantasy"
-      ],
-      "description": "“Find Senki,” those were the final words of Kairi’s grandfather and now his mission. DARK MACHINE, a new and captivating eSport game, transformed Japan’s economy. The most powerful player controls it with the title Senki. Now, on the seventh Senki, Kairi plays to finally meet them and ultimately take claim. Will he be able to hold his own, though?"
-    },
-    {
       "id": "tt28306749",
       "type": "series",
       "name": "Disney Twisted-Wonderland: The Animation",
@@ -893,6 +879,21 @@
         "Kids"
       ],
       "description": "Prince Mackaroo, known in Japan as Ojarumaru, is a Japanese manga series created by Rin Inumaru and published by Shogakukan and serialized in Ciao in 1993. The manga was republished by Shueisha and re-serialized in Saikyo Jump in 2011. It was adapted as an ongoing anime series produced by Gallop and broadcast on NHK beginning in October 1998. As of today, The show has become the second longest-running anime on NHK next to Nintama Rantaro."
+    },
+    {
+      "id": "tt44687828",
+      "type": "series",
+      "name": "GuAn",
+      "poster": "https://image.tmdb.org/t/p/w500/qMJnt4A8cgTUHsFflWBdzZKqc3s.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/eb8xQfxA1IuFYDBRq7cIcwJkoXg.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.5",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Drama"
+      ],
+      "description": "In the darkest moment of Celestial Realm, the crippled youth Gu An seized the power of an ancient god amid life-or-death peril. Wielding infinite spiritual energy and a mortal blade, he destroyed evildoers, avenged deep grudges, and struck down the heavens."
     }
   ]
 }

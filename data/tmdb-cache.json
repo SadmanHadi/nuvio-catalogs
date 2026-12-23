@@ -7758,7 +7758,7 @@
   },
   "movie|doukyuusei classmates|2016": {
     "meta": null,
-    "ts": 1796654734951
+    "ts": 1797991101244
   },
   "movie|persona 3 the movie 1 spring of birth|2013": {
     "meta": {
@@ -7780,7 +7780,7 @@
   },
   "movie|doukyuusei|2016": {
     "meta": null,
-    "ts": 1796654735042
+    "ts": 1797991101285
   },
   "series|shiguang dailiren iii part two|": {
     "meta": null,
@@ -10560,5 +10560,113 @@
   "series|odekake kozame|2026": {
     "meta": null,
     "ts": 1797970509516
+  },
+  "tmdb-detail|tv|1043": {
+    "detail": {
+      "name": "Ouran High School Host Club",
+      "poster_path": "/5B8DAu0cfmzwZNny2B6NYNkDrTS.jpg",
+      "backdrop_path": "/77TdSJAkYelWhEeBEZ8pR3Ns6To.jpg",
+      "releaseInfo": "2006",
+      "imdbRating": "8.2",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Drama"
+      ],
+      "description": "New student Haruhi stumbles on the Ouran High School Host Club, an all-male group that makes money by entertaining the girls of the school."
+    },
+    "ts": 1797991101249
+  },
+  "series|mygo member no nichijou|2022": {
+    "meta": null,
+    "ts": 1797991101279
+  },
+  "series|pan dorobou|2026": {
+    "meta": null,
+    "ts": 1797991101312
+  },
+  "series|i cinnamoroll animation|2023": {
+    "meta": null,
+    "ts": 1797991101341
+  },
+  "series|im dating a dark summoner omake shorts|2026": {
+    "meta": null,
+    "ts": 1797991101349
+  },
+  "series|wushen zhuzai da wei pian|2022": {
+    "meta": null,
+    "ts": 1797991101352
+  },
+  "series|a good day to ascend|2026": {
+    "meta": null,
+    "ts": 1797991101353
+  },
+  "series|cang yuan tu 3|2026": {
+    "meta": null,
+    "ts": 1797991101358
+  },
+  "movie|uma musume pretty derby road to the top movie|2024": {
+    "meta": {
+      "id": "tt43598694",
+      "type": "movie",
+      "name": "Umamusume: Pretty Derby - Road to the Top Movie",
+      "poster": "https://image.tmdb.org/t/p/w500/bwkCPschWu85M1RYL88QY1QOM4c.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/29ZsFm3OkkKqWzCsmu7t5Bdyquw.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "8.3",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Drama"
+      ],
+      "description": "Theatrical version of Uma Musume: Pretty Derby - ROAD TO THE TOP which includes new extra scenes."
+    },
+    "ts": 1797991101420
+  },
+  "series|zeri feisheng|2026": {
+    "meta": null,
+    "ts": 1797991101421
+  },
+  "series|jk dark summoner to deki teinai|2026": {
+    "meta": null,
+    "ts": 1797991101933
+  },
+  "series|ling wu dalu|2024": {
+    "meta": null,
+    "ts": 1797991102518
+  },
+  "series|dan dao zhizun|2024": {
+    "meta": null,
+    "ts": 1797991102656
+  },
+  "series|hotaru no yomeiri choitashi|2026": {
+    "meta": null,
+    "ts": 1797991102672
+  },
+  "series|nitian xie shen nian fan|2026": {
+    "meta": null,
+    "ts": 1797991102857
+  },
+  "series|shikaruneko|2021": {
+    "meta": null,
+    "ts": 1797991102859
+  },
+  "series|guan|2026": {
+    "meta": {
+      "id": "tt44687828",
+      "type": "series",
+      "name": "GuAn",
+      "poster": "https://image.tmdb.org/t/p/w500/qMJnt4A8cgTUHsFflWBdzZKqc3s.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/eb8xQfxA1IuFYDBRq7cIcwJkoXg.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.5",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Drama"
+      ],
+      "description": "In the darkest moment of Celestial Realm, the crippled youth Gu An seized the power of an ancient god amid life-or-death peril. Wielding infinite spiritual energy and a mortal blade, he destroyed evildoers, avenged deep grudges, and struck down the heavens."
+    },
+    "ts": 1797991103087
   }
 }
