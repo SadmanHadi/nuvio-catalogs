@@ -9227,7 +9227,7 @@
   },
   "movie|one piece film baad|": {
     "meta": null,
-    "ts": 1797066797279
+    "ts": 1798045403332
   },
   "series|futsuu no keionbu|2027": {
     "meta": null,
@@ -9338,7 +9338,7 @@
   },
   "series|wu dong qiankun 7|2026": {
     "meta": null,
-    "ts": 1797228442841
+    "ts": 1798045404519
   },
   "series|haru no arashi to monster|": {
     "meta": null,
@@ -9426,7 +9426,7 @@
   },
   "series|yi nian yongheng 4|2026": {
     "meta": null,
-    "ts": 1797427403347
+    "ts": 1798045403398
   },
   "movie|paris ni saku toile|2026": {
     "meta": null,
@@ -10712,5 +10712,94 @@
       "description": "2112; the summer before Akane Tsunemori was assigned to Division One of the Public Safety Bureau's Criminal Investigation Department. Teppei Sugo, an accomplished pilot of the Defense Army's 15th Integrated Task Force, joins the military operation in Okinawa. Three months later, an unmanned combat drone opens fire on the Ministry of Defense in Tokyo. Enforcer Tomomi Masaoka of CID Division One is dispatched to Sugo's military base to investigate the truth behind this case."
     },
     "ts": 1798015163445
+  },
+  "series|disney twisted wonderland the animation episode of savanaclaw|2027": {
+    "meta": null,
+    "ts": 1798045403353
+  },
+  "series|sirotan|2026": {
+    "meta": {
+      "id": "tt43665709",
+      "type": "series",
+      "name": "Sirotan",
+      "poster": "https://image.tmdb.org/t/p/w500/dlYiEcuj9YSJQ1JKQfFaedVxFtV.jpg",
+      "releaseInfo": "2026",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Kids"
+      ],
+      "description": "Today as well, Shirotan is feeling positive! Whether it's a day when you find yourself overthinking or trying a little too hard, Shirotan's soft and gentle words are here to encourage everyone. With friends like Rakkoinu, Shell, and Ramune gathering together, it's the start of a fun adventure that gently unwinds everyone's hearts."
+    },
+    "ts": 1798045403450
+  },
+  "series|hanakappa|2010": {
+    "meta": {
+      "id": "tt12826684",
+      "type": "series",
+      "name": "HANAKAPPA",
+      "poster": "https://image.tmdb.org/t/p/w500/9R4aWUq6t8QdAzVJPQqYwIvke9f.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/o8indrE2OtMNOVszJqoChOJA4fV.jpg",
+      "releaseInfo": "2010",
+      "imdbRating": "6.0",
+      "genres": [
+        "Animation",
+        "Kids"
+      ],
+      "description": "In the lush Yamabiko Village lives a family of Kappas who grow unique flowers on their heads. While the adults have permanent blossoms, a young kappa sprouts a different \"whatever flower\" every day until reaching adulthood. Chaos constantly erupts in the village as the villainous Kurobaya Chobei gang schemes to steal the \"Waka-ran,\" a rare, youth-restoring flower, leaving everyone wondering what will bloom next. And what on earth will the little kappa’s flower turn out to be?"
+    },
+    "ts": 1798045403452
+  },
+  "series|oriental martial academy|2026": {
+    "meta": null,
+    "ts": 1798045403474
+  },
+  "series|dongda gao wu xueyuan|2026": {
+    "meta": null,
+    "ts": 1798045403500
+  },
+  "series|aikatsu academy animation pvs|": {
+    "meta": null,
+    "ts": 1798045403522
+  },
+  "series|the guardian of daxia|2026": {
+    "meta": null,
+    "ts": 1798045403555
+  },
+  "series|dushi gu xian yi|2024": {
+    "meta": null,
+    "ts": 1798045403572
+  },
+  "series|duel masters lost danzai no shounen|2026": {
+    "meta": null,
+    "ts": 1798045403586
+  },
+  "series|ratio of forest|2010": {
+    "meta": null,
+    "ts": 1798045403999
+  },
+  "series|mori no ratio|2010": {
+    "meta": null,
+    "ts": 1798045404065
+  },
+  "series|da xia shou mu ren|2026": {
+    "meta": null,
+    "ts": 1798045404352
+  },
+  "series|pan no akachan tv|2026": {
+    "meta": null,
+    "ts": 1798045404565
+  },
+  "series|fate grand order fujimaru ritsuka wa wakaranai|2026": {
+    "meta": null,
+    "ts": 1798045404577
+  },
+  "series|nitian xie shen 2|2021": {
+    "meta": null,
+    "ts": 1798045404578
+  },
+  "series|wan jie du zun 3|2028": {
+    "meta": null,
+    "ts": 1798045404586
   }
 }
