@@ -7734,7 +7734,7 @@
   },
   "movie|date a live f last date|2027": {
     "meta": null,
-    "ts": 1797427403350
+    "ts": 1798065501069
   },
   "movie|berserk the golden age arc ii the battle for doldrey|2012": {
     "meta": {
@@ -9203,7 +9203,7 @@
   },
   "movie|kaguya sama wa kokurasetai kanketsu hen|": {
     "meta": null,
-    "ts": 1797066797218
+    "ts": 1798065501351
   },
   "movie|unanswered butterfly sword art online|2026": {
     "meta": {
@@ -10801,5 +10801,55 @@
   "series|wan jie du zun 3|2028": {
     "meta": null,
     "ts": 1798045404586
+  },
+  "series|tensei shitara ken deshita|": {
+    "meta": null,
+    "ts": 1798065500992
+  },
+  "series|spiritual realm walker|2026": {
+    "meta": null,
+    "ts": 1798065501072
+  },
+  "series|kikansha no mahou wa tokubetsu desu|": {
+    "meta": null,
+    "ts": 1798065501075
+  },
+  "tmdb-detail|tv|298754": {
+    "detail": {
+      "name": "Sekiro: No Defeat",
+      "poster_path": "/myuqLCOQVk5GGmfRud1VTPdwcvn.jpg",
+      "backdrop_path": "/8EsuXrwNEu49sfl8WoAQSVNsNq0.jpg",
+      "releaseInfo": "",
+      "imdbRating": "",
+      "genres": [
+        "Sci-Fi & Fantasy",
+        "Action & Adventure",
+        "Animation"
+      ],
+      "description": "The time is Sengoku. Japan is fractured into many independent nations entangled in ceaseless war. At the center lies Ashina, a land of sacred earth and ancient mystery. Two decades after Sword Saint Isshin Ashina reclaimed the region in a brutal coup, a new threat emerges from within: The Interior Ministry. Desperate to protect his homeland, Isshin's grandson Genichiro turns to forbidden powers. The only hope lies in a kidnapped boy — the Divine Heir — and his silent protector: a loyal shinobi known only as Sekiro. This is the story of a lord and his retainer — and their quest to restore balance to a nation on the edge."
+    },
+    "ts": 1798065501159
+  },
+  "movie|girls und panzer das finale|2019": {
+    "meta": {
+      "id": "tt7834494",
+      "type": "movie",
+      "name": "Girls und Panzer das Finale: Part 2",
+      "poster": "https://image.tmdb.org/t/p/w500/Aep4i51L8GROkY5SuiPxh8mgFyE.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8QBb2I0rDy4kqjlslCDSU0qbMoS.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "6.1",
+      "genres": [
+        "Animation",
+        "Action",
+        "Comedy"
+      ],
+      "description": "After falling for BC Freedom High’s clever deception, the Oarai Girl’s High tank-maidens find themselves faced with an entirely different battlefront than expected. However, Yukari suspects that any bluff that could have been carried out so easily by so many people must have some basis in fact. So, as the other school teams prepare for combat across the competition, Oarai digs down with a plan to undermine the groundwork beneath their opposition."
+    },
+    "ts": 1798065501238
+  },
+  "series|lingjing xingzhe|2026": {
+    "meta": null,
+    "ts": 1798065501261
   }
 }
