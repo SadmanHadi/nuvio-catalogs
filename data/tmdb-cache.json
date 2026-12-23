@@ -10668,5 +10668,49 @@
       "description": "In the darkest moment of Celestial Realm, the crippled youth Gu An seized the power of an ancient god amid life-or-death peril. Wielding infinite spiritual energy and a mortal blade, he destroyed evildoers, avenged deep grudges, and struck down the heavens."
     },
     "ts": 1797991103087
+  },
+  "movie|psycho pass sinners of the system 1 crime and punishment|2019": {
+    "meta": {
+      "id": "tt10443844",
+      "type": "movie",
+      "name": "Psycho-Pass: Sinners of the System - Case.1 Crime and Punishment",
+      "poster": "https://image.tmdb.org/t/p/w500/qnG8ZcmQoncPB58RZwy3wofxm5y.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/pieDnLArEw43kZxYejn3XbrNZdg.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "6.6",
+      "genres": [
+        "Animation",
+        "Science Fiction",
+        "Crime"
+      ],
+      "description": "In the winter of 2117, a runaway vehicle crashes into the Public Safety Bureau Building. The driver is identified as Izumi Yasaka, a psychological counselor at the Sanctuary, a Latent Criminal Isolation Facility in Aomori Prefecture. But right before her interrogation, Inspector Mika Shimotsuki and Enforcer Nobuchika Ginoza are tasked with promptly escorting Yasaka back to Aomori. What awaits them there is a False Paradise."
+    },
+    "ts": 1798015163428
+  },
+  "series|tensei shitara slime datta ken 4th season|2028": {
+    "meta": null,
+    "ts": 1798015163430
+  },
+  "series|ikkitousen archetype advent|": {
+    "meta": null,
+    "ts": 1798015163440
+  },
+  "movie|psycho pass sinners of the system 2 first guardian|2019": {
+    "meta": {
+      "id": "tt11078434",
+      "type": "movie",
+      "name": "Psycho-Pass: Sinners of the System - Case.2 First Guardian",
+      "poster": "https://image.tmdb.org/t/p/w500/3Xm1hgIcmKJGnaMetErNu5kA8qz.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/pvPvg8k7tfER4xPFJ4edPcx7ImC.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "6.7",
+      "genres": [
+        "Animation",
+        "Science Fiction",
+        "Crime"
+      ],
+      "description": "2112; the summer before Akane Tsunemori was assigned to Division One of the Public Safety Bureau's Criminal Investigation Department. Teppei Sugo, an accomplished pilot of the Defense Army's 15th Integrated Task Force, joins the military operation in Okinawa. Three months later, an unmanned combat drone opens fire on the Ministry of Defense in Tokyo. Enforcer Tomomi Masaoka of CID Division One is dispatched to Sugo's military base to investigate the truth behind this case."
+    },
+    "ts": 1798015163445
   }
 }
