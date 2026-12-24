@@ -6071,7 +6071,7 @@
   },
   "movie|bocchi the rock hoshi no ashiato|": {
     "meta": null,
-    "ts": 1797483172357
+    "ts": 1798088808408
   },
   "series|steel ball run jojos bizarre adventure 2nd 3rd stage|2026": {
     "meta": null,
@@ -10851,5 +10851,21 @@
   "series|lingjing xingzhe|2026": {
     "meta": null,
     "ts": 1798065501261
+  },
+  "tmdb-detail|tv|306120": {
+    "detail": {
+      "name": "The Reincarnated Elf Left on a Journey to Master His Magic and with His Extra Lifespan Became a Living Legend",
+      "poster_path": "/ihAYPRXRfIrK9x5McdssJM4NhFh.jpg",
+      "backdrop_path": "/m0aZswbptBViHwn5a76IcGj5ylj.jpg",
+      "releaseInfo": "2027",
+      "imdbRating": "",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "After his ordinary life is cut short, Liese is reborn as an elf with a 1,000-year lifespan. Determined to make every minute count, he sets out on a journey of heroic feats, chance encounters, inevitable goodbyes, and a reunion with a girl he once saved. Mastering magic along the way, Liese begins to shape an everlasting legacy."
+    },
+    "ts": 1798088808409
   }
 }
