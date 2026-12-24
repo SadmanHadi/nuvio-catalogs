@@ -10925,5 +10925,20 @@
   "series|nandemo bakukai koyori chan|2023": {
     "meta": null,
     "ts": 1798141715937
+  },
+  "tmdb-detail|tv|42253": {
+    "detail": {
+      "name": "K-ON!",
+      "poster_path": "/70hf2538UAf7mzzNgvqTlWq6PDf.jpg",
+      "backdrop_path": "/pYa81GUfKspR81chpcyVuTDqPCC.jpg",
+      "releaseInfo": "2009",
+      "imdbRating": "8.0",
+      "genres": [
+        "Animation",
+        "Comedy"
+      ],
+      "description": "Yui Hirasawa has no clue which club to join, but she’s determined to do something this year. As luck would have it, she discovers a flyer for the Light Music Club and decides this is the club for her. But there's one problem: She first must learn guitar!"
+    },
+    "ts": 1798156589119
   }
 }
