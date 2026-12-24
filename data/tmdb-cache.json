@@ -7840,7 +7840,7 @@
   },
   "movie|kaijuu 8 gou kanketsu hen|": {
     "meta": null,
-    "ts": 1797533452489
+    "ts": 1798141715381
   },
   "tmdb-detail|tv|82739": {
     "detail": {
@@ -9624,7 +9624,7 @@
   },
   "series|the first order 2|2027": {
     "meta": null,
-    "ts": 1797533452274
+    "ts": 1798141715454
   },
   "movie|mononoke the movie chapter ii the ashes of rage|2025": {
     "meta": {
@@ -9650,7 +9650,7 @@
   },
   "series|diyi xulie 2|2027": {
     "meta": null,
-    "ts": 1797533452480
+    "ts": 1798141715610
   },
   "tmdb-detail|tv|37305": {
     "detail": {
@@ -10887,5 +10887,43 @@
   "series|xue zhong han dao x ng|2027": {
     "meta": null,
     "ts": 1798118538039
+  },
+  "series|shimajiro a wonderful adventure|2012": {
+    "meta": null,
+    "ts": 1798141715456
+  },
+  "series|fall in love you false angels|2027": {
+    "meta": {
+      "id": "tt48883837",
+      "type": "series",
+      "name": "Fall in Love, You False Angels",
+      "poster": "https://image.tmdb.org/t/p/w500/1ygLARp1sHaaGEYyeGAcu8L02kr.jpg",
+      "genres": [
+        "Animation",
+        "Comedy"
+      ],
+      "description": "All sugar, no spice, and everything nice… that's the impression the beautiful first-year high schooler and “heartthrob angel” class president Otogi Katsura gives to those around her. In reality, Otogi is brash, assertive, and has no problem calling out a jerk when she sees one—the complete opposite of her soft spoken vice presidential counterpart, the equally beautiful and seemingly perfect Toki Ninomae. One day, when a group of boys try to hit on her at the train station, Otogi doesn't hold back and gives them a piece of her mind—and, to her surprise, Toki enjoys seeing this side of her. Not only that, it turns out the seemingly polite, put-together vice president has a hidden side of his own… and Otogi now finds him more attractive than ever! Now “partners-in-crime,” Otogi and Toki agree to keep their hidden sides a secret from the rest of their classmates—but could this shared, dark secret also bring them closer together…?!"
+    },
+    "ts": 1798141715531
+  },
+  "series|shimajirou no wow|2012": {
+    "meta": null,
+    "ts": 1798141715630
+  },
+  "series|solved with a bang koyori chan|2023": {
+    "meta": null,
+    "ts": 1798141715781
+  },
+  "series|noripro anime|2022": {
+    "meta": null,
+    "ts": 1798141715793
+  },
+  "series|yao shen ji 10|2026": {
+    "meta": null,
+    "ts": 1798141715794
+  },
+  "series|nandemo bakukai koyori chan|2023": {
+    "meta": null,
+    "ts": 1798141715937
   }
 }
