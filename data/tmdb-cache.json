@@ -9041,15 +9041,15 @@
   },
   "series|rakshasa street 5|2027": {
     "meta": null,
-    "ts": 1797567181057
+    "ts": 1798175431425
   },
   "series|zhen hun jie 5|2027": {
     "meta": null,
-    "ts": 1797567181126
+    "ts": 1798175431593
   },
   "series|chiichai maou sama|2022": {
     "meta": null,
-    "ts": 1797567181200
+    "ts": 1798175431428
   },
   "tmdb-detail|tv|131041": {
     "detail": {
@@ -9410,7 +9410,7 @@
   },
   "movie|kimi to hanabi to yakusoku to|2026": {
     "meta": null,
-    "ts": 1797386275777
+    "ts": 1798175431354
   },
   "series|sekai monoshiri ryouko|1971": {
     "meta": null,
@@ -9489,7 +9489,7 @@
   },
   "series|gelpiyo 2|2026": {
     "meta": null,
-    "ts": 1797483172422
+    "ts": 1798175431756
   },
   "movie|window between us|": {
     "meta": {
@@ -10940,5 +10940,66 @@
       "description": "Yui Hirasawa has no clue which club to join, but she’s determined to do something this year. As luck would have it, she discovers a flyer for the Light Music Club and decides this is the club for her. But there's one problem: She first must learn guitar!"
     },
     "ts": 1798156589119
+  },
+  "tmdb-detail|tv|119100": {
+    "detail": {
+      "name": "BOCCHI THE ROCK!",
+      "poster_path": "/Af4tZ3eKjKWXG4vfiQ8R1NJomAP.jpg",
+      "backdrop_path": "/riRJGnbb18zVBEXpov8GJKnBczj.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "8.4",
+      "genres": [
+        "Animation",
+        "Comedy"
+      ],
+      "description": "Hitori Gotoh, a shy, awkward, and lonely high school student dreams of being in a band despite her doubts and worries, but when she is recruited to be the guitarist of a group looking to make it big, she realises her dream may be able to be fulfilled and come true."
+    },
+    "ts": 1798175431341
+  },
+  "tmdb-detail|tv|111819": {
+    "detail": {
+      "name": "TSUKIMICHI -Moonlit Fantasy-",
+      "poster_path": "/7XQ2dMEARAdUZQscnIJFPI54q3r.jpg",
+      "backdrop_path": "/ciPDoPMqd3icCBHsIlhIb3UyOd2.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "8.4",
+      "genres": [
+        "Animation",
+        "Sci-Fi & Fantasy",
+        "Action & Adventure",
+        "Comedy"
+      ],
+      "description": "Makoto Misumi is just an ordinary high school student living a regular life, but all of a sudden gets summoned to the other world to become a \"hero.\" The goddess of the other world, however, insults him for being different and strips his \"hero\" title, before casting him off to the wilderness at the edge of the world. As he wanders the wilderness, Makoto encounters dragons, spiders, orcs, dwarves, and all sorts of non-human tribes. Because Makoto comes from a different world, he is able to unleash unimaginable magical powers and combat skills. But just how will he handle his encounters with various species and survive in his new environment. In this fantasy, Makoto tries to transform the other world into a better place despite the humans and gods having turned their backs on him."
+    },
+    "ts": 1798175431357
+  },
+  "series|a record of mortals journey to immortality directors cut|": {
+    "meta": {
+      "id": "tt12879782",
+      "type": "series",
+      "name": "A Record of a Mortal's Journey to Immortality",
+      "poster": "https://image.tmdb.org/t/p/w500/rXX12X3Lx7jmlvfUc3glIwJVLCH.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8NIvQY34tNPc4txNeym2zEYk9ek.jpg",
+      "releaseInfo": "2020",
+      "imdbRating": "8.6",
+      "genres": [
+        "Animation",
+        "Action & Adventure"
+      ],
+      "description": "A poor and ordinary boy from a village joins a minor sect in Jiang Hu and becomes an Unofficial Disciple by chance. How will Han Li, a commoner by birth, establish a foothold for himself in his sect? With his mediocre aptitude, he must successfully traverse the treacherous path of cultivation and avoid the notice of those who may do him harm. This is a story of an ordinary mortal who, against all odds, clashes with devilish demons and ancient celestials in order to find his own path towards immortality."
+    },
+    "ts": 1798175431764
+  },
+  "series|alien stage|": {
+    "meta": null,
+    "ts": 1798175431923
+  },
+  "series|attack on titan the final season specials|2021": {
+    "meta": null,
+    "ts": 1798175431933
+  },
+  "series|shingeki no kyojin chimi kyara gekijou final|2021": {
+    "meta": null,
+    "ts": 1798175432102
   }
 }
