@@ -11001,5 +11001,39 @@
   "series|shingeki no kyojin chimi kyara gekijou final|2021": {
     "meta": null,
     "ts": 1798175432102
+  },
+  "tmdb-detail|tv|207332": {
+    "detail": {
+      "name": "SAKAMOTO DAYS",
+      "poster_path": "/wRpCqsJFyKNuh5FMegNPrhzp2NF.jpg",
+      "backdrop_path": "/blSthAPRbEOJBowdxppeQqNPRh9.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "8.0",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Action & Adventure"
+      ],
+      "description": "Once the greatest hitman of all, Taro Sakamoto retired in the name of love. But when his past catches up, he must fight to protect his beloved family."
+    },
+    "ts": 1798204245060
+  },
+  "movie|code geass akito the exiled to beloved ones|2016": {
+    "meta": {
+      "id": "tt5920384",
+      "type": "movie",
+      "name": "Code Geass: Akito the Exiled 5: To Beloved Ones",
+      "poster": "https://image.tmdb.org/t/p/w500/4jb6fwNcvnF6tKF9L9leC6bdiS.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fwB2nLbp3b7YwOy0nPzT6oTFXZf.jpg",
+      "releaseInfo": "2016",
+      "imdbRating": "6.3",
+      "genres": [
+        "Action",
+        "Animation",
+        "Science Fiction"
+      ],
+      "description": "The Ark Fleet has been destroyed, and a significant number of the enemy's troops have been wiped out due to its crash landing. As the remaining forces of the Holy Order of Michael regroup in order to launch a final assault on Weiswolf Castle, the wZERO unit, along with their new ally Ashley Ashra, stand ready to intercept them. Meanwhile, with his Geass out of control, Shin moves to erase his younger brother's existence once and for all. But Akito, having promised Leila that he will come back alive, refuses to accept such a fate, and the two clash in their final battle."
+    },
+    "ts": 1798204245120
   }
 }
