@@ -35,19 +35,19 @@
       "description": "Denji became “Chainsaw Man”, a boy with a devil’s heart, and is now part of Special Division 4’s devil hunters. After a date with Makima, the woman of his dreams, Denji takes shelter from the rain. There he meets Reze, a girl who works in a café."
     },
     {
-      "id": "tt5311514",
+      "id": "tt0388473",
       "type": "movie",
-      "name": "Your Name.",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx21519-SUo3ZQuCbYhJ.png",
-      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/21519-1ayMXgNlmByb.jpg",
-      "releaseInfo": "2016",
-      "imdbRating": "8.6",
+      "name": "Tokyo Godfathers",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx759-XSKBju6xutdR.jpg",
+      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/759-WE1Y5uCZ3Vv7.jpg",
+      "releaseInfo": "2003",
+      "imdbRating": "8.1",
       "genres": [
-        "Drama",
-        "Romance",
-        "Supernatural"
+        "Adventure",
+        "Comedy",
+        "Drama"
       ],
-      "description": "Mitsuha Miyamizu, a high school girl, yearns to live the life of a boy in the bustling city of Tokyo—a dream that stands in stark contrast to her present life in the countryside. Meanwhile in the city, Taki Tachibana lives a busy life as a high school student while juggling his part-time job and hopes for a future in architecture. One day, Mitsuha awakens in a room that is not her own and suddenly finds herself living the dream life in Tokyo—but in Taki's body! Elsewhere, Taki finds himself living Mitsuha's life in the humble countryside. In pursuit of an answer to this strange phenomenon, they begin to search for one another. Kimi no Na wa. revolves around Mitsuha and Taki's actions, which begin to have a dramatic impact on each other's lives, weaving them into a fabric held together by fate and circumstance."
+      "description": "In modern-day Tokyo, three homeless people’s lives are changed forever when they discover a baby girl at a garbage dump on Christmas Eve. As the New Year fast approaches, these three forgotten members of society band together to solve the mystery of the abandoned child and the fate of her parents. Along the way, encounters with seemingly unrelated events and people force them to confront their own haunted pasts, as they learn to face their future, together. (Source: Shout! Factory) Note: The film received an early premiere at the Big Apple Anime Fest on August 30, 2003."
     },
     {
       "id": "tt5323662",
@@ -63,6 +63,20 @@
         "Slice of Life"
       ],
       "description": "After transferring into a new school, a deaf girl, Shouko Nishimiya, is bullied by the popular Shouya Ishida. As Shouya continues to bully Shouko, the class turns its back on him. Shouko transfers and Shouya grows up as an outcast. Alone and depressed, the regretful Shouya finds Shouko to make amends."
+    },
+    {
+      "id": "tt14331144",
+      "type": "movie",
+      "name": "JUJUTSU KAISEN 0",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx131573-rpl82vDEDRm6.jpg",
+      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/131573-3veuVz5p0z2I.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "8.3",
+      "genres": [
+        "Action",
+        "Supernatural"
+      ],
+      "description": "Yuta Okkotsu is a nervous high school student who is suffering from a serious problem—his childhood friend Rika has turned into a curse and won't leave him alone. Since Rika is no ordinary curse, his plight is noticed by Satoru Gojo, a teacher at Jujutsu High, a school where fledgling exorcists learn how to combat curses. Gojo convinces Yuta to enroll, but can he learn enough in time to confront the curse that haunts him?"
     },
     {
       "id": "tt53625306",
@@ -95,62 +109,35 @@
       "description": "Tanjiro Kamado – a boy who joined an organization dedicated to hunting down demons called the Demon Slayer Corps after his younger sister Nezuko was turned into a demon. While growing stronger and deepening his friendships and bonds with fellow corps members, Tanjiro has battled many demons with his comrades – Zenitsu Agatsuma and Inosuke Hashibira. Along the way, his journey has led him to fight alongside the Demon Slayer Corps’ highest-ranking swordsmen, the Hashira, including Flame Hashira Kyojuro Rengoku aboard the Mugen Train, Sound Hashira Tengen Uzui within the Entertainment District, as well as Mist Hashira Muichiro Tokito and Love Hashira Mitsuri Kanroji at the Swordsmith Village. As the Demon Slayer Corps members and Hashira engaged in a group strength training program, the Hashira Training, in preparation for the forthcoming battle against the demons, Muzan Kibutsuji appears at the Ubuyashiki Mansion. With the head of the Demon Corps in danger, Tanjiro and the Hashira rush to the headquarters but are plunged into a deep descent to a mysterious space by the hands of Muzan Kibutsuji. The destination of where Tanjiro and Demon Slayer Corps have fallen is the demons’ stronghold – the Infinity Castle. And so, the battleground is set as the final battle between the Demon Slayer Corps and the demons ignites."
     },
     {
-      "id": "tt0388473",
+      "id": "tt0347149",
       "type": "movie",
-      "name": "Tokyo Godfathers",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx759-XSKBju6xutdR.jpg",
-      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/759-WE1Y5uCZ3Vv7.jpg",
-      "releaseInfo": "2003",
-      "imdbRating": "8.1",
+      "name": "Howl‘s Moving Castle",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx431-o8Lj3XkjHm2k.jpg",
+      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/431-fLBlvTgdqLCz.jpg",
+      "releaseInfo": "2004",
+      "imdbRating": "8.5",
       "genres": [
         "Adventure",
-        "Comedy",
-        "Drama"
-      ],
-      "description": "In modern-day Tokyo, three homeless people’s lives are changed forever when they discover a baby girl at a garbage dump on Christmas Eve. As the New Year fast approaches, these three forgotten members of society band together to solve the mystery of the abandoned child and the fate of her parents. Along the way, encounters with seemingly unrelated events and people force them to confront their own haunted pasts, as they learn to face their future, together. (Source: Shout! Factory) Note: The film received an early premiere at the Big Apple Anime Fest on August 30, 2003."
-    },
-    {
-      "id": "tt14331144",
-      "type": "movie",
-      "name": "JUJUTSU KAISEN 0",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx131573-rpl82vDEDRm6.jpg",
-      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/131573-3veuVz5p0z2I.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "8.3",
-      "genres": [
-        "Action",
-        "Supernatural"
-      ],
-      "description": "Yuta Okkotsu is a nervous high school student who is suffering from a serious problem—his childhood friend Rika has turned into a curse and won't leave him alone. Since Rika is no ordinary curse, his plight is noticed by Satoru Gojo, a teacher at Jujutsu High, a school where fledgling exorcists learn how to combat curses. Gojo convinces Yuta to enroll, but can he learn enough in time to confront the curse that haunts him?"
-    },
-    {
-      "id": "tt7236034",
-      "type": "movie",
-      "name": "I Want to Eat Your Pancreas",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx99750-pNyly9d3MEgV.jpg",
-      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/99750-KPFW2Jv03b2B.jpg",
-      "releaseInfo": "2018",
-      "imdbRating": "8.4",
-      "genres": [
         "Drama",
-        "Romance",
-        "Slice of Life"
+        "Fantasy",
+        "Romance"
       ],
-      "description": "Spring time in April and the last of the cherry blossoms are still in bloom. The usually aloof bookworm with no interest in others comes across a book in a hospital waiting room. Handwritten on the cover are the words: \"Living with Dying.\" He soon discovers that it is a diary kept by his very popular and genuinely cheerful classmate, Sakura Yamauchi, who reveals to him that she is secretly suffering from a pancreatic illness and only has a limited time left. It is at this moment that she gains just one more person to share her secret. Trying to maintain a normal life as much as possible, Sakura is determined to live her life to the fullest until the very last day. As her free spirit and unpredictable actions throw him for a loop, his heart begins to gradually change."
+      "description": "Sophie, a quiet girl working in a hat shop, finds her life thrown into turmoil when she is literally swept off her feet by a handsome but mysterious wizard named Howl. The vain and vengeful Witch of the Waste, jealous of their friendship, puts a spell on Sophie. In a life-changing adventure, Sophie climbs aboard Howl's magnificent flying castle and enters a magical world on a quest to break the spell."
     },
     {
-      "id": "tt31711040",
+      "id": "tt5311514",
       "type": "movie",
-      "name": "LOOK BACK",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx174788-9LsUnn0oEppv.jpg",
-      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/174788-0ZM9g7npJH8X.jpg",
-      "releaseInfo": "2024",
+      "name": "Your Name.",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx21519-SUo3ZQuCbYhJ.png",
+      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/21519-1ayMXgNlmByb.jpg",
+      "releaseInfo": "2016",
       "imdbRating": "8.6",
       "genres": [
         "Drama",
-        "Slice of Life"
+        "Romance",
+        "Supernatural"
       ],
-      "description": "Ayumu Fujino is a fourth grader who draws a manga strip for the school newspaper. Her art makes her the star of the class, but one day she's told that Kyomoto, a student who refuses to come to school, would also like to submit a manga for the paper..."
+      "description": "Mitsuha Miyamizu, a high school girl, yearns to live the life of a boy in the bustling city of Tokyo—a dream that stands in stark contrast to her present life in the countryside. Meanwhile in the city, Taki Tachibana lives a busy life as a high school student while juggling his part-time job and hopes for a future in architecture. One day, Mitsuha awakens in a room that is not her own and suddenly finds herself living the dream life in Tokyo—but in Taki's body! Elsewhere, Taki finds himself living Mitsuha's life in the humble countryside. In pursuit of an answer to this strange phenomenon, they begin to search for one another. Kimi no Na wa. revolves around Mitsuha and Taki's actions, which begin to have a dramatic impact on each other's lives, weaving them into a fabric held together by fate and circumstance."
     },
     {
       "id": "tt0245429",
@@ -169,29 +156,59 @@
       "description": "On the way to their new home, 10-year-old Chihiro Ogino's family stumbles upon a deserted theme park. Intrigued, the family investigates the park, though unbeknownst to them, it is secretly inhabited by spirits who sleep by day and appear at night. When Chihiro's mother and father eat food from a restaurant in the street, angry spirits turn them into pigs. Furthermore, a wide sea has appeared between the spirit world and the human one, trapping Chihiro, the sole human, in a land of spirits. Luckily for her though, a mysterious boy named Haku appears, claiming to know her from the past. Under his instructions, Chihiro secures a job in the bathhouse where Haku works. With only her courage and some new found friends to aid her, Chihiro embarks on a journey to turn her parents back to their original forms and return home."
     },
     {
-      "id": "tt0347149",
+      "id": "tt16428256",
       "type": "movie",
-      "name": "Howl‘s Moving Castle",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx431-o8Lj3XkjHm2k.jpg",
-      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/431-fLBlvTgdqLCz.jpg",
-      "releaseInfo": "2004",
-      "imdbRating": "8.5",
+      "name": "Suzume",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx142770-dDaDIRnsv5jN.jpg",
+      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/142770-YgESt2HJXlNg.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "8.1",
       "genres": [
         "Adventure",
-        "Drama",
         "Fantasy",
-        "Romance"
+        "Mystery",
+        "Supernatural"
       ],
-      "description": "Sophie, a quiet girl working in a hat shop, finds her life thrown into turmoil when she is literally swept off her feet by a handsome but mysterious wizard named Howl. The vain and vengeful Witch of the Waste, jealous of their friendship, puts a spell on Sophie. In a life-changing adventure, Sophie climbs aboard Howl's magnificent flying castle and enters a magical world on a quest to break the spell."
+      "description": "The story follows Suzume, a 17-year-old girl from a quiet Kyushu town who meets a young man looking for a door. They find a door within ruins in the mountain, and Suzume opens it. Soon, more doors begin to open around Japan, bringing disasters from the other side. The film depicts Suzume's liberation and growth, as she closes the doors that are causing disaster."
     },
     {
-      "id": "tt0860906",
+      "id": "tt31711040",
       "type": "movie",
-      "name": "Evangelion: 2.0 You Can (Not) Advance",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx3784-TGCsqLryKJ2R.jpg",
-      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/3784-OYyfe6vR2687.jpg",
-      "releaseInfo": "2009",
+      "name": "LOOK BACK",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx174788-9LsUnn0oEppv.jpg",
+      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/174788-0ZM9g7npJH8X.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "8.6",
+      "genres": [
+        "Drama",
+        "Slice of Life"
+      ],
+      "description": "Ayumu Fujino is a fourth grader who draws a manga strip for the school newspaper. Her art makes her the star of the class, but one day she's told that Kyomoto, a student who refuses to come to school, would also like to submit a manga for the paper..."
+    },
+    {
+      "id": "tt0096283",
+      "type": "movie",
+      "name": "My Neighbor Totoro",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx523-fErBvxOHP7IX.jpg",
+      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/523-rl12Q0av1fCr.jpg",
+      "releaseInfo": "1988",
       "imdbRating": "8.1",
+      "genres": [
+        "Adventure",
+        "Fantasy",
+        "Slice of Life",
+        "Supernatural"
+      ],
+      "description": "Follow the adventures of Satsuki and her four-year-old sister Mei when they move into a new home in the countryside. To their delight they discover that their new neighbor is a mysterious forest spirit called Totoro who can be seen only through the eyes of a child. Totoro introduces them to extraordinary characters, including a cat that doubles as a bus, takes them on a journey through the wonders of nature."
+    },
+    {
+      "id": "tt0923811",
+      "type": "movie",
+      "name": "Evangelion: 1.0 You Are (Not) Alone",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx2759-S0ATamQtDwlW.jpg",
+      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/2759-wndNbYSgvph1.jpg",
+      "releaseInfo": "2007",
+      "imdbRating": "7.8",
       "genres": [
         "Action",
         "Drama",
@@ -199,23 +216,51 @@
         "Psychological",
         "Sci-Fi"
       ],
-      "description": "In the earliest battles against the monstrous Angels, young Eva pilots Shinji and Rei were forced to carry humanity's hopes on their shoulders. Now, with the deadly onslaught of the Angels escalating and the apocalyptic Third Impact looming, Shinji and Rei find their burden shared by two new Eva pilots, the fiery Asuka and the mysterious Mari. Maneuvering their enormous Eva machines into combat, the four young souls fight desperately to save mankind from the heavens—but will they be able to save themselves? (Source: FUNimation) Note: Exists in several versions, as denoted by the version number: • 2.0: Jun 27, 2009 - Original theatrical release • 2.22: May 26, 2010 - Blu-ray/DVD release with new scenes and 'readjustments'."
+      "description": "After the second impact, all that remains of Japan is Tokyo-3, a city that's being attacked by giant creatures that seek to eradicate the human kind, called Angels. After not seeing his father for more than eight years, Shinji Ikari receives a phone call in which he is told to urgently come to the NERV Headquarters, an organization that deals with the destruction of the Angels through the use of giant mechs called Evas. Shinji's objective is to pilot the Eva Unit 01 while teaming up with the Eva Unit 00 pilot, Ayanami Rei. Note: Exists in several versions, as denoted by the version number: • 1.0: Sep 1, 2007 - Original theatrical release • 1.01: Apr 25, 2008 - DVD release containing minor adjustments and fine tunings in picture, editing, and sound quality. &#8195;• Explanation of Evangelion 1.01 - Included with the special edition DVD release of 1.01, overlays large captions to provide the \"official designations\" of people, locations, weapons, technology, and so forth. • 1.11: May 27, 2009 - Blu-ray/DVD re-release with 3 minutes of new animation added to the first 15 minutes and fixing video issues present in the previous release."
     },
     {
-      "id": "tt1572781",
+      "id": "tt12439248",
       "type": "movie",
-      "name": "The Disappearance of Haruhi Suzumiya",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx7311-9Mfc1YRHwCCW.jpg",
-      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/7311-LkdBCThgXouS.jpg",
-      "releaseInfo": "2010",
-      "imdbRating": "8.6",
+      "name": "Pompo: The Cinéphile",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx99900-YpWbTgc4wr7A.jpg",
+      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/99900-RE4la37rcBkQ.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "8.1",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "description": "The manga depicts the craft of movie-making and revolves around Joelle Davidovich \"Pompo\" Pomponette, a talented movie producer who looks like a little girl. Operating out of the movie capital \"Nyallywood,\" Pompo has been shooting one B-grade entertainment flick after another that anyone would enjoy. One day, Pompo's \"movie buff\" assistant Gene spots a new script written by Pompo, and is moved by its exquisite story. In a fit of passion, he proclaims, \"I want to see this as a finished work in theaters as soon as possible!\" However, Pompo tells him, \"So you shoot this film.\" Thus, Gene takes on his first directing gig. Meanwhile, Natalie, an ordinary girl who just arrived in town with movie actress dreams, has been discovered by Pompo."
+    },
+    {
+      "id": "tt10472884",
+      "type": "movie",
+      "name": "Rascal Does Not Dream of a Dreaming Girl",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx104157-rk99XI56PaIC.jpg",
+      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/104157-PS7tfPpvJKhk.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "8.4",
       "genres": [
         "Drama",
-        "Mystery",
-        "Sci-Fi",
+        "Psychological",
+        "Romance",
         "Supernatural"
       ],
-      "description": "It is mid-December, and SOS Brigade chief Haruhi Suzumiya announces that the Brigade is going to hold a Christmas party in their clubroom, with Japanese hotpot for dinner. The brigade members Kyon, Yuki Nagato, Mikuru Asahina and Itsuki Koizumi start preparing everything for the party, such as costumes and decorations. But a couple of days later, Kyon arrives at school only to find that Haruhi is missing. Not only that, but Mikuru claims she has never known Kyon before, Koizumi is also missing, and Yuki has become the sole member of the literature club. The SOS Brigade seems to have never existed, nor has Haruhi Suzumiya. No one in the school has ever heard about her... except for Kyon."
+      "description": "In Fujisawa, where the skies are bright and the seas glisten, Sakuta Azusagawa is in his second year of high school. His blissful days with his girlfriend and upperclassman, Mai Sakurajima, are interrupted with the appearance of his first crush, Shouko Makinohara. For reasons unknown, he encounters two Shouko's: one in middle school and another who has become an adult. As Sakuta finds himself helplessly living with the Shouko's, the adult Shouko leads him around by the nose, causing a huge rift in his relationship with Mai. In the midst of all of this, he discovers that the middle school Shouko is suffering from a grave illness and his scar begins to throb..."
+    },
+    {
+      "id": "tt12735338",
+      "type": "movie",
+      "name": "Words Bubble Up Like Soda Pop",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx107625-2UIAI4TRwXz0.jpg",
+      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/107625-hwUyT33A6UK9.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "7.3",
+      "genres": [
+        "Romance",
+        "Slice of Life"
+      ],
+      "description": "Cherry is a quiet boy who loves to make haikus based off of the things he sees. One summer day in a city in the Japanese countryside… At a shopping mall, he meets Smile, a beautiful girl in a mask. Cherry has trouble speaking in anything but haikus, and Smile wears a mask to hide her big, braces-covered front teeth. The two of them get closer as the south wind blows. One day, the two of them learn from Old Man Fujiyama, a master of Haiku who’s started going senile, that he’s searching for a certain record. “If I can hear this record again, I can remember… Something I don’t want to forget, but can’t remember…” Cherry and Smile decide to help. This is the story of their summer, set in a shopping mall…"
     },
     {
       "id": "tt11032374",
@@ -236,33 +281,68 @@
       "description": "This Demon Slayer movie sees Tanjiro Kamado and friends from the Demon Slayer corps board the Infinity Train on a new mission to investigate a mysterious series of disappearances, perpetrated by a demon who has been tormenting people and killing the demon slayers who oppose it."
     },
     {
-      "id": "tt39927807",
+      "id": "tt27348312",
       "type": "movie",
-      "name": "Rascal Does Not Dream of a Dear Friend",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199340-YQlmzvmcJzyt.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "8.5",
+      "name": "Rascal Does Not Dream of a Sister Venturing Out",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx154967-W9cIm0qlz6fj.jpg",
+      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/154967-uUEtnP9NOTGu.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "7.9",
       "genres": [
         "Drama",
         "Psychological",
-        "Romance",
         "Supernatural"
       ],
-      "description": "\"Actually, I’m Touko Kirishima.\" The audience erupted in excitement upon learning that the true identity of the mysterious, wildly popular internet singer was none other than the nation’s favorite actress, Mai Sakurajima. The scene was exactly the same as the dream Sakuta Azusagawa had seen on Christmas Eve. Starting with Mai’s shocking confession on April 1, the impossible events that everyone once dreamed of keep happening one after another. The social media hashtag \"#Yumemiru,\" where dreams come true, has vanished, and as Sakuta struggles with the disconnect between the reality before him and his own perception, he receives a message from a version of himself in an alternate reality. ―Stop Touko Kirishima, ―Before reality is rewritten. To restore the world to its original state, Sakuta sets out to find Touko Kirishima. This is a story about overcoming the \"Adolescent Syndrome\"."
+      "description": "WHAT WILL IT TAKE TO MAKE HER WISH COME TRUE? After a draining December, Sakuta is quickly nearing the end of his second year of high school. Since Mai is a third-year student, they don’t have much time left together before graduation rolls around. Meanwhile, his sister, Kaede, is slowly but steadily venturing outdoors again. Just as she begins to find her footing, she announces her most ambitious goal yet—attending her brother’s high school! Sakuta knows better than anyone how difficult this will be for Kaede, and he’s ready to support her however he can. He’s just not sure if that’s what’s best for her…or what she really wants…"
     },
     {
-      "id": "tt43642692",
+      "id": "tt38491451",
       "type": "movie",
-      "name": "Solo Leveling: Beyond the System",
-      "poster": "https://image.tmdb.org/t/p/w500/v6TbFZH9CgwuglOK3kYgkhKpCuf.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/eawRRrQRZ39SPap3ko803rBGjsR.jpg",
+      "name": "Tatsuki Fujimoto 17-26",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx198188-h3w6uICVNhqh.png",
+      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/198188-rIqUa8loin9T.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.9",
       "genres": [
-        "Animation",
         "Action",
-        "Adventure",
-        "Fantasy"
+        "Comedy",
+        "Drama",
+        "Romance",
+        "Sci-Fi",
+        "Slice of Life",
+        "Supernatural"
       ],
-      "description": "Plot TBA; takes place directly after the events of season 2 of the anime series."
+      "description": "An anthology series adapting 8 short stories created by manga artist Tatsuki Fujimoto between ages 17 and 26. 1) A Couple Clucking Chickens Were Still Kickin' in the Schoolyard (Dir. Seishirou Nagaya, ZEXCS) A tale of two survivors' bond in a post-apocalyptic world. 2) Sasaki Stopped a Bullet (Dir. Nobukage Kimura, Lapin Track) An exploration of the intense emotions of adolescence. 3) Love is Blind (Dir. Nobuyuki Takeuchi, Lapin Track) A sci-fi romantic comedy about love on a cosmic scale. 4) Shikaku (Dir. Naoya Ando, GRAPH77) An unhinged assassin girl's twisted love story. 5) Mermaid Rhapsody (Dir. Tetsuaki Watanabe, 100Studio) A touching romance between a boy and a mermaid centered around an underwater piano. 6) Woke-Up-as-a-Girl Syndrome (Dir. Kazuaki Terasawa, Studio Kafka) A journey into finding one's true self beyond gender norms. 7) Nayuta of the Prophecy (Dir. Tetsuaki Watanabe, 100Studio) The journey of siblings bound by a harsh destiny. 8) Sisters (Dir. Osamu Honma, P.A.WORKS) A depiction of the rivalry, conflict, and growth between artistically inclined sisters. (Source: Prime Video, edited) Note: This anime had a pre-release world premiere at the \"Global Stage Hollywood 2025\" film festival on October 5, 2025. A general two-week theatrical run in Japan divided into two parts released on the same day October 17, 2025. The anime series later streamed worldwide on Amazon Prime Video on November 8, 2025."
+    },
+    {
+      "id": "tt39110207",
+      "type": "movie",
+      "name": "The Apothecary Diaries: The Late Lady’s Treasure",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx200929-dx3hnftE7K7C.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.7",
+      "genres": [
+        "Drama",
+        "Mystery"
+      ],
+      "description": "The curtains rise on a new mystery surrounding a secret treasure hidden in a city on the water. The emperor gives Jinshi an order. He must grant the final wish of a concubine who passed away five years ago by returning her to her homeland. In order to return her to her family, Jinshi examines the remains, only to discover that they’re in pristine condition. She’s beautiful, as if she were still alive. To solve the mystery of the remains, Jinshi drags Maomao along on a journey to Binan-shu, the southern province ruled by the Bi clan. They arrive at a bustling city on the water. Maomao is excited to see herbs and medicines she has never seen before, but tensions are high in the area, as pirates are viciously trying to find the treasure their late leader hid away. “I hope nothing happens...” Jinshi’s premonition comes true. On the day of the concubine’s funeral, a huge incident occurs, triggering a chain of events that nobody could see coming."
+    },
+    {
+      "id": "tt0169858",
+      "type": "movie",
+      "name": "Neon Genesis Evangelion: The End of Evangelion",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx32-5JYsv0wc122I.jpg",
+      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/n32-BH9yHJBQqeOa.jpg",
+      "releaseInfo": "1997",
+      "imdbRating": "8.6",
+      "genres": [
+        "Action",
+        "Drama",
+        "Mecha",
+        "Psychological",
+        "Sci-Fi"
+      ],
+      "description": "Shinji Ikari is left emotionally comatose after the death of a dear friend. With his son mentally unable to pilot the humanoid robot Evangelion Unit-01, Gendou Ikari's NERV races against the shadow organization SEELE to see who can enact their ultimate plan first. SEELE desires to create a godlike being by fusing their own souls into an Evangelion unit, while Gendou wishes to revert all of humanity into one primordial being so that he can be reunited with Yui, his deceased wife. SEELE unleashes its military forces in a lethal invasion of NERV headquarters. As SEELE's forces cut down NERV's scientists and security personnel, Asuka Langley Souryuu pilots Evangelion Unit-02 in a desperate last stand against SEELE's heaviest weaponry. The battle rages on, and a depressed Shinji hides deep within NERV's headquarters. With the fate of the world resting in Shinji's hands, Captain Misato Katsuragi hunts for the teenage boy as society crumbles around them. (Source: MAL Rewrite) Note: Alternate version of the Shin Seiki Evangelion ending, which either supplements or replaces episodes 25 and 26, depending on how they are viewed."
     },
     {
       "id": "tt0119698",
@@ -281,102 +361,21 @@
       "description": "When an Emishi village is attacked by a fierce demon boar, the young prince Ashitaka puts his life at stake to defend his tribe. With its dying breath, the beast curses the prince's arm, granting him demonic powers while gradually siphoning his life away. Instructed by the village elders to travel westward for a cure, Ashitaka arrives at Tatara, the Iron Town, where he finds himself embroiled in a fierce conflict: Lady Eboshi of Tatara, promoting constant deforestation, stands against Princess San and the sacred spirits of the forest, who are furious at the destruction brought by the humans. As the opposing forces of nature and mankind begin to clash in a desperate struggle for survival, Ashitaka attempts to seek harmony between the two, all the while battling the latent demon inside of him. Princess Mononoke is a tale depicting the connection of technology and nature, while showing the path to harmony that could be achieved by mutual acceptance."
     },
     {
-      "id": "tt0156887",
+      "id": "tt0860906",
       "type": "movie",
-      "name": "Perfect Blue",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx437-69NMlXKFeuse.jpg",
-      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/437-3yMVTyN7gl2A.jpg",
-      "releaseInfo": "1998",
-      "imdbRating": "8.5",
-      "genres": [
-        "Drama",
-        "Horror",
-        "Psychological",
-        "Thriller"
-      ],
-      "description": "Rising pop star Mima has quit singing to pursue a career as an actress and model, but her fans aren’t ready to see her go... Encouraged by her managers, Mima takes on a recurring role on a popular TV show, when suddenly her handlers and collaborators begin turning up murdered. Harboring feelings of guilt and haunted by visions of her former self, Mima’s reality and fantasy meld into a frenzied paranoia. As her stalker closes in, in person and online, the threat he poses is more real than even Mima knows, in this iconic psychological thriller that has frequently been hailed as one of the most important animated films of all time. (Source: Shout! Factory) Note: The film received an early premiere at the Fantasia Film Festival on August 5, 1997."
-    },
-    {
-      "id": "tt0923811",
-      "type": "movie",
-      "name": "Evangelion: 1.0 You Are (Not) Alone",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx2759-S0ATamQtDwlW.jpg",
-      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/2759-wndNbYSgvph1.jpg",
-      "releaseInfo": "2007",
-      "imdbRating": "7.8",
-      "genres": [
-        "Action",
-        "Drama",
-        "Mecha",
-        "Psychological",
-        "Sci-Fi"
-      ],
-      "description": "After the second impact, all that remains of Japan is Tokyo-3, a city that's being attacked by giant creatures that seek to eradicate the human kind, called Angels. After not seeing his father for more than eight years, Shinji Ikari receives a phone call in which he is told to urgently come to the NERV Headquarters, an organization that deals with the destruction of the Angels through the use of giant mechs called Evas. Shinji's objective is to pilot the Eva Unit 01 while teaming up with the Eva Unit 00 pilot, Ayanami Rei. Note: Exists in several versions, as denoted by the version number: • 1.0: Sep 1, 2007 - Original theatrical release • 1.01: Apr 25, 2008 - DVD release containing minor adjustments and fine tunings in picture, editing, and sound quality. &#8195;• Explanation of Evangelion 1.01 - Included with the special edition DVD release of 1.01, overlays large captions to provide the \"official designations\" of people, locations, weapons, technology, and so forth. • 1.11: May 27, 2009 - Blu-ray/DVD re-release with 3 minutes of new animation added to the first 15 minutes and fixing video issues present in the previous release."
-    },
-    {
-      "id": "tt0876563",
-      "type": "movie",
-      "name": "Ponyo",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx2890-wcNtFr6aUYOR.jpg",
-      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/2890-9ABkcfl2a7xS.jpg",
-      "releaseInfo": "2008",
-      "imdbRating": "8.0",
-      "genres": [
-        "Adventure",
-        "Fantasy"
-      ],
-      "description": "A young boy named Sosuke rescues a goldfish named Ponyo, and they embark on a fantastic journey of friendship and discovery before Ponyo's father, a powerful sorcerer, forces her to return to her home in the sea. But Ponyo's desire to be human upsets the delicate balance of nature and triggers a gigantic storm. Only Ponyo's mother, a beautiful sea goddess, can restore nature's balance and make Ponyo's dreams come true."
-    },
-    {
-      "id": "tt0860907",
-      "type": "movie",
-      "name": "Evangelion: 3.0 You Can (Not) Redo",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx3785-a28lDzqtlfjB.png",
-      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/3785-UyfunULvn6PQ.jpg",
-      "releaseInfo": "2012",
-      "imdbRating": "7.6",
-      "genres": [
-        "Action",
-        "Drama",
-        "Mecha",
-        "Psychological",
-        "Sci-Fi"
-      ],
-      "description": "14 years after third impact, Ikari Shinji awakens to a world he does not remember. He hasn't aged. Much of Earth is laid in ruins, Nerv has been dismantled, and people who he once protected have turned against him. Befriending the enigmatic Nagisa Kaworu, Shinji continues the fight against the angels and realizes the fighting is far from over, even when it could be against his former allies. The characters' struggles continue amidst the battles against the angels and each other, spiraling down to what could inevitably be the end of the world. (Source: Anime News Network) Note: Exists in several versions, as denoted by the version number: • 3.0: Nov 17, 2012 - Original theatrical release • 3.33: Apr 24, 2013 - Blu-ray/DVD release with minor visual changes. • 3.333: Jan 8, 2021 - Theatrical IMAX screenings mastered in 2K with numerous small adjustments to lighting and color, as well as a new preview at the end of the film. &#8195;• Aug 25, 2021 - 4K Blu-ray release of 3.333"
-    },
-    {
-      "id": "tt2458948",
-      "type": "movie",
-      "name": "Evangelion: 3.0+1.0 Thrice Upon a Time",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx3786-Tpt9iM72dxTv.jpg",
-      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/3786-IfWKqRp9grgo.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "8.5",
-      "genres": [
-        "Action",
-        "Drama",
-        "Mecha",
-        "Psychological",
-        "Sci-Fi"
-      ],
-      "description": "In the aftermath of the Fourth Impact, stranded without their Evangelions, Shinji, Asuka, and Rei find refuge in one of the rare pockets of humanity that still exist on the ruined planet Earth. There, each of them live a life far different from their days as an Evangelion pilot. However, the danger to the world is far from over. A new impact is looming on the horizon—one that will prove to be the true end of Evangelion. Finally, the Human Instrumentality Project is set in motion, and WILLE makes one last grueling stand to prevent the Final Impact. Note: Exists in several versions, as denoted by the version number: • 3.0+1.0: March 8, 2021 - Original theatrical release • 3.0+1.01: June 12, 2021 - A second theatrical release which features updated cuts of various scenes while not changing the overall story of the film. • 3.0+1.11: March 8, 2023 - A home media release scheduled for the film's two-year anniversary."
-    },
-    {
-      "id": "tt1474276",
-      "type": "movie",
-      "name": "Summer Wars",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx5681-3DmxUVn3grD0.jpg",
-      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/5681-M15hrscD9QHN.jpg",
+      "name": "Evangelion: 2.0 You Can (Not) Advance",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx3784-TGCsqLryKJ2R.jpg",
+      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/3784-OYyfe6vR2687.jpg",
       "releaseInfo": "2009",
-      "imdbRating": "7.7",
+      "imdbRating": "8.1",
       "genres": [
         "Action",
-        "Comedy",
         "Drama",
-        "Romance",
+        "Mecha",
+        "Psychological",
         "Sci-Fi"
       ],
-      "description": "When timid eleventh-grader and math genius Kenji Koiso is asked by older student and secret crush Natsuki to come with her to her family's Nagano home for a summer job, he agrees without hesitation. Natsuki's family, the Jinnouchi clan, dates back to the Muromachi era (1336 to 1573), and they've all come together to celebrate the 90th birthday of the spunky matriarch of the family, Sakae. That&rsquo;s when Kenji discovers his \"summer job\" is to pretend to be Natsuki's fiance and dance with her at the birthday celebration. As Kenji attempts to keep up with Natsuki's act around her family, he receives a strange math problem on his cell phone which, being a math genius, he can't resist solving. As it turns out, the solution to the mysterious equation causes Oz, the program that controls nearly every aspect of life to be hacked into, it's up to Kenji and his new \"family\" to stop the hacker before it's too late."
+      "description": "In the earliest battles against the monstrous Angels, young Eva pilots Shinji and Rei were forced to carry humanity's hopes on their shoulders. Now, with the deadly onslaught of the Angels escalating and the apocalyptic Third Impact looming, Shinji and Rei find their burden shared by two new Eva pilots, the fiery Asuka and the mysterious Mari. Maneuvering their enormous Eva machines into combat, the four young souls fight desperately to save mankind from the heavens—but will they be able to save themselves? (Source: FUNimation) Note: Exists in several versions, as denoted by the version number: • 2.0: Jun 27, 2009 - Original theatrical release • 2.22: May 26, 2010 - Blu-ray/DVD release with new scenes and 'readjustments'."
     },
     {
       "id": "tt3138698",
@@ -394,69 +393,6 @@
         "Action"
       ],
       "description": "One day, Koyomi Araragi encounters the horrifying vampire, Kiss-shot Acerola-orion Heart-under-blade A.K.A. the \"King of Apparitions.\" He saves the fatally wounded Kiss-shot by offering his blood at the expense of his own life as a human. Now Koyomi has to face the vampire hunters to retrieve Kiss-shot’s limbs which were taken by these hunters..."
-    },
-    {
-      "id": "tt2967286",
-      "type": "movie",
-      "name": "Steins;Gate The Movie – Load Region of Déjà Vu",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx11577-rhqsxLOAge4f.png",
-      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/11577.jpg",
-      "releaseInfo": "2013",
-      "imdbRating": "8.2",
-      "genres": [
-        "Drama",
-        "Romance",
-        "Sci-Fi",
-        "Thriller"
-      ],
-      "description": "After a year in America, Kurisu Makise returns to Akihabara and reunites with Rintarou Okabe. However, their reunion is cut short when Okabe begins to experience recurring flashes of other timelines as the consequences of his time traveling start to manifest. These side effects eventually culminate in Okabe suddenly vanishing from the world, and only the startled Kurisu has any memory of his existence. In the midst of despair, Kurisu is faced with a truly arduous choice that will test both her duty as a scientist and her loyalty as a friend: follow Okabe's advice and stay away from traveling through time to avoid the potential consequences it may have on the world lines, or ignore it to rescue the person that she cherishes most. Regardless of her decision, the path she chooses is one that will affect the past, the present, and the future."
-    },
-    {
-      "id": "tt4054952",
-      "type": "movie",
-      "name": "Fate/stay night: Heaven's Feel I. Presage Flower",
-      "poster": "https://image.tmdb.org/t/p/w500/6nEtmBg07DA5BWjcrmD49rxHsVQ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/xfZ2u86Tui0aTKcPYcKGStzxWZv.jpg",
-      "releaseInfo": "2017",
-      "imdbRating": "7.5",
-      "genres": [
-        "Action",
-        "Animation",
-        "Drama",
-        "Fantasy",
-        "Romance"
-      ],
-      "description": "Ten years after the Fourth Holy Grail War, a devastating clash between Masters and Servants, another war erupts. Shirou Emiya, whose father fought in the first battle, was leading a peaceful life with the warmhearted Sakura Matou. But when hidden forces begin to stir, Shirou resolves to fulfill his father’s dying wish, protect Sakura, and fight for the Holy Grail."
-    },
-    {
-      "id": "tt5084196",
-      "type": "movie",
-      "name": "Kizumonogatari Part 2: Nekketsu",
-      "poster": "https://image.tmdb.org/t/p/w500/fv9AALP1dofQUvKAkxnkz105MOv.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/41XzkXiiDZGSYF2uBegeS2qQ3NC.jpg",
-      "releaseInfo": "2016",
-      "imdbRating": "8.0",
-      "genres": [
-        "Animation",
-        "Fantasy",
-        "Mystery"
-      ],
-      "description": "Koyomi Araragi was turned into a vampire by the legendary vampire, Kiss-shot Acerola-orion Heart-under-blade, and he needs to revive the weakened vampire back to her complete form to return to being human again. The only way for Koyomi to achieve his goal is to fight the three vampire hunters – Dramaturgy, Episode and Guillotinecutter."
-    },
-    {
-      "id": "tt5084198",
-      "type": "movie",
-      "name": "Kizumonogatari Part 3: Reiketsu",
-      "poster": "https://image.tmdb.org/t/p/w500/rfKHhHvSwyCv59Ow6wuGX67RkXR.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1Cs5jJDVpyBsp3NDPTGRwftFym.jpg",
-      "releaseInfo": "2017",
-      "imdbRating": "8.0",
-      "genres": [
-        "Animation",
-        "Fantasy",
-        "Mystery"
-      ],
-      "description": "With help from Meme Oshino, the apparition specialist, Koyomi defeats the three powerful vampire hunters: Dramaturgy, Episode and Guillotinecutter. Koyomi takes back all the limbs of Kiss-shot Acerola-orion Heart-under-blade in order to become a human again."
     },
     {
       "id": "tt7089878",
@@ -494,6 +430,304 @@
       "description": "Dawn of the Deep Soul continues the epic adventure of plucky Riko and Reg who are joined by their new friend Nanachi. Together they descend into the Abyss’ treacherous fifth layer, the Sea of Corpses, and encounter the mysterious Bondrewd, a legendary White Whistle whose shadow looms over Nanachi’s troubled past. Bondrewd is ingratiatingly hospitable, but the brave adventurers know things are not always as they seem in the enigmatic Abyss..."
     },
     {
+      "id": "tt12879624",
+      "type": "movie",
+      "name": "Josee, the Tiger and the Fish",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx113596-LKA0bYJGjLnB.jpg",
+      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/113596-8r3fCSFgQHIY.jpg",
+      "releaseInfo": "2020",
+      "imdbRating": "8.3",
+      "genres": [
+        "Drama",
+        "Romance",
+        "Slice of Life"
+      ],
+      "description": "The story centers on the relationship between Tsuneo and Josee. Tsuneo is a university student, and Josee is a young girl who has rarely gone out of the house by herself due to her being unable to walk. The two meet when Tsuneo finds Josee's grandmother taking her out for a morning walk."
+    },
+    {
+      "id": "tt15721650",
+      "type": "movie",
+      "name": "The Quintessential Quintuplets Movie",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx131520-89Qfo8JnGHI3.png",
+      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/131520-0zIxc7ANJThw.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "7.8",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance",
+        "Slice of Life"
+      ],
+      "description": "When five lovely young girls who hate studying hire part-time tutor Futaro, he guides not only their education but also their hearts. Time spent has brought them all closer, with feelings growing within the girls and Futaro. As they finish their third year of high school and their last school festival approaches, they set their sights on what’s next. Is there a future with one of them and Futaro?"
+    },
+    {
+      "id": "tt26684398",
+      "type": "movie",
+      "name": "SPY x FAMILY CODE: White",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx158928-xqE0euKlQMnY.jpg",
+      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/158928-7j4JK7pGvZnZ.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "8.1",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Slice of Life",
+        "Supernatural"
+      ],
+      "description": "Survive family vacation, save the world. He's a spy. She's an assassin. Together, Loid and Yor keep their double lives to themselves while pretending to be the perfect family. However, their adopted daughter Anya, a telepath, knows both of their exciting secrets unbeknownst to them. While under the guise of taking his family on a weekend winter getaway, Loid's attempt to make progress on his current mission Operation Strix proves difficult when Anya mistakenly gets involved and triggers events that threaten world peace!"
+    },
+    {
+      "id": "tt28036417",
+      "type": "movie",
+      "name": "Rascal Does Not Dream of a Knapsack Kid",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx161474-ZDfmmlJQQngN.jpg",
+      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/161474-QHw3Y93gLwkE.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "8.3",
+      "genres": [
+        "Drama",
+        "Psychological",
+        "Romance",
+        "Supernatural"
+      ],
+      "description": "March begins, and there is only one month left in the third term. Sakuta Azusagawa is about to celebrate the graduation of his girlfriend Mai Sakurajima. As he waits for Mai at Shichirigahama beach, an elementary school-aged girl who looks like Mai did when she was a child actress appears in front of him. While reflecting on this mysterious encounter, he receives a phone call from his father. Kaede’s mother never came to terms with what happened to Kaede. Having been hospitalized for so long, their mother finally wants to see her daughter. To fulfill their mother’s wish, Sakuta makes the decision to meet face-to-face–something they haven’t done in a long time. He’s unable to hide his nervousness about all this. Never-before-seen scars begin to appear on Sakuta’s body. Could these be warning signs of a new type of puberty syndrome?"
+    },
+    {
+      "id": "tt30519866",
+      "type": "movie",
+      "name": "The Eminence in Shadow: Lost Echoes",
+      "poster": "https://image.tmdb.org/t/p/w500/fTMIL2ZWYRBbEx7RNb0yEVjihp7.jpg",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Adventure",
+        "Fantasy"
+      ],
+      "description": "Theatrical follow-up to Kage no Jitsuryokusha ni Naritakute! 2nd season. A boy who longed to become the \"Eminence in Shadow\" lost his life before achieving his dream and was reborn in another world as Cid Kagenou. In this new world, he lurks in the darkness and hunts down shadows, leading Shadow Garden as he secretly works to bring down the Cult of Diablos as part of his little game. But the Cult of Diablos truly exists, and without his knowledge, Shadow Garden has been waging a real war against them. After defeating Mordred, one of the Cult's highest executives, Shadow is suddenly pulled into a gate that opens to another world. With Beta diving in after him, Shadow finds himself somewhere impossible: Japan, the world where he once lived as Minoru Kageno. His once-familiar homeland has been transformed into a ruined world overrun by magical beasts. While searching for a way back, he decides to make the most of the situation and enjoy playing the role of \"the Eminence in Shadow\" in this dying world. Meanwhile, Akane Nishino, a classmate from his previous life, is fighting as part of a resistance movement to protect the people. Amidst this, she encounters a mysterious, handsome boy with amnesia named Minoru. A certain tragedy from a year ago. The disappearance of humanity's hope, the \"First Knight.\" In a Japan swirling with mystery, suspicion, and conspiracy, Shadow begins to pull the strings from the shadows... Don't look away from the truth—"
+    },
+    {
+      "id": "tt0094625",
+      "type": "movie",
+      "name": "Akira",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx47-4CR68arv452h.jpg",
+      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/47-fof8HqtNDtvx.jpg",
+      "releaseInfo": "1988",
+      "imdbRating": "7.9",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Horror",
+        "Psychological",
+        "Sci-Fi",
+        "Supernatural"
+      ],
+      "description": "It's the year 2019, thirty-one years have passed since the start of World War III. A top-secret child with amazing powers of the mind breaks free from custody and accidentally gets a motorcycle gang involved in the project. This incident triggers psychic powers within one of the gang members, Tetsuo, and he is taken by the army to be experimented on. His mind has been altered and is now on the path of war, seeking revenge on the society that once called him weak."
+    },
+    {
+      "id": "tt0156887",
+      "type": "movie",
+      "name": "Perfect Blue",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx437-69NMlXKFeuse.jpg",
+      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/437-3yMVTyN7gl2A.jpg",
+      "releaseInfo": "1998",
+      "imdbRating": "8.5",
+      "genres": [
+        "Drama",
+        "Horror",
+        "Psychological",
+        "Thriller"
+      ],
+      "description": "Rising pop star Mima has quit singing to pursue a career as an actress and model, but her fans aren’t ready to see her go... Encouraged by her managers, Mima takes on a recurring role on a popular TV show, when suddenly her handlers and collaborators begin turning up murdered. Harboring feelings of guilt and haunted by visions of her former self, Mima’s reality and fantasy meld into a frenzied paranoia. As her stalker closes in, in person and online, the threat he poses is more real than even Mima knows, in this iconic psychological thriller that has frequently been hailed as one of the most important animated films of all time. (Source: Shout! Factory) Note: The film received an early premiere at the Fantasia Film Festival on August 5, 1997."
+    },
+    {
+      "id": "tt5251328",
+      "type": "movie",
+      "name": "One Piece Film: Gold",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/nx21335-XsXdE0AeOkkZ.jpg",
+      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/21335-ps20iVSGUXbD.jpg",
+      "releaseInfo": "2016",
+      "imdbRating": "7.7",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Drama",
+        "Fantasy"
+      ],
+      "description": "In One Piece Film Gold, The Straw Hats are at it again in an all-new high-flying adventure! A gripping tale unfolds in the spectacular city of Gran Tesoro, where Luffy and his crew are drawn by dreams of hitting the jackpot. With so much luck, Luffy's winning streak can't possibly end. But behind the gilded curtains lies a powerful king whose deep pockets and deeper ambitions spell disaster for all."
+    },
+    {
+      "id": "tt11958344",
+      "type": "movie",
+      "name": "A Whisker Away",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx114963-QWMbi5ttovSK.png",
+      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/114963-UiyoYE6udFpW.jpg",
+      "releaseInfo": "2020",
+      "imdbRating": "7.3",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Romance"
+      ],
+      "description": "Miyo Sasaki is an energetic high school girl who comes from a broken family consisting of her unconfident father and an overly invested stepmother, whose attempts at connecting with Miyo come across as bothersome. Seeing Kento Hinode as a refuge from all her personal issues, she can't help herself from forcing her unorthodox demonstrations of love onto her crush. While Miyo is unable to get Kento's attention as herself, she manages to succeed by interacting with him in the form of a white cat, affectionately nicknamed \"\"Tarou\"\" by Kento. But Miyo soon realizes that she can't help Kento with the various problems she overhears in her cat form and is now caught between two tough choices. Will she continue her relationship with him as a cat, or will she reveal her identity and risk what they have, in order to help him as her human self? (Source: MAL Rewrite) Note: The film was slated to open in theaters in Japan on June 5, but was postponed due to COVID-19 and received an exclusive streaming on Netflix beginning on June 18."
+    },
+    {
+      "id": "tt22868844",
+      "type": "movie",
+      "name": "Black Clover: Sword of the Wizard King",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx131680-gjs8mMQPmkOQ.png",
+      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/131680-6jyC01S1Gila.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "8.0",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "description": "As a lionhearted boy who can’t wield magic strives for the title of Wizard King, four banished Wizard Kings of yore return to crush the Clover Kingdom."
+    },
+    {
+      "id": "tt17382524",
+      "type": "movie",
+      "name": "The Tunnel to Summer, the Exit of Goodbyes",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx142769-kNyyqpwC9gGV.jpg",
+      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/142769-WCECHopEFbE2.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "8.0",
+      "genres": [
+        "Drama",
+        "Romance",
+        "Supernatural"
+      ],
+      "description": "Urashima Tunnel - Once you enter that tunnel, you can get whatever you want, but at a price. Kaoru Tohno, who seems to have an elusive personality and traumatic past, and Anzu Hanashiro, who is struggling to reconcile her ideal image and true-to-heart attitude, team up to investigate the Urashima Tunnel and get what they want. This is an unforgettable summer story of nostalgia and sprinting in a remote countryside."
+    },
+    {
+      "id": "tt39927807",
+      "type": "movie",
+      "name": "Rascal Does Not Dream of a Dear Friend",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199340-YQlmzvmcJzyt.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.5",
+      "genres": [
+        "Drama",
+        "Psychological",
+        "Romance",
+        "Supernatural"
+      ],
+      "description": "\"Actually, I’m Touko Kirishima.\" The audience erupted in excitement upon learning that the true identity of the mysterious, wildly popular internet singer was none other than the nation’s favorite actress, Mai Sakurajima. The scene was exactly the same as the dream Sakuta Azusagawa had seen on Christmas Eve. Starting with Mai’s shocking confession on April 1, the impossible events that everyone once dreamed of keep happening one after another. The social media hashtag \"#Yumemiru,\" where dreams come true, has vanished, and as Sakuta struggles with the disconnect between the reality before him and his own perception, he receives a message from a version of himself in an alternate reality. ―Stop Touko Kirishima, ―Before reality is rewritten. To restore the world to its original state, Sakuta sets out to find Touko Kirishima. This is a story about overcoming the \"Adolescent Syndrome\"."
+    },
+    {
+      "id": "tt0301082",
+      "type": "movie",
+      "name": "Cardcaptor Sakura: The Movie",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/nx371-sdrIzrI5qXl3.jpg",
+      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/371-w6r3ky6l7LCQ.jpg",
+      "releaseInfo": "1999",
+      "imdbRating": "7.4",
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Mahou Shoujo"
+      ],
+      "description": "It's winter vacation and Sakura wins a trip to Hong Kong. Kero, skeptic of her luck in lotteries, questions whether she was merely lucky or was she summoned to Hong Kong upon inevitability. As Sakura strolls through Hong Kong's Bird Street, she senses an evil force calling to her. On chasing two strange birds, she is lead to a phantom world where she learns she was actually made to come to Hong Kong by a woman, Madoushi, who apparently wants revenge on Clow Reed. With Syaoran's mother, Yelan's help and the guidance from Clow Reed's voice, she must fight Madoushi and rescue her friends and loved ones, who have been captured."
+    },
+    {
+      "id": "tt0876563",
+      "type": "movie",
+      "name": "Ponyo",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx2890-wcNtFr6aUYOR.jpg",
+      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/2890-9ABkcfl2a7xS.jpg",
+      "releaseInfo": "2008",
+      "imdbRating": "8.0",
+      "genres": [
+        "Adventure",
+        "Fantasy"
+      ],
+      "description": "A young boy named Sosuke rescues a goldfish named Ponyo, and they embark on a fantastic journey of friendship and discovery before Ponyo's father, a powerful sorcerer, forces her to return to her home in the sea. But Ponyo's desire to be human upsets the delicate balance of nature and triggers a gigantic storm. Only Ponyo's mother, a beautiful sea goddess, can restore nature's balance and make Ponyo's dreams come true."
+    },
+    {
+      "id": "tt1572781",
+      "type": "movie",
+      "name": "The Disappearance of Haruhi Suzumiya",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx7311-9Mfc1YRHwCCW.jpg",
+      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/7311-LkdBCThgXouS.jpg",
+      "releaseInfo": "2010",
+      "imdbRating": "8.6",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Sci-Fi",
+        "Supernatural"
+      ],
+      "description": "It is mid-December, and SOS Brigade chief Haruhi Suzumiya announces that the Brigade is going to hold a Christmas party in their clubroom, with Japanese hotpot for dinner. The brigade members Kyon, Yuki Nagato, Mikuru Asahina and Itsuki Koizumi start preparing everything for the party, such as costumes and decorations. But a couple of days later, Kyon arrives at school only to find that Haruhi is missing. Not only that, but Mikuru claims she has never known Kyon before, Koizumi is also missing, and Yuki has become the sole member of the literature club. The SOS Brigade seems to have never existed, nor has Haruhi Suzumiya. No one in the school has ever heard about her... except for Kyon."
+    },
+    {
+      "id": "tt2085795",
+      "type": "movie",
+      "name": "Fairy Tail: Phoenix Priestess",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx12049-FIx0K2s81SPa.png",
+      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/n12049-kyR6RCH0IAgo.jpg",
+      "releaseInfo": "2012",
+      "imdbRating": "7.1",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Fantasy"
+      ],
+      "description": "The film revolves around a mysterious girl named &Eacute;clair who appears before Fairy Tail, the world's most notorious wizard's guild. She lost all of her memories, except for the imperative that she must deliver two Phoenix Stones somewhere. The stones may spell the collapse of the magical world, and Natsu, Lucy, and the rest of the Fairy Tail guild are caught up in the intrigue."
+    },
+    {
+      "id": "tt2375379",
+      "type": "movie",
+      "name": "One Piece Film: Z",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx12859-uQFENDPzMWz6.jpg",
+      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/12859-XjlBW6o2YwUb.jpg",
+      "releaseInfo": "2012",
+      "imdbRating": "7.9",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Drama"
+      ],
+      "description": "Said to be comparable to the Ancient Weapons of old, the Marines’ trump card, the “Dyna Stones,” have suddenly been stolen by a group of renegade vigilantes. The terrifyingly powerful man responsible, former Marine Admiral “Z”, now stands in the path of Luffy and his Straw Hat Pirates. Can the Straw Hats defeat “Z” and his crew, or will the New World meet its end at the hands of this mad man?"
+    },
+    {
+      "id": "tt3717532",
+      "type": "movie",
+      "name": "The Last: Naruto the Movie",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx16870-BD4K9rzlhCP4.jpg",
+      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/16870-xz6KbaGC0jas.jpg",
+      "releaseInfo": "2014",
+      "imdbRating": "7.6",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Romance",
+        "Supernatural"
+      ],
+      "description": "The moon is beginning to fall, and at the rate it's going, it is doomed to fall on the Earth. The countdown for the survival of the planet begins. Among the havoc, Hinata's younger sister Hanabi is captured by the mysterious enemy, Toneri Ootsutsuki. Naruto must overcome great danger on a mission to save Hanabi and the world along with Hinata, Sai, Shikamaru, and Sakura is their final story. \"The final story is a first love.\""
+    },
+    {
+      "id": "tt7236034",
+      "type": "movie",
+      "name": "I Want to Eat Your Pancreas",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx99750-pNyly9d3MEgV.jpg",
+      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/99750-KPFW2Jv03b2B.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "8.4",
+      "genres": [
+        "Drama",
+        "Romance",
+        "Slice of Life"
+      ],
+      "description": "Spring time in April and the last of the cherry blossoms are still in bloom. The usually aloof bookworm with no interest in others comes across a book in a hospital waiting room. Handwritten on the cover are the words: \"Living with Dying.\" He soon discovers that it is a diary kept by his very popular and genuinely cheerful classmate, Sakura Yamauchi, who reveals to him that she is secretly suffering from a pancreatic illness and only has a limited time left. It is at this moment that she gains just one more person to share her secret. Trying to maintain a normal life as much as possible, Sakura is determined to live her life to the fullest until the very last day. As her free spirit and unpredictable actions throw him for a loop, his heart begins to gradually change."
+    },
+    {
       "id": "tt7745068",
       "type": "movie",
       "name": "My Hero Academia: Two Heroes",
@@ -526,110 +760,83 @@
       "description": "High school student Hodaka leaves his home on an isolated island and moves to Tokyo, but he immediately becomes broke. He lives his days in isolation, but finally finds a job as a writer for a shady occult magazine. After he starts his job, the weather has been rainy day after day. In a corner of the crowded and busy city, Hodaka meets a young woman named Hina. Due to certain circumstances, Hina and her younger brother live together, but have a cheerful and sturdy life. Hina also has a certain power: the power to stop the rain and clear the sky."
     },
     {
-      "id": "tt14603848",
+      "id": "tt11107074",
       "type": "movie",
-      "name": "OVERLORD: The Sacred Kingdom",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx133845-InD67nSzCAUr.png",
-      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/133845-B5ztyViSVCQH.jpg",
-      "releaseInfo": "2024",
+      "name": "My Hero Academia: Heroes Rising",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx108553-yOLfFogpWnTF.jpg",
+      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/108553-rEe0n22hRkPH.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "7.8",
+      "genres": [
+        "Action",
+        "Sci-Fi"
+      ],
+      "description": "The aspiring heroes of UA Class 1-A have been given a new training opportunity during their winter break: To establish and maintain their own professional Hero Agency on the idyllic island of Nabu far off the coast of Japan. There, they'll experience the everyday travails of being heroes, for the first time without the support of their instructors or chaperons. It's a challenging assignment, but one the plucky students of UA are more than equipped to face – that is, until the arrival of a team of villains lead by the ruthless Nine and his eerily familiar quirk. Cut off from any backup and facing their greatest threat yet, it's up to Deku, Bakugo, and their classmates to face unspeakable danger to protect not only the people of the island, but the future of all Hero society."
+    },
+    {
+      "id": "tt13064272",
+      "type": "movie",
+      "name": "Sing a Bit of Harmony",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx123899-AimlRWzAqpHC.jpg",
+      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/123899-tPrvw6W9hBW6.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "7.5",
+      "genres": [
+        "Music",
+        "Sci-Fi"
+      ],
+      "description": "When the beautiful and mysterious Shion transfers to Keibu High School, she quickly becomes popular for her open-hearted personality and exceptional athletic talent… but she turns out to be an AI in the testing phase! Shion’s goal is to bring chronic loner Satomi \"happiness\". But her strategy is something no human would expect: she serenades Satomi in the middle of the classroom. After finding out that Shion is an AI, Satomi and her childhood friend, engineering geek Touma, steadily warm up to the new student. Along with the popular and attractive Gocchan, the strong-willed Aya, and judo club member \"Thunder\", they become more and more moved by Shion’s singing voice and earnestness even as her antics bewilder them. But what Shion does for Satomi’s sake ends up involving them all in some serious pandemonium…"
+    },
+    {
+      "id": "tt14523706",
+      "type": "movie",
+      "name": "Puella Magi Madoka Magica the Movie -Walpurgisnacht: Rising-",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx133007-5gOUXDvzxy9S.jpg",
+      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/133007-NkSVqsR7CTgT.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.2",
+      "genres": [
+        "Action",
+        "Drama",
+        "Fantasy",
+        "Mahou Shoujo",
+        "Mystery",
+        "Psychological",
+        "Thriller"
+      ],
+      "description": "The 10th anniversary online event for the Mahou Shoujo Madoka☆Magica anime revealed that the franchise is getting a new anime film titled Mahou Shoujo Madoka☆Magica: Walpurgis no Kaiten. The film will be an official sequel to the Mahou Shoujo Madoka☆Magica: Hangyaku no Monogatari film that opened in October 2013. The tagline on the new film's visual reads, \"Now, let's continue the story.\""
+    },
+    {
+      "id": "tt15737898",
+      "type": "movie",
+      "name": "Blue Giant",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx140499-Yr7YLk6suS0K.jpg",
+      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/140499-QbMmQ1krg6TV.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "8.3",
+      "genres": [
+        "Drama",
+        "Music"
+      ],
+      "description": "Dai Miyamoto's life is turned upside down the day he discovers jazz. A former high school basketball player, Dai picks up a saxophone and begins practicing day and night, determined to become one of the greatest of all time. He leaves his hometown Sendai for the bustling nightclubs of Tokyo, but soon finds the life of a professional musician is not for the faint of heart. His passion eventually wins over the cocky but talented pianist Yukinori, and after Dai convinces his friend Shunji to learn the drums, they launch a new jazz trio whose rough sound contains a raw energy that quickly wins attention from local audiences. But what does it take to truly be great?"
+    },
+    {
+      "id": "tt16183464",
+      "type": "movie",
+      "name": "One Piece Film: Red",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx141902-fTyoTk8F8qOl.jpg",
+      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/141902-SvnRSXnN7DWC.jpg",
+      "releaseInfo": "2022",
       "imdbRating": "7.8",
       "genres": [
         "Action",
         "Adventure",
-        "Fantasy"
-      ],
-      "description": "After twelve years of playing his favorite MMORPG game, Momonga logs in for the last time only to find himself transported into its world playing it indefinitely. Throughout his adventures, his avatar ascends to the title of Sorcerer King Ains Ooal Gown. Once prosperous but now on the brink of ruin, The Sacred Kingdom enjoyed years of peace after construction of an enormous wall protecting them from neighboring invasions. But, one day this comes to an end when the Demon Emperor Jaldabaoth arrives with an army of villainous demi-humans. Fearing invasion of their own lands, the neighboring territory of the Slane Theocracy is forced to beg their enemies at the Sorcerer Kingdom for help. Heeding the call, Momonga, now known as the Sorcerer King Ains Ooal Gown, rallies the Sorcerer Kingdom and its undead army to join the fight alongside the Sacred Kingdom and the Slane Theocracy in hopes to defeat the Demon Emperor."
-    },
-    {
-      "id": "tt1121794",
-      "type": "movie",
-      "name": "Sword of the Stranger",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/nx2418-AoLtfG2da5yo.jpg",
-      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/2418-RHoGSMND3iLB.jpg",
-      "releaseInfo": "2007",
-      "imdbRating": "7.9",
-      "genres": [
-        "Action",
-        "Adventure"
-      ],
-      "description": "What qualifies a man as good or evil? Is it the amount of political power one attains, the quality of his swordsmanship, or how well he serves his lord? With the fall of the second shogunate Japan has sunk into a state of disarray historians now call the Sengoku period, or the era of Warring States. Civil wars rage on throughout the many feudal holdings, where a man may raise his station in life simply by killing his superior. Whilst wandering this war-torn countryside a nameless ronin stumbles upon a young boy by the name of Kotarou, his dog, and the many Chinese assassins dispatched to claim the boy in some strange ritual for immortality. Seeing something of his own past within the child, the nameless swordsman chooses to act as his bodyguard, but can he truly keep Kotarou from the clutches of the Ming and their bloodthirsty blonde mercenary, Luo-Lang?"
-    },
-    {
-      "id": "tt2140203",
-      "type": "movie",
-      "name": "Wolf Children",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx12355-wNsvhEsXEgrH.png",
-      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/12355.jpg",
-      "releaseInfo": "2012",
-      "imdbRating": "8.3",
-      "genres": [
+        "Comedy",
         "Drama",
         "Fantasy",
-        "Romance",
-        "Slice of Life"
+        "Music"
       ],
-      "description": "The theme of the film is the love between parents and children. The story covers 13 years and begins with a 19-year-old college student named Hana who encounters and falls in \"fairy tale-like\" love with a \"wolf man.\" After marrying the wolf man, Hana gives birth and raises two wolf children&mdash;an older sister named Yuki who was born on a snowy day, and a younger brother named Ame who was born on a rainy day. The four quietly lived in a corner of a city to conceal the existence of the \"wolf children,\" but when the wolf man suddenly dies, Hana decides to move to a rural town far removed from the city."
-    },
-    {
-      "id": "tt2918988",
-      "type": "movie",
-      "name": "Hunter x Hunter: Phantom Rouge",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx13271-jBxQFqHCpb2K.png",
-      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/13271-JeaNxflV2oOy.jpg",
-      "releaseInfo": "2013",
-      "imdbRating": "7.2",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Fantasy"
-      ],
-      "description": "Kurapika became a Hunter to take vengeance on the Class-A crime group Phantom Troupe who massacred his clan for their unique eyes. The eyes of the Kurta clan turn scarlet in times of anger or emotional agitation and are considered the most beautiful treasures in the world. Kurapika continues to pursue the Phantom Troupe but an unknown party has stolen his \"scarlet eyes\". With the help of Gon, Killua and Leorio, Kurapika' s life was saved. However, the Phantom Troupe shows up before them and blocks their way. The true identity of the one with the No.4 spider tattoo is about to be unveiled."
-    },
-    {
-      "id": "tt2591814",
-      "type": "movie",
-      "name": "The Garden of Words",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx16782-qpFGk18UqaHn.jpg",
-      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/16782.jpg",
-      "releaseInfo": "2013",
-      "imdbRating": "7.5",
-      "genres": [
-        "Drama",
-        "Psychological",
-        "Romance",
-        "Slice of Life"
-      ],
-      "description": "Some people revel and play in the rain; others dread it and hide at the first drop. For high school student Takao, a summer shower is a source of artistic inspiration… but when he skips school in order to sketch in a rainy garden, Takao finds an even greater muse in Yukino, an older woman who seems adrift in the world. Despite the difference in their ages and lives, they strike up a comfortable relationship that slowly evolves as they randomly meet in the same garden whenever it rains. But with the rainy season coming to a close, Takao wonders if there's enough time left to put his feelings into actions and words."
-    },
-    {
-      "id": "tt12879624",
-      "type": "movie",
-      "name": "Josee, the Tiger and the Fish",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx113596-LKA0bYJGjLnB.jpg",
-      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/113596-8r3fCSFgQHIY.jpg",
-      "releaseInfo": "2020",
-      "imdbRating": "8.3",
-      "genres": [
-        "Drama",
-        "Romance",
-        "Slice of Life"
-      ],
-      "description": "The story centers on the relationship between Tsuneo and Josee. Tsuneo is a university student, and Josee is a young girl who has rarely gone out of the house by herself due to her being unable to walk. The two meet when Tsuneo finds Josee's grandmother taking her out for a morning walk."
-    },
-    {
-      "id": "tt17382524",
-      "type": "movie",
-      "name": "The Tunnel to Summer, the Exit of Goodbyes",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx142769-kNyyqpwC9gGV.jpg",
-      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/142769-WCECHopEFbE2.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "8.0",
-      "genres": [
-        "Drama",
-        "Romance",
-        "Supernatural"
-      ],
-      "description": "Urashima Tunnel - Once you enter that tunnel, you can get whatever you want, but at a price. Kaoru Tohno, who seems to have an elusive personality and traumatic past, and Anzu Hanashiro, who is struggling to reconcile her ideal image and true-to-heart attitude, team up to investigate the Urashima Tunnel and get what they want. This is an unforgettable summer story of nostalgia and sprinting in a remote countryside."
+      "description": "An almighty voice. With fiery red locks. The story takes place on an island where Uta, the world’s favorite diva, performs for the first time in public. Uta’s singing voice, which she sings with while concealing her true identity, has been described as “otherworldly,” and while the venue is filled with the Straw Hats led by Luffy, pirates, navy, and fans from all over the world who have come to enjoy her voice, Uta’s voice is heard in a new light. The curtain rises on the story with the shocking revelation that she is “Shanks’ daughter!“"
     },
     {
       "id": "tt31970593",
@@ -647,95 +854,64 @@
       "description": "Aoko Aozaki, an ordinary high school girl, is actually a Magician who lives in the modern world...though she is still only an apprentice. As she spends her days living alongside her housemate, Alice Kuonji, striving to become a full-fledged Magician... The girl meets a boy. This is the beginning of one young girl’s story — the tale of a Witch."
     },
     {
-      "id": "tt3398540",
+      "id": "tt23951384",
       "type": "movie",
-      "name": "HAIKYU!! The Dumpster Battle",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx153658-KVnjW77cQw3y.jpg",
-      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/153658-7MePQPgSHrH1.jpg",
+      "name": "The Colors Within",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx158166-TZxLtPvXEVUQ.jpg",
+      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/158166-uieFhPp1ECVO.jpg",
       "releaseInfo": "2024",
-      "imdbRating": "8.6",
+      "imdbRating": "7.7",
       "genres": [
-        "Comedy",
+        "Music",
+        "Slice of Life"
+      ],
+      "description": "Totsuko is a high school student with the ability to see the 'colors' of others. Colors of bliss, excitement, and serenity, plus a color she treasures as her favorite. Kimi, a classmate at her school, gives off the most beautiful color of all. Although she doesn’t play an instrument, Totsuko forms a band with Kimi and Rui, a quiet music enthusiast they meet at a used bookstore in a far corner of town. As they practice at an old church on a remote island, music brings them together, forming friendships and stirring affections. Will they discover their true 'colors'?"
+    },
+    {
+      "id": "tt28671146",
+      "type": "movie",
+      "name": "BLUE LOCK THE MOVIE -EPISODE NAGI-",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx163147-yyu5aEoO96Jg.jpg",
+      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/163147-V6c9XjfvGE0M.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.3",
+      "genres": [
+        "Action",
         "Drama",
         "Sports"
       ],
-      "description": "The Spring Nationals tournament continues on, with Karasuno High matched against rivals Nekoma High, the fated battle between cats versus crows, also known as the highly anticipated “Dumpster Battle”. This match is the long awaited ultimate showdown between two opposing underdog teams."
+      "description": "My life was full of boredom. Until I met him. “That’s a hassle.” That was second-year high schooler Nagi Seishirou’s favorite phrase as he lived his dull life. Until Reo Mikage, a classmate who dreamed of winning the World Cup, discovered Nagi’s hidden skill, inspiring him to play soccer and share his outstanding talent. Nagi is pulled into Reo's world of soccer and out of his leisurely lifestyle. What fate awaits this prodigy in BLUE LOCK?: A world he’s never known."
     },
     {
-      "id": "tt38864557",
+      "id": "tt38652027",
       "type": "movie",
-      "name": "Made in Abyss: Mezameru Shinpi",
-      "poster": "https://image.tmdb.org/t/p/w500/7HfBlYDlMVaHnvd7NEpZLd8r7FO.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7vZSK3hXn9fNiaij2YjvNXdwOUn.jpg",
+      "name": "The Irregular at Magic High School THE MOVIE -Yotsuba Succession Arc-",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx178707-Ys8zvR7BLECi.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "5.5",
-      "genres": [
-        "Animation",
-        "Science Fiction",
-        "Fantasy",
-        "Adventure"
-      ],
-      "description": "Sequel to Made in Abyss: The Golden City of the Scorching Sun."
-    },
-    {
-      "id": "tt30519866",
-      "type": "movie",
-      "name": "The Eminence in Shadow: Lost Echoes",
-      "poster": "https://image.tmdb.org/t/p/w500/fTMIL2ZWYRBbEx7RNb0yEVjihp7.jpg",
-      "genres": [
-        "Animation",
-        "Comedy",
-        "Adventure",
-        "Fantasy"
-      ],
-      "description": "Theatrical follow-up to Kage no Jitsuryokusha ni Naritakute! 2nd season. A boy who longed to become the \"Eminence in Shadow\" lost his life before achieving his dream and was reborn in another world as Cid Kagenou. In this new world, he lurks in the darkness and hunts down shadows, leading Shadow Garden as he secretly works to bring down the Cult of Diablos as part of his little game. But the Cult of Diablos truly exists, and without his knowledge, Shadow Garden has been waging a real war against them. After defeating Mordred, one of the Cult's highest executives, Shadow is suddenly pulled into a gate that opens to another world. With Beta diving in after him, Shadow finds himself somewhere impossible: Japan, the world where he once lived as Minoru Kageno. His once-familiar homeland has been transformed into a ruined world overrun by magical beasts. While searching for a way back, he decides to make the most of the situation and enjoy playing the role of \"the Eminence in Shadow\" in this dying world. Meanwhile, Akane Nishino, a classmate from his previous life, is fighting as part of a resistance movement to protect the people. Amidst this, she encounters a mysterious, handsome boy with amnesia named Minoru. A certain tragedy from a year ago. The disappearance of humanity's hope, the \"First Knight.\" In a Japan swirling with mystery, suspicion, and conspiracy, Shadow begins to pull the strings from the shadows... Don't look away from the truth—"
-    },
-    {
-      "id": "tt36956670",
-      "type": "movie",
-      "name": "JUJUTSU KAISEN: Hidden Inventory / Premature Death – The Movie",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx192809-wRlqABGsx2Qs.jpg",
-      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/192809-GYqoYK9Sfhkk.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "8.4",
+      "imdbRating": "7.2",
       "genres": [
         "Action",
-        "Drama",
+        "Romance",
+        "Sci-Fi",
         "Supernatural"
       ],
-      "description": "\"The strongest duo—A youth they can never return to.\" Recompilation film of Jujutsu Kaisen 2nd Season's \"Kaigyoku・Gyokusetsu\" (Hidden Inventory / Premature Death) arc (episodes 1-5 re-edited) with new footage showing glimpses of school memories accompanied by an acoustic version of \"Ao no Sumika\" (Where Our Blue Is) by Tatsuya Kitani. Before they were enemies, Satoru Gojo and Suguru Geto were high school classmates and friends. The two most powerful sorcerers are tasked with protecting Riko Amanai, a student who has been designated to be sacrificed as the Star Plasma Vessel, until she can fulfill her duty. Pursued by a religious cult and other curse users, they are the only sorcerers capable of carrying out such a difficult task – but this mission will set their destinies, and challenge the two sorcerers in ways unimaginable."
+      "description": "The invitation has arrived. It is time for the New Year’s Reception at the Yotsuba family residence. This year, Miyuki and other candidates will gather there to decide who will be the next leader of their powerful clan. If chosen as the successor, she would never have to see her brother live as a pariah ever again. At the same time, such a position surely entails a political marriage, plunging her mind into complete turmoil. Complicating matters, the current head of their family sows doubt with the shocking claim that Miyuki is not Tatsuya’s sister. When the new year comes, their relationship may be changed forever..."
     },
     {
-      "id": "tt14576898",
+      "id": "tt33428606",
       "type": "movie",
-      "name": "CHERRY AND VIRGIN",
-      "poster": "https://image.tmdb.org/t/p/w500/wFFE3g5aoVfcZ993Ux7puTj72lR.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/jN0I022kOWLTT2RblkKre5Cn2cj.jpg",
-      "releaseInfo": "2027",
-      "genres": [
-        "Animation",
-        "Comedy",
-        "Drama",
-        "Romance"
-      ],
-      "description": "Erotic manga artist Ryo knows a lot about drawing sex, but when it comes to real life, he hasn't had much luck. Ami, a talented commercial illustrator who draws \"boys' love\" manga on the side, is in much the same predicament. The two cynical, 30-ish virgins have all but given up on romance, until they connect through a dating app and share a tentatively promising first date."
-    },
-    {
-      "id": "tt0169858",
-      "type": "movie",
-      "name": "Neon Genesis Evangelion: The End of Evangelion",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx32-5JYsv0wc122I.jpg",
-      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/n32-BH9yHJBQqeOa.jpg",
-      "releaseInfo": "1997",
-      "imdbRating": "8.6",
+      "name": "Solo Leveling -ReAwakening-",
+      "poster": "https://image.tmdb.org/t/p/w500/uzHMp5heVLR68kbbUEXFPsmxYsM.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hlfu6g0h0D65SjkVhQBU20zePTl.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.2",
       "genres": [
         "Action",
-        "Drama",
-        "Mecha",
-        "Psychological",
-        "Sci-Fi"
+        "Adventure",
+        "Fantasy",
+        "Animation"
       ],
-      "description": "Shinji Ikari is left emotionally comatose after the death of a dear friend. With his son mentally unable to pilot the humanoid robot Evangelion Unit-01, Gendou Ikari's NERV races against the shadow organization SEELE to see who can enact their ultimate plan first. SEELE desires to create a godlike being by fusing their own souls into an Evangelion unit, while Gendou wishes to revert all of humanity into one primordial being so that he can be reunited with Yui, his deceased wife. SEELE unleashes its military forces in a lethal invasion of NERV headquarters. As SEELE's forces cut down NERV's scientists and security personnel, Asuka Langley Souryuu pilots Evangelion Unit-02 in a desperate last stand against SEELE's heaviest weaponry. The battle rages on, and a depressed Shinji hides deep within NERV's headquarters. With the fate of the world resting in Shinji's hands, Captain Misato Katsuragi hunts for the teenage boy as society crumbles around them. (Source: MAL Rewrite) Note: Alternate version of the Shin Seiki Evangelion ending, which either supplements or replaces episodes 25 and 26, depending on how they are viewed."
+      "description": "Over a decade after 'gates' connecting worlds appeared, awakening 'hunters' with superpowers, weakest hunter Sung Jinwoo encounters a double dungeon and accepts a mysterious quest, becoming the only one able to level up, changing his fate. A catch-up recap of the first season coupled with an exclusive sneak peek of the first two episodes of the highly anticipated second season in one momentous theatrical fan experience."
     },
     {
       "id": "tt0113568",
@@ -753,187 +929,20 @@
       "description": "In the year 2029, Niihama City has become a technologically advanced metropolis. Due to great improvements in cybernetics, its citizens are able to replace their limbs with robotic parts. The world is now more interconnected than ever before, and the city's Public Security Section 9 is responsible for combating corruption, terrorism, and other dangerous threats following this shift toward globalization. The strong-willed Major Motoko Kusanagi of Section 9 spearheads a case involving a mysterious hacker known only as the \"Puppet Master,\" who leaves a trail of victims stripped of their memories. Like many in this futuristic world, the Puppet Master's body is almost entirely robotic, giving them incredible power. As Motoko and her subordinates follow the enigmatic criminal's trail, other parties—including Section 6—start to get involved, forcing her to confront the extremely complicated nature of the case. Pondering about various philosophical questions, such as her own life's meaning, Motoko soon realizes that the one who will provide these answers is none other than the Puppet Master themself."
     },
     {
-      "id": "tt0094625",
+      "id": "tt0997084",
       "type": "movie",
-      "name": "Akira",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx47-4CR68arv452h.jpg",
-      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/47-fof8HqtNDtvx.jpg",
-      "releaseInfo": "1988",
-      "imdbRating": "7.9",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Horror",
-        "Psychological",
-        "Sci-Fi",
-        "Supernatural"
-      ],
-      "description": "It's the year 2019, thirty-one years have passed since the start of World War III. A top-secret child with amazing powers of the mind breaks free from custody and accidentally gets a motorcycle gang involved in the project. This incident triggers psychic powers within one of the gang members, Tetsuo, and he is taken by the army to be experimented on. His mind has been altered and is now on the path of war, seeking revenge on the society that once called him weak."
-    },
-    {
-      "id": "tt0097814",
-      "type": "movie",
-      "name": "Kiki's Delivery Service",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx512-UwP8X4BR8YoM.png",
-      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/512-Ssp3EE2NdeoA.jpg",
-      "releaseInfo": "1989",
-      "imdbRating": "8.1",
-      "genres": [
-        "Adventure",
-        "Drama",
-        "Fantasy",
-        "Slice of Life"
-      ],
-      "description": "Kiki is an enterprising young girl who must follow tradition to become a full-fledged witch. Venturing out with only her chatty black cat, Jiji, Kiki flies off for the adventure of a lifetime. Landing in a far-off city, she sets up a high-flying delivery service and begins a wonderful experience of independence and responsibility as she finds her place in the world."
-    },
-    {
-      "id": "tt0095327",
-      "type": "movie",
-      "name": "Grave of the Fireflies",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx578-vU6XcOlb1XFU.jpg",
-      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/578.jpg",
-      "releaseInfo": "1988",
-      "imdbRating": "8.3",
-      "genres": [
-        "Drama"
-      ],
-      "description": "In the aftermath of a World War II bombing, two orphaned children struggle to survive in the Japanese countryside. To Seita and his four-year-old sister, the helplessness and indifference of their countrymen is even more painful than the enemy raids. Through desperation, hunger and grief, these children's lives are as heartbreakingly fragile as their spirit and love is inspiring."
-    },
-    {
-      "id": "tt1587156",
-      "type": "movie",
-      "name": "Fate/stay night: Unlimited Blade Works (Movie)",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx6922-g3hsIYOWGXL8.jpg",
-      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/6922-md365Zwl4Y06.jpg",
-      "releaseInfo": "2010",
-      "imdbRating": "7.0",
-      "genres": [
-        "Action",
-        "Drama",
-        "Fantasy",
-        "Supernatural"
-      ],
-      "description": "In Fuyuki City, the Fifth Holy Grail War is about to commence a lengthy battle of blood, death, and misery. High school student Rin Tohsaka has trained her entire life for this moment—to become a magus capable of being a Master in the war. Summoning her Servant known as Archer, Rin finally sets foot into the battle. Discovering that one of her acquaintances, Shirou Emiya, is drawn into the war as well, Rin offers to form an alliance for the time being. And as the two of them grow closer, Rin begins to learn more about Shirou's fate and ideals. Nevertheless, her goal remains the same: to win the all-powerful relic that can fulfill the wishes of those who are victorious after the war—the Holy Grail. (Source: MAL Rewrite, edited) Note: Based on the second route from TYPE-MOON's visual novel, Fate/stay night."
-    },
-    {
-      "id": "tt1690470",
-      "type": "movie",
-      "name": "Pokémon: Zoroark—Master of Illusions",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx7695-bgE6h1GXxWMG.jpg",
-      "releaseInfo": "2010",
-      "imdbRating": "6.6",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Fantasy"
-      ],
-      "description": "The Fury of Zoroark Has Been Unleashed! The Pok&eacute;mon Baccer World Cup. It is the most anticipated event of the year, and as hundreds flock to Crown City to watch the exciting competition unfold, Ash, Pikachu, and his friends encounter a mysterious new Pok&eacute;mon they have never seen before. But when the three Legendary Pok&eacute;mon Raikou, Entei, and Suicune suddenly arrive and begin rampaging through the streets, it&rsquo;s up to Ash and his companions, along with their new Pok&eacute;mon friend Zorua, to uncover the secret behind the immense and powerful forces at work. What strange and dangerous powers are afoot in Crown City? Why did Celebi suddenly return after vanishing for twenty years? And why is the mighty Zoroark unleashing its fury upon the town? The quest for these answers leads down an uncertain path filled with peril&mdash;can Ash and his companions find enough courage, strength, and friendship to unearth the mystery in time to save Crown City?"
-    },
-    {
-      "id": "tt1909796",
-      "type": "movie",
-      "name": "K-ON!: The Movie",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx9617-Z2RA1TIkcNEg.png",
-      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/9617-MhdXJVRG49cA.jpg",
-      "releaseInfo": "2011",
-      "imdbRating": "8.4",
-      "genres": [
-        "Comedy",
-        "Music",
-        "Slice of Life"
-      ],
-      "description": "With graduation right around the corner, every member of the Light Music Club except for Azusa will be leaving for good. But the girls aren’t going to let something as silly as graduation tear them apart! For their final hurrah, the girls are going on the ultimate vacation tour— all the way to London! Their overseas journey will lead them on a trip of discovery and friendship as they take the stage one last time for their final encore together."
-    },
-    {
-      "id": "tt2061702",
-      "type": "movie",
-      "name": "Into the Forest of Fireflies' Light",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx10408-PlKJ6DAyvMk2.png",
-      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/10408-kZhXe0uVrAd2.jpg",
-      "releaseInfo": "2011",
-      "imdbRating": "7.9",
-      "genres": [
-        "Drama",
-        "Fantasy",
-        "Romance",
-        "Supernatural"
-      ],
-      "description": "The story of Hotarubi no Mori e centers around Hotaru, a little girl who gets lost in an enchanted forest where apparitions reside. A young boy, Gin, appears before Hotaru, but she cannot touch him for fear of making him disappear."
-    },
-    {
-      "id": "tt2205948",
-      "type": "movie",
-      "name": "Puella Magi Madoka Magica the Movie Part I: Beginnings",
-      "poster": "https://image.tmdb.org/t/p/w500/kJjtXLRR1mV7kEUuSnCKDEmN94G.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4YbVJmtXjRL3tmbVHbhZoHqCOka.jpg",
-      "releaseInfo": "2012",
-      "imdbRating": "7.6",
-      "genres": [
-        "Thriller",
-        "Animation",
-        "Fantasy"
-      ],
-      "description": "Madoka Kaname, an ordinary middle-schooler, along with her best friend Sayaka Miki, are offered the chance to have any wish they want granted by the mysterious Kyubey, and become magical girls and fight witches. However, fellow magical girl Homura Akemi seems intent on stopping Madoka from becoming a magical girl at any cost. Puella Magi Madoka Magica the Movie Part I: Beginnings is a retelling of the first half of the TV anime series."
-    },
-    {
-      "id": "tt2981768",
-      "type": "movie",
-      "name": "Patema Inverted",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx12477-KtZm8BuvrPYo.jpg",
-      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/12477-RngQKNBGkEhp.jpg",
-      "releaseInfo": "2013",
-      "imdbRating": "7.7",
-      "genres": [
-        "Adventure",
-        "Romance",
-        "Sci-Fi"
-      ],
-      "description": "In an underground world where tunnels extend everywhere, even though they live in dark and confined spaces, people wear protective clothes and lead quiet and enjoyable lives. Patema, a princess in her underground village, loves to explore the tunnels. Her favorite place is a \"danger zone\" that her village prohibits people from entering. Even though she's scolded, Patema's curiosity can't be held back. No one ever explained what the supposed danger was. On her usual trip to the \"danger zone,\" Patema faces unexpected events. When hidden secrets come to light, the story begins to unfold."
-    },
-    {
-      "id": "tt3198698",
-      "type": "movie",
-      "name": "Hunter x Hunter: The Last Mission",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/nx19951-kouyrYvcEyGP.jpg",
-      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/n19951-UYgobtqBfn0L.jpg",
-      "releaseInfo": "2013",
-      "imdbRating": "7.0",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Fantasy"
-      ],
-      "description": "The strongest Hunters that once existed in the Hunters Association were split into “light” and “dark”, and each walked down their respective paths. The “dark” side begins moving in order to massacre all Hunters! What actions will Gon take when the many crimes of Netero and the Hunters Association are unveiled...!?"
-    },
-    {
-      "id": "tt3413018",
-      "type": "movie",
-      "name": "Tamako -love story-",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx20519-YdNUizVJJIWI.png",
-      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/20519-xmPmzDJtqCRp.jpg",
-      "releaseInfo": "2014",
-      "imdbRating": "7.8",
-      "genres": [
-        "Romance",
-        "Slice of Life"
-      ],
-      "description": "As she edges toward the end of her high school life, the energetic but generally clueless third-year Tamako Kitashirakawa has only one major concern: pulling off a stunning baton performance at the Usagiyama Marching Festival. But all too soon, she is confronted by the reality that all her friends have big plans for their futures; she, on the other hand, just operates with the moderate goal of continuing to work at her family's restaurant. Under the same brilliant sky, Mochizou Ooji intends to study at a university in Tokyo, leaving behind his family, friends, and most importantly, his first and only love Tamako. Unfortunately, the shy admirer cannot bring himself to declare his love, and Tamako is yet unaware that she is the source of such anguish. With time quickly running out, Mochizou must confess his feelings to Tamako soon, or his dream of romance will never be fulfilled."
-    },
-    {
-      "id": "tt3918368",
-      "type": "movie",
-      "name": "Pokémon the Movie: Diancie and the Cocoon of Destruction",
-      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b20644-qgK3C0fOFR8b.jpg",
-      "releaseInfo": "2014",
+      "name": "One Piece: Chopper’s Kingdom on the Island of Strange Animals",
+      "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx461-DC9fMDl3AaK1.jpg",
+      "background": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/461-0pvcIaXC0p70.jpg",
+      "releaseInfo": "2002",
       "imdbRating": "6.4",
       "genres": [
         "Action",
         "Adventure",
         "Comedy",
-        "Drama",
         "Fantasy"
       ],
-      "description": "The story is set in Diamond Ore Country, of which Diancie is the princess.This is a country located deep underground, where the Pokémon Carbink live together in peace. The energy source of this country is a giant diamond called the Sacred Diamond, which can only be created by princess Diancie. However, the current princess doesn't yet possess the power to create such a diamond, and the current Sacred Diamond's power is soon going to run out, which would result in the end of the country. Diancie meets up with Ash and Pikachu, and set off together with them to search for the legendary Pokemon Xerneas, which possesses sacred power, but on the way, they find the cocoon where the Destruction Pokémon, Yveltal, who was said to have once destroyed life in Kalos, lies in wait."
+      "description": "The crew comes upon Crown Island where the animals can talk and they makes Chopper their new king. But there are human hunters there also looking for the legendary horns that will give the person who consumes it immense power. Luffy and friends must stop them from destroying this animal kingdom."
     }
   ]
 }
