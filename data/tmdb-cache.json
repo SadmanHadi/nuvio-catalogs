@@ -8524,8 +8524,22 @@
     "ts": 1796440976469
   },
   "series|ghost meets gal|2026": {
-    "meta": null,
-    "ts": 1797680104236
+    "meta": {
+      "id": "tt51298251",
+      "type": "series",
+      "name": "Ghost Meets Gal!",
+      "poster": "https://image.tmdb.org/t/p/w500/lmckivRH2w5KDzCaX3jc9EWAFPj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tRKExfBgUi4LzZ4z1bZ0W7RRg6w.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.0",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Cardfight!! Vanguard spin-off centered on two girls aiming to become idols."
+    },
+    "ts": 1798288393490
   },
   "tmdb-detail|tv|75214": {
     "detail": {
@@ -9962,7 +9976,7 @@
   },
   "movie|boku no hero academia movie provisional title|": {
     "meta": null,
-    "ts": 1797680104158
+    "ts": 1798288393405
   },
   "series|girl meets rock|2027": {
     "meta": null,
@@ -11084,5 +11098,33 @@
   "series|yinchas gongfu xueyuan|2007": {
     "meta": null,
     "ts": 1798260656400
+  },
+  "movie|broken blade 2|2010": {
+    "meta": null,
+    "ts": 1798288393487
+  },
+  "series|three body animated anthology parallel realms|2027": {
+    "meta": null,
+    "ts": 1798288393489
+  },
+  "movie|break blade 2 ketsubetsu no michi|2010": {
+    "meta": null,
+    "ts": 1798288393575
+  },
+  "movie|broken blade 6|2011": {
+    "meta": null,
+    "ts": 1798288393654
+  },
+  "series|san ti duan pian ji ping xing zhi jing|2027": {
+    "meta": null,
+    "ts": 1798288393666
+  },
+  "movie|break blade 6 doukoku no toride|2011": {
+    "meta": null,
+    "ts": 1798288393825
+  },
+  "series|mu shen ji 5|2026": {
+    "meta": null,
+    "ts": 1798288393829
   }
 }
