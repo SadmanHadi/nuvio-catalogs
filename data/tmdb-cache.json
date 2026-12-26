@@ -11055,5 +11055,34 @@
   "series|koneko no haitatsuin uunyan 2026|2026": {
     "meta": null,
     "ts": 1798242212180
+  },
+  "tmdb-detail|tv|62745": {
+    "detail": {
+      "name": "Is It Wrong to Try to Pick Up Girls in a Dungeon?",
+      "poster_path": "/h97iHupymkJXBv0gyr4qlePhKAk.jpg",
+      "backdrop_path": "/xHzLhMzsAg3OcrfyZlYMmRTfCJC.jpg",
+      "releaseInfo": "2015",
+      "imdbRating": "7.3",
+      "genres": [
+        "Animation",
+        "Sci-Fi & Fantasy",
+        "Comedy",
+        "Action & Adventure"
+      ],
+      "description": "In Orario, fearless adventurers band together in search of fame and fortune within the underground labyrinth known as the Dungeon. But Bell Cranel, novice adventurer, has bigger plans than riches and glory; he fights monsters in the hope of having a fateful encounter with a girl. When this happens, it doesn't go exactly as he planned. Thus begins the story of an unlikely pair, a boy and a goddess, both trying to prove themselves, both eager to reach their goals."
+    },
+    "ts": 1798260656180
+  },
+  "series|obake no holly|1991": {
+    "meta": null,
+    "ts": 1798260656182
+  },
+  "series|jujutsu kaisen modulo pv|": {
+    "meta": null,
+    "ts": 1798260656281
+  },
+  "series|yinchas gongfu xueyuan|2007": {
+    "meta": null,
+    "ts": 1798260656400
   }
 }
