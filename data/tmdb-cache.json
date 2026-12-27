@@ -11249,5 +11249,53 @@
   "series|transformers wild king w|2026": {
     "meta": null,
     "ts": 1798375527218
+  },
+  "tmdb-detail|tv|306231": {
+    "detail": {
+      "name": "Now That We Draw",
+      "poster_path": "/rEQEaqGsBkXEvfZLQgunt1DfDck.jpg",
+      "backdrop_path": "/hAgidium504U0LGfrZ21AN1fB4M.jpg",
+      "releaseInfo": "2027",
+      "imdbRating": "",
+      "genres": [
+        "Animation",
+        "Comedy"
+      ],
+      "description": "Aspiring manga artist Uehara spirals when a publisher rejects his rom-com for its unconvincing romance. Just as he's set to quit, fellow classmate and aspiring manga artist Miyamoto confides that her work received similar feedback. Inexperienced at love, Miyamoto concocts a wild solution: fake-date to learn about real romance. Will their relationship inspire a bestseller or land in the slush pile?"
+    },
+    "ts": 1798397005226
+  },
+  "tmdb-detail|tv|314118": {
+    "detail": {
+      "name": "Isshiki-san Wants to Know Love",
+      "poster_path": "/m8udAf0dd85r86mPjK7mdhcgnzR.jpg",
+      "backdrop_path": "/5PQEUR5psYSVXzjV0dS2540qW1A.jpg",
+      "releaseInfo": "2027",
+      "imdbRating": "",
+      "genres": [
+        "Animation",
+        "Comedy"
+      ],
+      "description": "Inspector Rinna, who is respected by everyone as a hard-working and serious policewoman, seems to be having trouble with her work lately. The reason for this is because she loses focus. It only happens when Meishi, the detective she works with, is around... So, she makes a choice...?"
+    },
+    "ts": 1798397005262
+  },
+  "series|though i am an inept villainess|2027": {
+    "meta": {
+      "id": "tt41293157",
+      "type": "series",
+      "name": "Though I Am an Inept Villainess",
+      "poster": "https://image.tmdb.org/t/p/w500/yZHCMXL2xYS988rYxR1D8YrTzeD.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/iNhtAnOhqQjiw7NMHrWbUw8mh4w.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.0",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Just as His Highness’s favored butterfly Reirin is beloved by the prince, jealous “court sewer rat” Keigetsu uses magic to swap their bodies—and their destinies. With a looming execution, Reirin embraces her new, healthy body, while Keigetsu learns Reirin’s life isn’t what it seems as she’s pulled into an inner-court conspiracy."
+    },
+    "ts": 1798397005491
   }
 }
