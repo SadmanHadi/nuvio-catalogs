@@ -10128,11 +10128,11 @@
   },
   "movie|dandadan movie|": {
     "meta": null,
-    "ts": 1797752412260
+    "ts": 1798375527159
   },
   "movie|spy family the movie 2|": {
     "meta": null,
-    "ts": 1797752412262
+    "ts": 1798375527308
   },
   "series|chainsaw man shikaku hen|2027": {
     "meta": null,
@@ -10140,7 +10140,7 @@
   },
   "movie|haikyuu vs chiisana kyojin|2027": {
     "meta": null,
-    "ts": 1797752412431
+    "ts": 1798375527217
   },
   "series|dan da dan|2027": {
     "meta": {
@@ -11206,5 +11206,48 @@
   "series|hagure idol jigoku hen|2027": {
     "meta": null,
     "ts": 1798346341296
+  },
+  "series|ao no hako|": {
+    "meta": null,
+    "ts": 1798375527107
+  },
+  "tmdb-detail|tv|312474": {
+    "detail": {
+      "name": "NIPPON SANGOKU: The Three Nations of the Crimson Sun",
+      "poster_path": "/sM7zYE6xOmaNwC28LR7cEneAtuN.jpg",
+      "backdrop_path": "/seKQ4siIyJZAt3Xubijt5iXfjvA.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.6",
+      "genres": [
+        "Animation",
+        "Drama",
+        "War & Politics"
+      ],
+      "description": "A revolution sparked by nuclear war, natural disaster, and misrule leads to the collapse of Japanese society. The country splits into three nations vying for hegemony, and the Sangoku era begins. Aoteru Misumi, a former agricultural officer, vows to reunify Japan. He rises through the ranks with only his knowledge and eloquence. Witness the legend of the man later hailed as a genius strategist."
+    },
+    "ts": 1798375527163
+  },
+  "series|looney tunes gokko|2026": {
+    "meta": null,
+    "ts": 1798375527166
+  },
+  "series|gekkan nanmono anime|": {
+    "meta": {
+      "id": "tt37509404",
+      "type": "series",
+      "name": "Gekkan! Nanmono Anime",
+      "poster": "https://image.tmdb.org/t/p/w500/ba0MKdAiNoSTdWdK4RArvOoTCeH.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/dt45OGo8IyJBhRdjNXdrn0oCyzH.jpg",
+      "releaseInfo": "2025",
+      "genres": [
+        "Animation"
+      ],
+      "description": "A new short anime series based on the characters \"Nandemo Ikimono\" created by illustrator and character designer Yuri Yokomizo. The stories follow the lives of any and all things, from animals and plants to food and objects."
+    },
+    "ts": 1798375527170
+  },
+  "series|transformers wild king w|2026": {
+    "meta": null,
+    "ts": 1798375527218
   }
 }
