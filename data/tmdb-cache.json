@@ -6075,7 +6075,7 @@
   },
   "series|steel ball run jojos bizarre adventure 2nd 3rd stage|2026": {
     "meta": null,
-    "ts": 1797796178847
+    "ts": 1798434111541
   },
   "tmdb-detail|tv|46298": {
     "detail": {
@@ -6146,7 +6146,7 @@
   },
   "series|jojo no kimyou na bouken steel ball run 2nd and 3rd stage|2026": {
     "meta": null,
-    "ts": 1797796178880
+    "ts": 1798434111721
   },
   "tmdb-detail|tv|312359": {
     "detail": {
@@ -7168,7 +7168,7 @@
   },
   "series|holo no graffiti|2019": {
     "meta": null,
-    "ts": 1797796178855
+    "ts": 1798434111536
   },
   "movie|gundam g no reconguista iv gekitou ni sakebu ai|2022": {
     "meta": null,
@@ -7397,7 +7397,7 @@
   },
   "series|hololive alternative teaser pvs|2021": {
     "meta": null,
-    "ts": 1797796178884
+    "ts": 1798434111718
   },
   "series|shinguang dailiren iii part two|": {
     "meta": null,
@@ -10287,11 +10287,11 @@
   },
   "series|playing sister|2026": {
     "meta": null,
-    "ts": 1797808046631
+    "ts": 1798434111876
   },
   "series|onee chan gokko|2026": {
     "meta": null,
-    "ts": 1797808046744
+    "ts": 1798434111971
   },
   "tmdb-detail|tv|205493": {
     "detail": {
@@ -10372,7 +10372,7 @@
   },
   "series|dungeons and television|": {
     "meta": null,
-    "ts": 1797808046954
+    "ts": 1798434112138
   },
   "series|lian qi shiwan nian|2023": {
     "meta": null,
@@ -11297,5 +11297,17 @@
       "description": "Just as His Highness’s favored butterfly Reirin is beloved by the prince, jealous “court sewer rat” Keigetsu uses magic to swap their bodies—and their destinies. With a looming execution, Reirin embraces her new, healthy body, while Keigetsu learns Reirin’s life isn’t what it seems as she’s pulled into an inner-court conspiracy."
     },
     "ts": 1798397005491
+  },
+  "series|raccoon dog and fox|2026": {
+    "meta": null,
+    "ts": 1798434112298
+  },
+  "series|shou 3 ashibe qq goma chan|2026": {
+    "meta": null,
+    "ts": 1798434112305
+  },
+  "series|tanuki to kitsune tv|2026": {
+    "meta": null,
+    "ts": 1798434112476
   }
 }
