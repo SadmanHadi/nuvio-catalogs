@@ -10376,11 +10376,11 @@
   },
   "series|lian qi shiwan nian|2023": {
     "meta": null,
-    "ts": 1797863207703
+    "ts": 1798472665785
   },
   "series|ni tian zhizun|2021": {
     "meta": null,
-    "ts": 1797863207703
+    "ts": 1798472665785
   },
   "series|spirit circle|2027": {
     "meta": {
@@ -11309,5 +11309,44 @@
   "series|tanuki to kitsune tv|2026": {
     "meta": null,
     "ts": 1798434112476
+  },
+  "tmdb-detail|tv|309381": {
+    "detail": {
+      "name": "RuriDragon",
+      "poster_path": "/h6h6tbCQumDhJCw7VXgp82EN537.jpg",
+      "backdrop_path": "/eyAcd8FuHenfN9BsLC2zB8C1TYM.jpg",
+      "releaseInfo": "",
+      "imdbRating": "",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Ruri faces the usual issues: pushy classmates, annoying teachers and...waking up with dragon horns?!"
+    },
+    "ts": 1798472665789
+  },
+  "movie|ne zha 2|2025": {
+    "meta": {
+      "id": "tt34956443",
+      "type": "movie",
+      "name": "Ne Zha 2",
+      "poster": "https://image.tmdb.org/t/p/w500/fcs5AdCKliQaQgXsPS9kDejamIJ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gd9kxeEEONj5SECs4GA8Ddn3czI.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "8.2",
+      "genres": [
+        "Animation",
+        "Action",
+        "Fantasy",
+        "Adventure"
+      ],
+      "description": "After a catastrophic event leaves their bodies destroyed, Ne Zha and Ao Bing are granted a fragile second chance at life. As tensions rise between the dragon clans and celestial forces, the two must undergo a series of perilous trials that will test their bond, challenge their identities, and decide the fate of both mortals and immortals."
+    },
+    "ts": 1798472665796
+  },
+  "series|wanmei shijie 7|2026": {
+    "meta": null,
+    "ts": 1798472665824
   }
 }
