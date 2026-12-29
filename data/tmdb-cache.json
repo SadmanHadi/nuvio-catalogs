@@ -10551,19 +10551,19 @@
   },
   "series|wu shang shen di 2|2021": {
     "meta": null,
-    "ts": 1797970509103
+    "ts": 1798585834184
   },
   "series|little sharks day out|2026": {
     "meta": null,
-    "ts": 1797970509268
+    "ts": 1798585834608
   },
   "series|bono bono 2016|2016": {
     "meta": null,
-    "ts": 1797970509278
+    "ts": 1798585834182
   },
   "series|fanren xiu xian zhuan di wu ji|2026": {
     "meta": null,
-    "ts": 1797970509287
+    "ts": 1798585834554
   },
   "series|prince mackaroo|1998": {
     "meta": {
@@ -10586,19 +10586,19 @@
   },
   "series|beyond times gaze 2|2026": {
     "meta": null,
-    "ts": 1797970509308
+    "ts": 1798585834188
   },
   "series|bonobono 2016|2016": {
     "meta": null,
-    "ts": 1797970509442
+    "ts": 1798585834378
   },
   "series|guangyin zhi wai 2|2026": {
     "meta": null,
-    "ts": 1797970509495
+    "ts": 1798585834368
   },
   "series|odekake kozame|2026": {
     "meta": null,
-    "ts": 1797970509516
+    "ts": 1798585834929
   },
   "tmdb-detail|tv|1043": {
     "detail": {
@@ -11456,5 +11456,13 @@
   "series|itoshi no zako haishinsha chan|2021": {
     "meta": null,
     "ts": 1798566288462
+  },
+  "series|he does a body good|2027": {
+    "meta": null,
+    "ts": 1798585834224
+  },
+  "series|karada ni ii otoko|2027": {
+    "meta": null,
+    "ts": 1798585834313
   }
 }
