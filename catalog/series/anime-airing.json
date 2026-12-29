@@ -105,21 +105,6 @@
       "description": "Yuma Ashihara was set to enjoy a test session of Actual Magic (AM)—the world's first fulldive VRMMO-RPG—together with his classmates Sawa Ashihara, Kenji Kondo, and Minagi Sano. The plan was simple: defeat the boss as a party of four, log out, and finish the test play safely — or at least, that's how it was supposed to go."
     },
     {
-      "id": "tt32813343",
-      "type": "series",
-      "name": "Magic Knight Rayearth",
-      "poster": "https://image.tmdb.org/t/p/w500/ypWyKHE9Db1y81lMvyRTjDJMAO0.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ovysGUJ9Qc7oWaiFbyWjwhw1vtc.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "8.0",
-      "genres": [
-        "Animation",
-        "Action & Adventure",
-        "Sci-Fi & Fantasy"
-      ],
-      "description": "A school trip to Tokyo Tower turns into a battle for another world when Hikaru, Umi, and Fuu are summoned to Cefiro! With Princess Emeraude captured, the magical world teeters on the brink of collapse. To save her, the three girls must awaken their powers, become the Legendary Magic Knights, and face deadly enemies before Cefiro is lost forever!"
-    },
-    {
       "id": "tt26997679",
       "type": "series",
       "name": "Chiikawa",
@@ -135,6 +120,21 @@
         "Sci-Fi & Fantasy"
       ],
       "description": "The story follows the sometimes happy, sometimes sad, and a tad stressful daily life of \"some sort of small, cute creature\" (Nanka Chiisakute Kawaii Yatsu) known as Chiikawa. Chiikawa enjoys delicious food with bees and rabbits, toils hard every day for the rewards of work, and still maintains a smile."
+    },
+    {
+      "id": "tt32813343",
+      "type": "series",
+      "name": "Magic Knight Rayearth",
+      "poster": "https://image.tmdb.org/t/p/w500/ypWyKHE9Db1y81lMvyRTjDJMAO0.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ovysGUJ9Qc7oWaiFbyWjwhw1vtc.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.0",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "A school trip to Tokyo Tower turns into a battle for another world when Hikaru, Umi, and Fuu are summoned to Cefiro! With Princess Emeraude captured, the magical world teeters on the brink of collapse. To save her, the three girls must awaken their powers, become the Legendary Magic Knights, and face deadly enemies before Cefiro is lost forever!"
     },
     {
       "id": "tt50591156",
@@ -351,22 +351,6 @@
         "Family"
       ],
       "description": "Rantarō, Shinbei and Kirimaru are ninja  apprentices in the Ninja Gakuen, where first grade ones are called  \"Nintamas\". They must learn  everything a ninja must know, but as for our heroes, money, food or  playing are more interesting. The series show the everyday adventures of  our heroes."
-    },
-    {
-      "id": "tt41295113",
-      "type": "series",
-      "name": "Battle Spirits [Re] ZEKKAI NO KU",
-      "poster": "https://image.tmdb.org/t/p/w500/1lATIjNfnDshZQAElqRJeViqsi3.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9V4zVVKqy7g2n6Vxts2DmXxuPiU.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.0",
-      "genres": [
-        "Animation",
-        "Kids",
-        "Sci-Fi & Fantasy",
-        "Action & Adventure"
-      ],
-      "description": "Keio 3, Hinomoto, Eito. As the Bakumatsu throws Japan into turmoil, young Kuu Bashin dreams of becoming stronger through Standard Battle Spirits. His world changes when he encounters Ajara Zetsu, a wandering samurai and formidable Eternal Battler pursued by anti-shogunate forces. As the worlds of Standard and Eternal Battle collide, Kuu is pulled into Zetsu's journey—and sets history in motion."
     },
     {
       "id": "tt27617390",
@@ -587,18 +571,6 @@
       "description": "From \"Big Bee\", a short, stocky, and mysterious creature, to \"Pisu-chan\", a silent fish hanging inside a convenience store, and an unreliable, clumsy raccoon dog - what kind of zany daily life will these quirky, endearing oddballs weave alongside humans? Step into a strangely addictive world with this new slice-of-life comedy short anime, guaranteed to make you chuckle and help you unwind."
     },
     {
-      "id": "tt36295071",
-      "type": "series",
-      "name": "PetitCure ~Precure Fairies~",
-      "poster": "https://image.tmdb.org/t/p/w500/gFOHk8WTmEMvVh2QGL9CuhgGuAn.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2FMxYPOOLcpjmKB7uVTn9Y5K0K9.jpg",
-      "releaseInfo": "2025",
-      "genres": [
-        "Animation"
-      ],
-      "description": "Get all Cure and Relaxed with PetitCure, Precure's first series featuring \"Little Friends.\""
-    },
-    {
       "id": "tt37509404",
       "type": "series",
       "name": "Gekkan! Nanmono Anime",
@@ -609,6 +581,18 @@
         "Animation"
       ],
       "description": "A new short anime series based on the characters \"Nandemo Ikimono\" created by illustrator and character designer Yuri Yokomizo. The stories follow the lives of any and all things, from animals and plants to food and objects."
+    },
+    {
+      "id": "tt36295071",
+      "type": "series",
+      "name": "PetitCure ~Precure Fairies~",
+      "poster": "https://image.tmdb.org/t/p/w500/gFOHk8WTmEMvVh2QGL9CuhgGuAn.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2FMxYPOOLcpjmKB7uVTn9Y5K0K9.jpg",
+      "releaseInfo": "2025",
+      "genres": [
+        "Animation"
+      ],
+      "description": "Get all Cure and Relaxed with PetitCure, Precure's first series featuring \"Little Friends.\""
     }
   ]
 }

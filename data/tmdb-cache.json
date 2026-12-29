@@ -10469,7 +10469,7 @@
   },
   "series|huo wang|2027": {
     "meta": null,
-    "ts": 1797946574756
+    "ts": 1798566288370
   },
   "tmdb-detail|tv|285993": {
     "detail": {
@@ -10490,7 +10490,7 @@
   },
   "series|mofusand|2026": {
     "meta": null,
-    "ts": 1797946574831
+    "ts": 1798566288422
   },
   "movie|date a bullet dead or bullet|2020": {
     "meta": {
@@ -11436,5 +11436,25 @@
   "series|wan xiang zhi wang|2027": {
     "meta": null,
     "ts": 1798535458945
+  },
+  "tmdb-detail|tv|118821": {
+    "detail": {
+      "name": "The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat",
+      "poster_path": "/iusQCT2pje1Mc8A8LKnW1uZ5BOO.jpg",
+      "backdrop_path": "/aTIE2FOGSl0jFP46kSFc47vUKIp.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "8.0",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "The world's number one assassin has been reincarnated as the eldest son of a family of aristocrat assassins. In exchange for being reincarnated in another world, a goddess has imposed upon him one condition. \"Kill the Hero who is prophesied to destroy the world.\" This was to be the mission in his new life. The synergistic effect of the vast knowledge and experience he gained that made all manner of assassinations possible in the modern world, and the secret techniques and magic of the fantasy world's most powerful family of assassins turn him into the greatest assassin of all time."
+    },
+    "ts": 1798566288348
+  },
+  "series|itoshi no zako haishinsha chan|2021": {
+    "meta": null,
+    "ts": 1798566288462
   }
 }
