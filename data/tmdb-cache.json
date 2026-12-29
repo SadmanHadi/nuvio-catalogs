@@ -10104,8 +10104,21 @@
     "ts": 1797726692050
   },
   "movie|girls band cry the movie|2027": {
-    "meta": null,
-    "ts": 1797726692082
+    "meta": {
+      "id": "tt53579162",
+      "type": "movie",
+      "name": "Girls Band Cry THE MOVIE",
+      "poster": "https://image.tmdb.org/t/p/w500/xPwqUYCUvUj6cIhIxD3r5AmeB0q.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jFdZsROj1RaadKTtVpym0Y4gJeB.jpg",
+      "releaseInfo": "2027",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Music"
+      ],
+      "description": "Girls Band Cry is receiving a brand new movie."
+    },
+    "ts": 1798504145290
   },
   "movie|chiikawa the movie the secret of the mermaid island|2026": {
     "meta": {
@@ -11348,5 +11361,45 @@
   "series|wanmei shijie 7|2026": {
     "meta": null,
     "ts": 1798472665824
+  },
+  "series|zombie no afureta sekai de ore dake ga osowarenai|2027": {
+    "meta": null,
+    "ts": 1798504145243
+  },
+  "series|psy en kagetora dakkan hen|2027": {
+    "meta": null,
+    "ts": 1798504145250
+  },
+  "tmdb-detail|tv|274622": {
+    "detail": {
+      "name": "Go for It, Nakamura-kun!!",
+      "poster_path": "/yh3OEp0PSrns1QN0jDMfiIC4TBm.jpg",
+      "backdrop_path": "/wpsLsjCcIf3QexYO6pCaLm9PI0Z.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "9.3",
+      "genres": [
+        "Animation",
+        "Comedy"
+      ],
+      "description": "Nakamura falls for his classmate Hirose instantly, but they've never spoken. Can his bumbling attempts to say hello lead to a real connection?"
+    },
+    "ts": 1798504145254
+  },
+  "movie|the first slam dunk|2022": {
+    "meta": {
+      "id": "tt15242330",
+      "type": "movie",
+      "name": "The First Slam Dunk",
+      "poster": "https://image.tmdb.org/t/p/w500/yq4tSiYvfGw150Ntq8NbsFZ12En.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rBgzI1a126JWA7YJd7p1NBmC61z.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "7.8",
+      "genres": [
+        "Drama",
+        "Animation"
+      ],
+      "description": "Shohoku's “speedster” and point guard, Ryota Miyagi, always plays with brains and lightning speed, running circles around his opponents while feigning composure. In his second year of high school, Ryota plays with the Shohoku High School basketball team along with Sakuragi, Rukawa, Akagi, and Mitsui as they take the stage at the Inter-High School National Championship. And now, they are on the brink of challenging the reigning champions, Sannoh Kogyo High School."
+    },
+    "ts": 1798504145258
   }
 }
