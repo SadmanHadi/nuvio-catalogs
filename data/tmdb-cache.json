@@ -11401,5 +11401,40 @@
       "description": "Shohoku's “speedster” and point guard, Ryota Miyagi, always plays with brains and lightning speed, running circles around his opponents while feigning composure. In his second year of high school, Ryota plays with the Shohoku High School basketball team along with Sakuragi, Rukawa, Akagi, and Mitsui as they take the stage at the Inter-High School National Championship. And now, they are on the brink of challenging the reigning champions, Sannoh Kogyo High School."
     },
     "ts": 1798504145258
+  },
+  "tmdb-detail|tv|301944": {
+    "detail": {
+      "name": "MARRIAGETOXIN",
+      "poster_path": "/2b1akkaoutSo3xbykjAKnEb92Rs.jpg",
+      "backdrop_path": "/edyP3Y3j5M1aponwAtDEUtTlPIA.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.4",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Comedy"
+      ],
+      "description": "For centuries, the deadly arts have been perfected by Masters, and Five Great Families hold the greatest power and influence. Hikaru Gero, an heir to the Gero family, lives in the underworld as an elite assassin. When his sister is pressured to produce an heir, Hikaru asks Mei Kinosaki, a brilliant marriage swindler, to find him a bride. The most challenging mission of his life begins!"
+    },
+    "ts": 1798535458867
+  },
+  "tmdb-detail|tv|309974": {
+    "detail": {
+      "name": "Love Unseen Beneath the Clear Night Sky",
+      "poster_path": "/orV0LKMAjKZzY1NJVEIwUFjLvWq.jpg",
+      "backdrop_path": "/g9MeGvfwHXldvVOttIybvaNfLEM.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.2",
+      "genres": [
+        "Animation",
+        "Drama"
+      ],
+      "description": "Kakeru Sorano, a quiet university freshman who avoids others, meets Koharu Fuyutsuki, a blind girl who faces the world with quiet brightness. When she says, “I want to see fireworks someday,” something in Kakeru shifts. As they grow closer through small moments and shared loneliness, he searches for a way to make her wish come true."
+    },
+    "ts": 1798535458903
+  },
+  "series|wan xiang zhi wang|2027": {
+    "meta": null,
+    "ts": 1798535458945
   }
 }
