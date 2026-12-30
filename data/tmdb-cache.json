@@ -9352,7 +9352,7 @@
   },
   "series|wu dong qiankun 7|2026": {
     "meta": null,
-    "ts": 1798045404519
+    "ts": 1798674621417
   },
   "series|haru no arashi to monster|": {
     "meta": null,
@@ -9440,7 +9440,7 @@
   },
   "series|yi nian yongheng 4|2026": {
     "meta": null,
-    "ts": 1798045403398
+    "ts": 1798674620938
   },
   "movie|paris ni saku toile|2026": {
     "meta": null,
@@ -10754,7 +10754,7 @@
   },
   "series|disney twisted wonderland the animation episode of savanaclaw|2027": {
     "meta": null,
-    "ts": 1798045403353
+    "ts": 1798674620782
   },
   "series|sirotan|2026": {
     "meta": {
@@ -10791,55 +10791,55 @@
   },
   "series|oriental martial academy|2026": {
     "meta": null,
-    "ts": 1798045403474
+    "ts": 1798674621108
   },
   "series|dongda gao wu xueyuan|2026": {
     "meta": null,
-    "ts": 1798045403500
+    "ts": 1798674621183
   },
   "series|aikatsu academy animation pvs|": {
     "meta": null,
-    "ts": 1798045403522
+    "ts": 1798674621324
   },
   "series|the guardian of daxia|2026": {
     "meta": null,
-    "ts": 1798045403555
+    "ts": 1798674621092
   },
   "series|dushi gu xian yi|2024": {
     "meta": null,
-    "ts": 1798045403572
+    "ts": 1798674621362
   },
   "series|duel masters lost danzai no shounen|2026": {
     "meta": null,
-    "ts": 1798045403586
+    "ts": 1798674621407
   },
   "series|ratio of forest|2010": {
     "meta": null,
-    "ts": 1798045403999
+    "ts": 1798674621429
   },
   "series|mori no ratio|2010": {
     "meta": null,
-    "ts": 1798045404065
+    "ts": 1798674621607
   },
   "series|da xia shou mu ren|2026": {
     "meta": null,
-    "ts": 1798045404352
+    "ts": 1798674621248
   },
   "series|pan no akachan tv|2026": {
     "meta": null,
-    "ts": 1798045404565
+    "ts": 1798674621782
   },
   "series|fate grand order fujimaru ritsuka wa wakaranai|2026": {
     "meta": null,
-    "ts": 1798045404577
+    "ts": 1798674621768
   },
   "series|nitian xie shen 2|2021": {
     "meta": null,
-    "ts": 1798045404578
+    "ts": 1798674621768
   },
   "series|wan jie du zun 3|2028": {
     "meta": null,
-    "ts": 1798045404586
+    "ts": 1798674621761
   },
   "series|tensei shitara ken deshita|": {
     "meta": null,
@@ -10847,7 +10847,7 @@
   },
   "series|spiritual realm walker|2026": {
     "meta": null,
-    "ts": 1798065501072
+    "ts": 1798674621761
   },
   "series|kikansha no mahou wa tokubetsu desu|": {
     "meta": null,
@@ -10889,7 +10889,7 @@
   },
   "series|lingjing xingzhe|2026": {
     "meta": null,
-    "ts": 1798065501261
+    "ts": 1798674621920
   },
   "tmdb-detail|tv|306120": {
     "detail": {
@@ -11522,5 +11522,24 @@
   "series|oshiri dandy the young|2026": {
     "meta": null,
     "ts": 1798638324133
+  },
+  "series|monogatari series off and monster season wazamonogatari karen ogre|2026": {
+    "meta": {
+      "id": "tt30971467",
+      "type": "series",
+      "name": "Monogatari Series: Off & Monster Season",
+      "poster": "https://image.tmdb.org/t/p/w500/6UEW1ioAGNWGqdoVR900XI3HpCe.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fe86uue0poUzzfEsNZpAs3CKtig.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "1.0",
+      "genres": [
+        "Comedy",
+        "Mystery",
+        "Animation",
+        "Drama"
+      ],
+      "description": "Koyomi Araragi spent his last year of high school helping girls in his town resolve various supernatural afflictions. But now Araragi has departed for university, leaving his friends to fend for themselves against new problems and curses that plague them. Yotsugi Ononoki, once a human corpse and now a living doll, takes residence in Araragi's home, keeping watch over his sister Tsukihi, a girl harboring a mystical secret of her own. As part of her duties, Yotsugi fills Araragi's vacated role as occult expert, assisting others in town with their issues."
+    },
+    "ts": 1798674621031
   }
 }
