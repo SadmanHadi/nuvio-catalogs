@@ -61,21 +61,6 @@
       "description": "When Beerus, the God of Destruction, awakens in search of a worthy rival, Goku and his friends face an epic battle to stop him from destroying Earth.\n\nRemastered and re-edited version of Dragon Ball Super."
     },
     {
-      "id": "tt13884052",
-      "type": "series",
-      "name": "The Detective Is Already Dead",
-      "poster": "https://image.tmdb.org/t/p/w500/8gCOlj0bXa2cQnXSl4wRX5tVIA0.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/aqETSDXdeYqcD1PPd2WBfeWtoct.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "5.7",
-      "genres": [
-        "Animation",
-        "Mystery",
-        "Drama"
-      ],
-      "description": "After thwarting a hijacking with beautiful, silver-haired detective Siesta, Kimihiko leads a life of globe-trotting and crime-solving—until Siesta dies. A year later, a new case will open old wounds as it threads murder, conspiracy, and his dead partner!"
-    },
-    {
       "id": "tt12853970",
       "type": "series",
       "name": "Crayon Shin-chan",
@@ -571,18 +556,6 @@
       "description": "From \"Big Bee\", a short, stocky, and mysterious creature, to \"Pisu-chan\", a silent fish hanging inside a convenience store, and an unreliable, clumsy raccoon dog - what kind of zany daily life will these quirky, endearing oddballs weave alongside humans? Step into a strangely addictive world with this new slice-of-life comedy short anime, guaranteed to make you chuckle and help you unwind."
     },
     {
-      "id": "tt37509404",
-      "type": "series",
-      "name": "Gekkan! Nanmono Anime",
-      "poster": "https://image.tmdb.org/t/p/w500/ba0MKdAiNoSTdWdK4RArvOoTCeH.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/dt45OGo8IyJBhRdjNXdrn0oCyzH.jpg",
-      "releaseInfo": "2025",
-      "genres": [
-        "Animation"
-      ],
-      "description": "A new short anime series based on the characters \"Nandemo Ikimono\" created by illustrator and character designer Yuri Yokomizo. The stories follow the lives of any and all things, from animals and plants to food and objects."
-    },
-    {
       "id": "tt36295071",
       "type": "series",
       "name": "PetitCure ~Precure Fairies~",
@@ -593,6 +566,18 @@
         "Animation"
       ],
       "description": "Get all Cure and Relaxed with PetitCure, Precure's first series featuring \"Little Friends.\""
+    },
+    {
+      "id": "tt37509404",
+      "type": "series",
+      "name": "Gekkan! Nanmono Anime",
+      "poster": "https://image.tmdb.org/t/p/w500/ba0MKdAiNoSTdWdK4RArvOoTCeH.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/dt45OGo8IyJBhRdjNXdrn0oCyzH.jpg",
+      "releaseInfo": "2025",
+      "genres": [
+        "Animation"
+      ],
+      "description": "A new short anime series based on the characters \"Nandemo Ikimono\" created by illustrator and character designer Yuri Yokomizo. The stories follow the lives of any and all things, from animals and plants to food and objects."
     }
   ]
 }
