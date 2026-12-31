@@ -11602,5 +11602,58 @@
       ]
     },
     "ts": 1798683189659
+  },
+  "tmdb-detail|tv|65950": {
+    "detail": {
+      "name": "Kiznaiver",
+      "poster_path": "/wk0zTNzmB8L2cR1lkvDMMFGAqvJ.jpg",
+      "backdrop_path": "/wosCqZNuCSP7MnNRJOy665yXs4Z.jpg",
+      "releaseInfo": "2016",
+      "imdbRating": "7.6",
+      "genres": [
+        "Sci-Fi & Fantasy",
+        "Animation",
+        "Drama"
+      ],
+      "description": "The anime's setting is a fictional Japanese city named Sugomori City. One day, Noriko Sonosaki tells her classmate Katsuhira Agata, \"You have been selected to be a Kiznaiver.\" The Kizuna System, which allows Katsuhira to share his wounds, connects him to the classmates whose lives and personalities completely differ from his. The Kizuna System is an incomplete system for the implementation of world peace that connects people through wounds. All those who are connected to this system are called Kiznaivers. When one Kiznaiver is wounded, the system divides and transmits the wound among the other Kiznaivers. Sugomori City is built on reclaimed land, but as the years go by, the city's population is decreasing. The story is set in this town where Katsuhira and the others live."
+    },
+    "ts": 1798718254559
+  },
+  "tmdb-detail|tv|86031": {
+    "detail": {
+      "name": "Dr. STONE",
+      "poster_path": "/xbZQ3fDl0y5mt0ARwfeyrgQ4JTw.jpg",
+      "backdrop_path": "/lN13BPAEnc5iXmoxxBQHOZ1ScfZ.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "8.5",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Comedy",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "One fateful day, all of humanity was petrified by a blinding flash of light. After several millennia, high schooler Taiju awakens and finds himself lost in a world of statues. However, he’s not alone! His science-loving friend Senku’s been up and running for a few months and he's got a grand plan in mind—to kickstart civilization with the power of science!"
+    },
+    "ts": 1798718254652
+  },
+  "series|mera death shinigami to boku no ijou na koi|2027": {
+    "meta": null,
+    "ts": 1798718254654
+  },
+  "tmdb-detail|tv|336994": {
+    "detail": {
+      "name": "The Final-Boss Prince Is Somehow Obsessed with the Chubby Villainess: Reincarnated Me",
+      "poster_path": "/cViUtyMI9ZwncPh8ka9FeiJGDui.jpg",
+      "backdrop_path": "/lgE8ykQ1Tl0abDbID1jHrZo4IKn.jpg",
+      "releaseInfo": "2027",
+      "imdbRating": "",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "After dying of an illness, a young woman is reincarnated as Celine! Except Celine is the spoiled, overweight, and unpopular villainess of a novel, destined to die at the prince's hands. Determined to escape her fate, she vows to change her ways and live in peace. But just as things start looking up, the prince takes an unexpected interest in her. Will she get the peaceful life she longs for?"
+    },
+    "ts": 1798718254746
   }
 }
