@@ -10923,11 +10923,11 @@
   },
   "series|warriors brisk in snow|2027": {
     "meta": null,
-    "ts": 1798118537881
+    "ts": 1798746192072
   },
   "series|xue zhong han dao x ng|2027": {
     "meta": null,
-    "ts": 1798118538039
+    "ts": 1798746192216
   },
   "series|shimajiro a wonderful adventure|2012": {
     "meta": null,
@@ -11655,5 +11655,36 @@
       "description": "After dying of an illness, a young woman is reincarnated as Celine! Except Celine is the spoiled, overweight, and unpopular villainess of a novel, destined to die at the prince's hands. Determined to escape her fate, she vows to change her ways and live in peace. But just as things start looking up, the prince takes an unexpected interest in her. Will she get the peaceful life she longs for?"
     },
     "ts": 1798718254746
+  },
+  "tmdb-detail|tv|298802": {
+    "detail": {
+      "name": "Bride of the Barrier Master",
+      "poster_path": "/gCVGvgih6DijcPwnViVPhoBi9xV.jpg",
+      "backdrop_path": "/ysml9oh1Xm1V9OVF1Fnni2o7H20.jpg",
+      "releaseInfo": "2027",
+      "imdbRating": "",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Longing for a peaceful life, Hana hides her newly awakened powers. But will a contract marriage with the head of the main family blow her cover? Who is Saku Ichinomiya, and why does he want her as his bride?"
+    },
+    "ts": 1798746191915
+  },
+  "tmdb-detail|tv|309176": {
+    "detail": {
+      "name": "Are You a Jirai Girl, Chihara-san?",
+      "poster_path": "/h6FibxKUyw0S89uDWwLGJ592Yop.jpg",
+      "backdrop_path": "/dRP8mPVZry3O0j9gbL3jKAQ8LSW.jpg",
+      "releaseInfo": "2027",
+      "imdbRating": "",
+      "genres": [
+        "Animation",
+        "Comedy"
+      ],
+      "description": "Mai Chihara has quite the reputation around school, but her classmate Kuroki will quickly learn about her sweeter side."
+    },
+    "ts": 1798746191917
   }
 }
