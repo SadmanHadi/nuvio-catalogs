@@ -7733,8 +7733,22 @@
     "ts": 1796003609926
   },
   "movie|date a live f last date|2027": {
-    "meta": null,
-    "ts": 1798065501069
+    "meta": {
+      "id": "tt53578873",
+      "type": "movie",
+      "name": "Date A Live F Last Date",
+      "poster": "https://image.tmdb.org/t/p/w500/39c5MC9toPBa5WEkGvMiwLCm1He.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/6dCNAjtGZ7PMPUQwAO5HwMCpqek.jpg",
+      "releaseInfo": "2027",
+      "genres": [
+        "Animation",
+        "Action",
+        "Fantasy",
+        "Romance"
+      ],
+      "description": "Shido Itsuka and the Spirits finally achieve peaceful coexistence with humanity, but their newfound happiness is threatened when the all-knowing angel Raziel reveals an unexpected truth about their world. Shido and Tohka face the final chapter of their story."
+    },
+    "ts": 1798683189618
   },
   "movie|berserk the golden age arc ii the battle for doldrey|2012": {
     "meta": {
@@ -11541,5 +11555,52 @@
       "description": "Koyomi Araragi spent his last year of high school helping girls in his town resolve various supernatural afflictions. But now Araragi has departed for university, leaving his friends to fend for themselves against new problems and curses that plague them. Yotsugi Ononoki, once a human corpse and now a living doll, takes residence in Araragi's home, keeping watch over his sister Tsukihi, a girl harboring a mystical secret of her own. As part of her duties, Yotsugi fills Araragi's vacated role as occult expert, assisting others in town with their issues."
     },
     "ts": 1798674621031
+  },
+  "tmdb-detail|tv|334591": {
+    "detail": {
+      "name": "SSS-Class Revival Hunter",
+      "poster_path": "/c8HdaNHiFp0er0qqum90eLeX4lU.jpg",
+      "backdrop_path": "/1cJI7A9ikkoW67xdSR1XDgScJzo.jpg",
+      "releaseInfo": "2027",
+      "imdbRating": "",
+      "genres": [
+        "Action & Adventure",
+        "Animation"
+      ],
+      "description": "A mysterious tower crawling with monsters has suddenly appeared, drawing Hunters willing to risk their lives for glory and riches. Kim Gongja, a weak F-rank Hunter, spends his days envying the Flame Emperor who reigns as the top Hunter. But his chance at greatness finally arrives when he joins forces with the Sword Emperor and gains a rare S-rank skill, with one catch: he must die to activate it."
+    },
+    "ts": 1798683189494
+  },
+  "tmdb-detail|tv|245842": {
+    "detail": {
+      "name": "Wistoria: Wand and Sword",
+      "poster_path": "/5n0IZQA9MiXn5JBKZibtNhhFSAZ.jpg",
+      "backdrop_path": "/n4VljCX22hbw3RwfxaY8FX8eLzN.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "8.0",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "In a world where magic reigns, Will Serfort can’t cast a spell. Though hardworking, Will’s classmates think less of him for it. However, he has a secret strength: his sword. Can Will defy expectations with muscle over magic and blade over wand? Find out in this epic sword-and-sorcery adventure!"
+    },
+    "ts": 1798683189500
+  },
+  "series|star gate|2027": {
+    "meta": {
+      "id": "tt53629278",
+      "type": "series",
+      "name": "Star Gate",
+      "poster": "https://image.tmdb.org/t/p/w500/97tOjpYL2gyx3aOn3RbzeCYy4He.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3HH4S35j6R2OmYAN3rWVBCdg9ov.jpg",
+      "releaseInfo": "2026",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
+      ]
+    },
+    "ts": 1798683189659
   }
 }

@@ -554,6 +554,20 @@
       "description": "Today as well, Shirotan is feeling positive! Whether it's a day when you find yourself overthinking or trying a little too hard, Shirotan's soft and gentle words are here to encourage everyone. With friends like Rakkoinu, Shell, and Ramune gathering together, it's the start of a fun adventure that gently unwinds everyone's hearts."
     },
     {
+      "id": "tt53629278",
+      "type": "series",
+      "name": "Star Gate",
+      "poster": "https://image.tmdb.org/t/p/w500/97tOjpYL2gyx3aOn3RbzeCYy4He.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3HH4S35j6R2OmYAN3rWVBCdg9ov.jpg",
+      "releaseInfo": "2026",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Investigating his friend's death, Li Hao learns he's the next target and teams up with a master to fight back."
+    },
+    {
       "id": "tt51405947",
       "type": "series",
       "name": "YU-SANCHi! from YU-HACHi",
