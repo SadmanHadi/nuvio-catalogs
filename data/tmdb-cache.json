@@ -11755,5 +11755,39 @@
       "description": "When an astronaut leaves Earth for Mars, the vast infinite space divides star-crossed lovers in this animated romance that crosses the cosmos."
     },
     "ts": 1798795389743
+  },
+  "series|shin oishinbo|2027": {
+    "meta": {
+      "id": "tt46751870",
+      "type": "series",
+      "name": "Shin Oishinbo",
+      "poster": "https://image.tmdb.org/t/p/w500/27Jk3tV05o0uZMQ3N8ACURx5Ore.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ximYmazKm5qyywafYvu7oaBrDKq.jpg",
+      "releaseInfo": "2027",
+      "genres": [
+        "Animation",
+        "Drama"
+      ]
+    },
+    "ts": 1798826249256
+  },
+  "series|lord of mysteries|2027": {
+    "meta": {
+      "id": "tt28618556",
+      "type": "series",
+      "name": "Lord of Mysteries",
+      "poster": "https://image.tmdb.org/t/p/w500/c8fHePq3yTn3WvZd4hupkHwsjm5.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/AdWWrcYKNXlpeWNJlmK4HCJ6Dj9.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "8.6",
+      "genres": [
+        "Animation",
+        "Mystery",
+        "Sci-Fi & Fantasy",
+        "Action & Adventure"
+      ],
+      "description": "In a Victorian world of steam, dreadnoughts, and occult horrors, Zhou Mingrui awakens as Klein Moretti. He walks a razor’s edge between light and darkness, entangled with warring Churches. This is the legend of unlimited potential…and unspeakable danger."
+    },
+    "ts": 1798826249260
   }
 }
