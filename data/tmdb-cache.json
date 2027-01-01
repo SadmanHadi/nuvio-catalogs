@@ -9069,11 +9069,11 @@
   },
   "series|rakshasa street 5|2027": {
     "meta": null,
-    "ts": 1798175431425
+    "ts": 1798795389742
   },
   "series|zhen hun jie 5|2027": {
     "meta": null,
-    "ts": 1798175431593
+    "ts": 1798795389775
   },
   "series|chiichai maou sama|2022": {
     "meta": null,
@@ -9438,7 +9438,7 @@
   },
   "movie|kimi to hanabi to yakusoku to|2026": {
     "meta": null,
-    "ts": 1798175431354
+    "ts": 1798795389760
   },
   "series|sekai monoshiri ryouko|1971": {
     "meta": null,
@@ -9674,7 +9674,7 @@
   },
   "movie|kimetsu no yaiba mugenjou hen movie 3|": {
     "meta": null,
-    "ts": 1797533452383
+    "ts": 1798795389759
   },
   "series|diyi xulie 2|2027": {
     "meta": null,
@@ -11719,5 +11719,41 @@
       "description": "Investigating his friend's death, Li Hao learns he's the next target and teams up with a master to fight back."
     },
     "ts": 1798766023952
+  },
+  "tmdb-detail|tv|46195": {
+    "detail": {
+      "name": "MONOGATARI Series",
+      "poster_path": "/zCEjjb1NH3LLsWeZx47wOeqkezf.jpg",
+      "backdrop_path": "/4GHrNIqfM12P7YeIrsUqYbv3dy9.jpg",
+      "releaseInfo": "2009",
+      "imdbRating": "8.1",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Drama",
+        "Mystery"
+      ],
+      "description": "Koyomi Araragi, a high school student, finds himself constantly encountering girls afflicted by supernatural \"oddities.\" He dedicates himself to helping them, often with the aid of the eccentric specialist Meme Oshino. Each arc talks about a different girl's unique struggle and the mysterious cause of their affliction. The series explores themes of adolescence, personal growth, and the complexities of human relationships. It's known for its witty dialogue, stylistic animation, and unique narrative structure."
+    },
+    "ts": 1798795389729
+  },
+  "movie|lost in starlight|2025": {
+    "meta": {
+      "id": "tt28664733",
+      "type": "movie",
+      "name": "Lost in Starlight",
+      "poster": "https://image.tmdb.org/t/p/w500/dXlUIfwejWa9YvugU9V773dUASY.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/drSJ0HVuSNFMPq5VzAEHk37BiEC.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.4",
+      "genres": [
+        "Animation",
+        "Romance",
+        "Science Fiction",
+        "Drama"
+      ],
+      "description": "When an astronaut leaves Earth for Mars, the vast infinite space divides star-crossed lovers in this animated romance that crosses the cosmos."
+    },
+    "ts": 1798795389743
   }
 }

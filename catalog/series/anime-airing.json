@@ -90,6 +90,21 @@
       "description": "Yuma Ashihara was set to enjoy a test session of Actual Magic (AM)—the world's first fulldive VRMMO-RPG—together with his classmates Sawa Ashihara, Kenji Kondo, and Minagi Sano. The plan was simple: defeat the boss as a party of four, log out, and finish the test play safely — or at least, that's how it was supposed to go."
     },
     {
+      "id": "tt48276204",
+      "type": "series",
+      "name": "The Reincarnated Elf Left on a Journey to Master His Magic and with His Extra Lifespan Became a Living Legend",
+      "poster": "https://image.tmdb.org/t/p/w500/ihAYPRXRfIrK9x5McdssJM4NhFh.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/m0aZswbptBViHwn5a76IcGj5ylj.jpg",
+      "releaseInfo": "2027",
+      "imdbRating": "7.1",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "After his ordinary life is cut short, Liese is reborn as an elf with a 1,000-year lifespan. Determined to make every minute count, he sets out on a journey of heroic feats, chance encounters, inevitable goodbyes, and a reunion with a girl he once saved. Mastering magic along the way, Liese begins to shape an everlasting legacy."
+    },
+    {
       "id": "tt26997679",
       "type": "series",
       "name": "Chiikawa",
@@ -137,19 +152,20 @@
       "description": "Confronted with a grave sin committed by his own soul... Fuuta Okeya is a middle school student who can see spirits. His life is turned upside down when he meets Kouko Ishigami, a mysterious transfer student. Kouko reveals that the two share a fateful connection stretching back to their previous lives. Why is Kouko after his life? And why must he fight her? Determined to uncover the truth, Fuuta embarks on an extraordinary journey through his past lives, traveling across time and space—from the distant ancient past to the far future. When all the secrets are finally revealed, will their intertwined destinies lead to destruction... or salvation?"
     },
     {
-      "id": "tt48276204",
+      "id": "tt43691488",
       "type": "series",
-      "name": "The Reincarnated Elf Left on a Journey to Master His Magic and with His Extra Lifespan Became a Living Legend",
-      "poster": "https://image.tmdb.org/t/p/w500/ihAYPRXRfIrK9x5McdssJM4NhFh.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/m0aZswbptBViHwn5a76IcGj5ylj.jpg",
+      "name": "The Fledgling Demon Lord's Starter Shop",
+      "poster": "https://image.tmdb.org/t/p/w500/7eniNBOYZSJC7JvRngPAA7UncZr.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kOmxn69u5O7OvneReS5iSG8yrTb.jpg",
       "releaseInfo": "2027",
-      "imdbRating": "7.1",
+      "imdbRating": "7.0",
       "genres": [
         "Animation",
+        "Comedy",
         "Action & Adventure",
         "Sci-Fi & Fantasy"
       ],
-      "description": "After his ordinary life is cut short, Liese is reborn as an elf with a 1,000-year lifespan. Determined to make every minute count, he sets out on a journey of heroic feats, chance encounters, inevitable goodbyes, and a reunion with a girl he once saved. Mastering magic along the way, Liese begins to shape an everlasting legacy."
+      "description": "Ten years after the hero's victory over the demon lord, the once-bustling village of Beginnerville has fallen quiet. Villager works to keep The Nest, his late father's legendary item shop, afloat by picking up odd jobs. Then one day a mysterious girl with golden eyes appears before Villager, kicking off a dramatic new chapter in his otherwise ordinary life!"
     },
     {
       "id": "tt44757191",
@@ -200,6 +216,21 @@
       "description": "Robotic cat Doraemon is sent back in time from the 22nd century to protect 10-year-old Noby, a lazy and uncoordinated boy who is destined to have a tragic future. Doraemon can create secret gadgets from a pocket on his stomach, but they usually cause more bad than good because of Noby's propensity to misuse them."
     },
     {
+      "id": "tt43691315",
+      "type": "series",
+      "name": "From Far Away",
+      "poster": "https://image.tmdb.org/t/p/w500/rHI61poyqC6GF0HRurV6Hq12K81.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/inwM4LXqXYYauU1eJkfJ6uDkV11.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.5",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Noriko is an ordinary high school student, until an explosion pulls her into a world of magic where no one speaks her language. Completely lost, Noriko is rescued by Izark, a shunned swordsman determined to kill the Awakening: a prophesied figure said to control the Sky Demon. As Izark and Noriko bond, he realizes she may be the very person he’s hunting."
+    },
+    {
       "id": "tt39047437",
       "type": "series",
       "name": "Star Detective Precure!",
@@ -217,21 +248,6 @@
       "description": "On her 14th birthday, Anna Akechi meets a magical fairy and suddenly time-slips from 2027 to 1999! There, she befriends Mikuru, a spirited girl who dreams of becoming a detective. When mysterious thefts stir rumors of the Phantom Thieves, the two transform into Detective Precure, using courage, deduction, and friendship to solve cases and uncover the secret of Anna's journey through time."
     },
     {
-      "id": "tt43691315",
-      "type": "series",
-      "name": "From Far Away",
-      "poster": "https://image.tmdb.org/t/p/w500/rHI61poyqC6GF0HRurV6Hq12K81.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/inwM4LXqXYYauU1eJkfJ6uDkV11.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.5",
-      "genres": [
-        "Animation",
-        "Action & Adventure",
-        "Sci-Fi & Fantasy"
-      ],
-      "description": "Noriko is an ordinary high school student, until an explosion pulls her into a world of magic where no one speaks her language. Completely lost, Noriko is rescued by Izark, a shunned swordsman determined to kill the Awakening: a prophesied figure said to control the Sky Demon. As Izark and Noriko bond, he realizes she may be the very person he’s hunting."
-    },
-    {
       "id": "tt27432264",
       "type": "series",
       "name": "Renegade Immortal",
@@ -245,21 +261,6 @@
         "Action & Adventure"
       ],
       "description": "It tells the story of Wang Lin, an ordinary young man in the countryside, who is moved by his heart and cultivates against immortality. His pursuit is not only for longevity, but also for getting rid of the ants behind it. He firmly believed in human beings and entered the path of cultivation with mediocre qualifications. After experiencing ups and downs, with his wise mind, he gradually reached the pinnacle and became famous in the cultivation world with his own strength."
-    },
-    {
-      "id": "tt43691488",
-      "type": "series",
-      "name": "The Fledgling Demon Lord's Starter Shop",
-      "poster": "https://image.tmdb.org/t/p/w500/7eniNBOYZSJC7JvRngPAA7UncZr.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/kOmxn69u5O7OvneReS5iSG8yrTb.jpg",
-      "releaseInfo": "2027",
-      "genres": [
-        "Animation",
-        "Comedy",
-        "Action & Adventure",
-        "Sci-Fi & Fantasy"
-      ],
-      "description": "Ten years after the hero's victory over the demon lord, the once-bustling village of Beginnerville has fallen quiet. Villager works to keep The Nest, his late father's legendary item shop, afloat by picking up odd jobs. Then one day a mysterious girl with golden eyes appears before Villager, kicking off a dramatic new chapter in his otherwise ordinary life!"
     },
     {
       "id": "tt28306749",
@@ -368,20 +369,6 @@
       "description": "Rantarō, Shinbei and Kirimaru are ninja  apprentices in the Ninja Gakuen, where first grade ones are called  \"Nintamas\". They must learn  everything a ninja must know, but as for our heroes, money, food or  playing are more interesting. The series show the everyday adventures of  our heroes."
     },
     {
-      "id": "tt27617390",
-      "type": "series",
-      "name": "Shrouding the Heavens",
-      "poster": "https://image.tmdb.org/t/p/w500/6hGuisAsxzkOS8ssp9xPKE2q7kZ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/civ57cXR6M6xJyRH3o1UjQays5u.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "8.8",
-      "genres": [
-        "Animation",
-        "Action & Adventure"
-      ],
-      "description": "The story took the nine dragons and the coffin as an introduction and brought out a huge world of primeval ages. Climbing the sky road, and singing songs, to see how Ye Fan shrouding the heavens."
-    },
-    {
       "id": "tt45373165",
       "type": "series",
       "name": "KERORO☆",
@@ -396,6 +383,20 @@
         "Sci-Fi & Fantasy"
       ],
       "description": "Sergeant Keroro lands on Earth with one mission: conquer it! But after he's captured by middle schooler Fuyuki and his older sister, Natsumi, he's stuck living with the Hinata family instead. As Keroro plots world domination and befriends Fuyuki, his grand invasion takes an unexpected turn, launching him into a hilarious new life and adventure on Earth!"
+    },
+    {
+      "id": "tt27617390",
+      "type": "series",
+      "name": "Shrouding the Heavens",
+      "poster": "https://image.tmdb.org/t/p/w500/6hGuisAsxzkOS8ssp9xPKE2q7kZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/civ57cXR6M6xJyRH3o1UjQays5u.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "8.8",
+      "genres": [
+        "Animation",
+        "Action & Adventure"
+      ],
+      "description": "The story took the nine dragons and the coffin as an introduction and brought out a huge world of primeval ages. Climbing the sky road, and singing songs, to see how Ye Fan shrouding the heavens."
     },
     {
       "id": "tt17050076",
