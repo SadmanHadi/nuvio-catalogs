@@ -6071,7 +6071,7 @@
   },
   "movie|bocchi the rock hoshi no ashiato|": {
     "meta": null,
-    "ts": 1798088808408
+    "ts": 1798766023933
   },
   "series|steel ball run jojos bizarre adventure 2nd 3rd stage|2026": {
     "meta": null,
@@ -7854,7 +7854,7 @@
   },
   "movie|kaijuu 8 gou kanketsu hen|": {
     "meta": null,
-    "ts": 1798141715381
+    "ts": 1798766023951
   },
   "tmdb-detail|tv|82739": {
     "detail": {
@@ -9652,7 +9652,7 @@
   },
   "series|the first order 2|2027": {
     "meta": null,
-    "ts": 1798141715454
+    "ts": 1798766023958
   },
   "movie|mononoke the movie chapter ii the ashes of rage|2025": {
     "meta": {
@@ -9678,7 +9678,7 @@
   },
   "series|diyi xulie 2|2027": {
     "meta": null,
-    "ts": 1798141715610
+    "ts": 1798766024004
   },
   "tmdb-detail|tv|37305": {
     "detail": {
@@ -10931,7 +10931,7 @@
   },
   "series|shimajiro a wonderful adventure|2012": {
     "meta": null,
-    "ts": 1798141715456
+    "ts": 1798766023953
   },
   "series|fall in love you false angels|2027": {
     "meta": {
@@ -10949,23 +10949,23 @@
   },
   "series|shimajirou no wow|2012": {
     "meta": null,
-    "ts": 1798141715630
+    "ts": 1798766023986
   },
   "series|solved with a bang koyori chan|2023": {
     "meta": null,
-    "ts": 1798141715781
+    "ts": 1798766023956
   },
   "series|noripro anime|2022": {
     "meta": null,
-    "ts": 1798141715793
+    "ts": 1798766023954
   },
   "series|yao shen ji 10|2026": {
     "meta": null,
-    "ts": 1798141715794
+    "ts": 1798766024107
   },
   "series|nandemo bakukai koyori chan|2023": {
     "meta": null,
-    "ts": 1798141715937
+    "ts": 1798766024075
   },
   "tmdb-detail|tv|42253": {
     "detail": {
@@ -11686,5 +11686,38 @@
       "description": "Mai Chihara has quite the reputation around school, but her classmate Kuroki will quickly learn about her sweeter side."
     },
     "ts": 1798746191917
+  },
+  "tmdb-detail|tv|284563": {
+    "detail": {
+      "name": "The Kept Man of the Princess Knight",
+      "poster_path": "/6fviWAGKj6rRtmoF94P5nSO4egv.jpg",
+      "backdrop_path": "/3HsBU41bYtUCG0yMpb9x5UvN5rx.jpg",
+      "releaseInfo": "2027",
+      "imdbRating": "",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "In Gray Neighbor, Arwin fights through a lawless city and its vast dungeon to reclaim her homeland. Known as the Crimson Princess Knight, she stands worlds apart from Matthew, the kept man who lives off her wealth and wastes his days on booze and women. But their strange bond conceals a secret. Will it lead them towards a brighter future, or drag them toward tragedy?"
+    },
+    "ts": 1798766023942
+  },
+  "series|star gate|": {
+    "meta": {
+      "id": "tt53629278",
+      "type": "series",
+      "name": "Star Gate",
+      "poster": "https://image.tmdb.org/t/p/w500/97tOjpYL2gyx3aOn3RbzeCYy4He.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3HH4S35j6R2OmYAN3rWVBCdg9ov.jpg",
+      "releaseInfo": "2026",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Investigating his friend's death, Li Hao learns he's the next target and teams up with a master to fight back."
+    },
+    "ts": 1798766023952
   }
 }
