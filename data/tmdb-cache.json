@@ -7439,7 +7439,7 @@
   },
   "series|umayuru full gate|2026": {
     "meta": null,
-    "ts": 1798242212090
+    "ts": 1798866281985
   },
   "tmdb-detail|tv|114410": {
     "detail": {
@@ -11091,11 +11091,11 @@
   },
   "series|delivery kitten unyan 2026|2026": {
     "meta": null,
-    "ts": 1798242212131
+    "ts": 1798866282047
   },
   "series|koneko no haitatsuin uunyan 2026|2026": {
     "meta": null,
-    "ts": 1798242212180
+    "ts": 1798866282108
   },
   "tmdb-detail|tv|62745": {
     "detail": {
@@ -11789,5 +11789,9 @@
       "description": "In a Victorian world of steam, dreadnoughts, and occult horrors, Zhou Mingrui awakens as Klein Moretti. He walks a razor’s edge between light and darkness, entangled with warring Churches. This is the legend of unlimited potential…and unspeakable danger."
     },
     "ts": 1798826249260
+  },
+  "series|histori|2027": {
+    "meta": null,
+    "ts": 1798866281943
   }
 }
