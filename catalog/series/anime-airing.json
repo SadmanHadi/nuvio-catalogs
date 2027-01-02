@@ -96,13 +96,28 @@
       "poster": "https://image.tmdb.org/t/p/w500/ihAYPRXRfIrK9x5McdssJM4NhFh.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/m0aZswbptBViHwn5a76IcGj5ylj.jpg",
       "releaseInfo": "2027",
-      "imdbRating": "7.1",
+      "imdbRating": "7.0",
       "genres": [
         "Animation",
         "Action & Adventure",
         "Sci-Fi & Fantasy"
       ],
       "description": "After his ordinary life is cut short, Liese is reborn as an elf with a 1,000-year lifespan. Determined to make every minute count, he sets out on a journey of heroic feats, chance encounters, inevitable goodbyes, and a reunion with a girl he once saved. Mastering magic along the way, Liese begins to shape an everlasting legacy."
+    },
+    {
+      "id": "tt50591156",
+      "type": "series",
+      "name": "Spirit Circle",
+      "poster": "https://image.tmdb.org/t/p/w500/4xzrAtYo1RJtQFum3j8fnbfeHtX.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/m5ykdDgBrquQmK4QsR72D4yrI5I.jpg",
+      "releaseInfo": "2026",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Comedy",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Confronted with a grave sin committed by his own soul... Fuuta Okeya is a middle school student who can see spirits. His life is turned upside down when he meets Kouko Ishigami, a mysterious transfer student. Kouko reveals that the two share a fateful connection stretching back to their previous lives. Why is Kouko after his life? And why must he fight her? Determined to uncover the truth, Fuuta embarks on an extraordinary journey through his past lives, traveling across time and space—from the distant ancient past to the far future. When all the secrets are finally revealed, will their intertwined destinies lead to destruction... or salvation?"
     },
     {
       "id": "tt26997679",
@@ -137,28 +152,13 @@
       "description": "A school trip to Tokyo Tower turns into a battle for another world when Hikaru, Umi, and Fuu are summoned to Cefiro! With Princess Emeraude captured, the magical world teeters on the brink of collapse. To save her, the three girls must awaken their powers, become the Legendary Magic Knights, and face deadly enemies before Cefiro is lost forever!"
     },
     {
-      "id": "tt50591156",
-      "type": "series",
-      "name": "Spirit Circle",
-      "poster": "https://image.tmdb.org/t/p/w500/4xzrAtYo1RJtQFum3j8fnbfeHtX.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/m5ykdDgBrquQmK4QsR72D4yrI5I.jpg",
-      "releaseInfo": "2026",
-      "genres": [
-        "Animation",
-        "Drama",
-        "Comedy",
-        "Sci-Fi & Fantasy"
-      ],
-      "description": "Confronted with a grave sin committed by his own soul... Fuuta Okeya is a middle school student who can see spirits. His life is turned upside down when he meets Kouko Ishigami, a mysterious transfer student. Kouko reveals that the two share a fateful connection stretching back to their previous lives. Why is Kouko after his life? And why must he fight her? Determined to uncover the truth, Fuuta embarks on an extraordinary journey through his past lives, traveling across time and space—from the distant ancient past to the far future. When all the secrets are finally revealed, will their intertwined destinies lead to destruction... or salvation?"
-    },
-    {
       "id": "tt43691488",
       "type": "series",
       "name": "The Fledgling Demon Lord's Starter Shop",
       "poster": "https://image.tmdb.org/t/p/w500/7eniNBOYZSJC7JvRngPAA7UncZr.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/kOmxn69u5O7OvneReS5iSG8yrTb.jpg",
       "releaseInfo": "2027",
-      "imdbRating": "7.0",
+      "imdbRating": "6.9",
       "genres": [
         "Animation",
         "Comedy",
@@ -166,6 +166,21 @@
         "Sci-Fi & Fantasy"
       ],
       "description": "Ten years after the hero's victory over the demon lord, the once-bustling village of Beginnerville has fallen quiet. Villager works to keep The Nest, his late father's legendary item shop, afloat by picking up odd jobs. Then one day a mysterious girl with golden eyes appears before Villager, kicking off a dramatic new chapter in his otherwise ordinary life!"
+    },
+    {
+      "id": "tt48281893",
+      "type": "series",
+      "name": "The Final-Boss Prince Is Somehow Obsessed with the Chubby Villainess: Reincarnated Me",
+      "poster": "https://image.tmdb.org/t/p/w500/cViUtyMI9ZwncPh8ka9FeiJGDui.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lgE8ykQ1Tl0abDbID1jHrZo4IKn.jpg",
+      "releaseInfo": "2027",
+      "imdbRating": "6.6",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "After dying of an illness, a young woman is reincarnated as Celine! Except Celine is the spoiled, overweight, and unpopular villainess of a novel, destined to die at the prince's hands. Determined to escape her fate, she vows to change her ways and live in peace. But just as things start looking up, the prince takes an unexpected interest in her. Will she get the peaceful life she longs for?"
     },
     {
       "id": "tt44757191",
@@ -263,20 +278,6 @@
       "description": "It tells the story of Wang Lin, an ordinary young man in the countryside, who is moved by his heart and cultivates against immortality. His pursuit is not only for longevity, but also for getting rid of the ants behind it. He firmly believed in human beings and entered the path of cultivation with mediocre qualifications. After experiencing ups and downs, with his wise mind, he gradually reached the pinnacle and became famous in the cultivation world with his own strength."
     },
     {
-      "id": "tt48281893",
-      "type": "series",
-      "name": "The Final-Boss Prince Is Somehow Obsessed with the Chubby Villainess: Reincarnated Me",
-      "poster": "https://image.tmdb.org/t/p/w500/cViUtyMI9ZwncPh8ka9FeiJGDui.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/lgE8ykQ1Tl0abDbID1jHrZo4IKn.jpg",
-      "releaseInfo": "2027",
-      "genres": [
-        "Animation",
-        "Comedy",
-        "Sci-Fi & Fantasy"
-      ],
-      "description": "After dying of an illness, a young woman is reincarnated as Celine! Except Celine is the spoiled, overweight, and unpopular villainess of a novel, destined to die at the prince's hands. Determined to escape her fate, she vows to change her ways and live in peace. But just as things start looking up, the prince takes an unexpected interest in her. Will she get the peaceful life she longs for?"
-    },
-    {
       "id": "tt28306749",
       "type": "series",
       "name": "Disney Twisted-Wonderland: The Animation",
@@ -307,6 +308,20 @@
         "Kids"
       ],
       "description": "Beginner blader Robin Kazami joins up with influencer Multi Nana-iro and former champion Jaxon Cross to form this unlikely trio - ready to climb to the top of The X and win the title of champion blader!"
+    },
+    {
+      "id": "tt41278620",
+      "type": "series",
+      "name": "The Cat and the Dragon",
+      "poster": "https://image.tmdb.org/t/p/w500/yZ116ytKSsar7EaeDMWyDBbaUQH.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/u02TXrpVxJXxbh9odWbrqbymPKC.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.1",
+      "genres": [
+        "Animation",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "An orphan since hatched, a lone dragon named “Uncle Wings” is taken in by a family of magic-wielding cats and raised as one of their own. As Uncle Wings grows, he becomes the cats’ protector, determined to keep them safe from humans. But as he watches the cats connect with humans using their magic, Uncle Wings slowly starts to warm up to humans in this heartfelt, bittersweet tale."
     },
     {
       "id": "tt36270045",
@@ -527,22 +542,6 @@
       "description": "Konomi Inori, who had just moved to Onegai Town, is a first-year middle school student who absolutely loves singing and dancing to AiPri! While praying to the goddess statue in the plaza, she happens to run into the popular AiPri idol Aoi Yumemiya and the stuffed animal plushie Fortu.\n\nAoi is searching for an AiPri who can grant Fouchuu's wishes. By that, opening the special Mirror Pact given by Aoi... Inori, makes her her long-awaited AiPri debut!\n\nAlthough Aoi and Fortu felt destiny in their encounter with Inori... What kind of encounters await them in AiPri from now on?"
     },
     {
-      "id": "tt0283783",
-      "type": "series",
-      "name": "Prince Mackaroo",
-      "poster": "https://image.tmdb.org/t/p/w500/a7x5iWtEVO5BkDFeCP0jrrxuOzY.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bi004Z6Ie4yP7SgzrEJ0Grfb7Vb.jpg",
-      "releaseInfo": "1998",
-      "imdbRating": "6.6",
-      "genres": [
-        "Animation",
-        "Comedy",
-        "Sci-Fi & Fantasy",
-        "Kids"
-      ],
-      "description": "Prince Mackaroo, known in Japan as Ojarumaru, is a Japanese manga series created by Rin Inumaru and published by Shogakukan and serialized in Ciao in 1993. The manga was republished by Shueisha and re-serialized in Saikyo Jump in 2011. It was adapted as an ongoing anime series produced by Gallop and broadcast on NHK beginning in October 1998. As of today, The show has become the second longest-running anime on NHK next to Nintama Rantaro."
-    },
-    {
       "id": "tt46751870",
       "type": "series",
       "name": "Shin Oishinbo",
@@ -568,6 +567,22 @@
         "Sci-Fi & Fantasy"
       ],
       "description": "Investigating his friend's death, Li Hao learns he's the next target and teams up with a master to fight back."
+    },
+    {
+      "id": "tt0283783",
+      "type": "series",
+      "name": "Prince Mackaroo",
+      "poster": "https://image.tmdb.org/t/p/w500/a7x5iWtEVO5BkDFeCP0jrrxuOzY.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bi004Z6Ie4yP7SgzrEJ0Grfb7Vb.jpg",
+      "releaseInfo": "1998",
+      "imdbRating": "6.6",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Sci-Fi & Fantasy",
+        "Kids"
+      ],
+      "description": "Prince Mackaroo, known in Japan as Ojarumaru, is a Japanese manga series created by Rin Inumaru and published by Shogakukan and serialized in Ciao in 1993. The manga was republished by Shueisha and re-serialized in Saikyo Jump in 2011. It was adapted as an ongoing anime series produced by Gallop and broadcast on NHK beginning in October 1998. As of today, The show has become the second longest-running anime on NHK next to Nintama Rantaro."
     },
     {
       "id": "tt44687828",
@@ -626,30 +641,6 @@
         "Comedy"
       ],
       "description": "From \"Big Bee\", a short, stocky, and mysterious creature, to \"Pisu-chan\", a silent fish hanging inside a convenience store, and an unreliable, clumsy raccoon dog - what kind of zany daily life will these quirky, endearing oddballs weave alongside humans? Step into a strangely addictive world with this new slice-of-life comedy short anime, guaranteed to make you chuckle and help you unwind."
-    },
-    {
-      "id": "tt36295071",
-      "type": "series",
-      "name": "PetitCure ~Precure Fairies~",
-      "poster": "https://image.tmdb.org/t/p/w500/gFOHk8WTmEMvVh2QGL9CuhgGuAn.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2FMxYPOOLcpjmKB7uVTn9Y5K0K9.jpg",
-      "releaseInfo": "2025",
-      "genres": [
-        "Animation"
-      ],
-      "description": "Get all Cure and Relaxed with PetitCure, Precure's first series featuring \"Little Friends.\""
-    },
-    {
-      "id": "tt37509404",
-      "type": "series",
-      "name": "Gekkan! Nanmono Anime",
-      "poster": "https://image.tmdb.org/t/p/w500/ba0MKdAiNoSTdWdK4RArvOoTCeH.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/dt45OGo8IyJBhRdjNXdrn0oCyzH.jpg",
-      "releaseInfo": "2025",
-      "genres": [
-        "Animation"
-      ],
-      "description": "A new short anime series based on the characters \"Nandemo Ikimono\" created by illustrator and character designer Yuri Yokomizo. The stories follow the lives of any and all things, from animals and plants to food and objects."
     }
   ]
 }

@@ -9990,7 +9990,7 @@
   },
   "movie|boku no hero academia movie provisional title|": {
     "meta": null,
-    "ts": 1798288393405
+    "ts": 1798895333964
   },
   "series|girl meets rock|2027": {
     "meta": null,
@@ -11132,7 +11132,7 @@
   },
   "series|three body animated anthology parallel realms|2027": {
     "meta": null,
-    "ts": 1798288393489
+    "ts": 1798895334311
   },
   "movie|break blade 2 ketsubetsu no michi|2010": {
     "meta": null,
@@ -11144,7 +11144,7 @@
   },
   "series|san ti duan pian ji ping xing zhi jing|2027": {
     "meta": null,
-    "ts": 1798288393666
+    "ts": 1798895334469
   },
   "movie|break blade 6 doukoku no toride|2011": {
     "meta": null,
@@ -11152,7 +11152,7 @@
   },
   "series|mu shen ji 5|2026": {
     "meta": null,
-    "ts": 1798288393829
+    "ts": 1798895334569
   },
   "tmdb-detail|tv|296551": {
     "detail": {
@@ -11793,5 +11793,26 @@
   "series|histori|2027": {
     "meta": null,
     "ts": 1798866281943
+  },
+  "series|in a world full of zombies im the only one who doesnt get attacked|2027": {
+    "meta": null,
+    "ts": 1798895333963
+  },
+  "series|the cat and the dragon|2027": {
+    "meta": {
+      "id": "tt41278620",
+      "type": "series",
+      "name": "The Cat and the Dragon",
+      "poster": "https://image.tmdb.org/t/p/w500/yZ116ytKSsar7EaeDMWyDBbaUQH.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/u02TXrpVxJXxbh9odWbrqbymPKC.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.1",
+      "genres": [
+        "Animation",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "An orphan since hatched, a lone dragon named “Uncle Wings” is taken in by a family of magic-wielding cats and raised as one of their own. As Uncle Wings grows, he becomes the cats’ protector, determined to keep them safe from humans. But as he watches the cats connect with humans using their magic, Uncle Wings slowly starts to warm up to humans in this heartfelt, bittersweet tale."
+    },
+    "ts": 1798895334212
   }
 }
